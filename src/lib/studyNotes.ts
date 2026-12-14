@@ -110,6 +110,13 @@ async function binaryNotes(file: File, type: string): Promise<Notes> {
 
 export async function readNoteFile(file: File): Promise<Notes> {
   const prefix = new Uint8Array(await file.slice(0, 4096).arrayBuffer());
+  if (/\.rar$/i.test(file.name) || new TextDecoder().decode(prefix.subarray(0, 4)) === 'Rar!') {
+    const response = await fetch('/unrar.wasm');
+    if (!response.ok) throw Error('Could not load the RAR reader.');
+    const { unpackRarWebpage } = await import('./rarNotes');
+    const webpage = await unpackRarWebpage(await file.arrayBuffer(), await response.arrayBuffer());
+    return webpageNotes(webpage, file.name.replace(/(?:_files)?\.rar$/i, ''));
+  }
   const utf16 = prefix[0] === 255 && prefix[1] === 254 ? 'utf-16le'
     : prefix[0] === 254 && prefix[1] === 255 ? 'utf-16be' : undefined;
   const sample = new TextDecoder(utf16).decode(prefix);
