@@ -1,0 +1,1046 @@
+[
+  {
+    "id": "seed-1.1-1",
+    "topicCode": "1.1",
+    "front": "What does the marginal rate of substitution (MRS) measure?",
+    "back": "The amount of good $Y$ a consumer is willing to give up for one more unit of $X$ while holding utility constant. For differentiable utility with positive marginal utilities, $MRS_{XY}=MU_X/MU_Y$. The indifference-curve slope is $-MRS_{XY}$."
+  },
+  {
+    "id": "seed-1.1-2",
+    "topicCode": "1.1",
+    "front": "What does the Weak Axiom of Revealed Preference (WARP) rule out?",
+    "back": "If bundle $A$ is chosen when $B$ is affordable, a later choice of $B$ must not occur when $A$ is strictly cheaper than $B$. Such a reversal contradicts consistent revealed preference."
+  },
+  {
+    "id": "seed-1.2-1",
+    "topicCode": "1.2",
+    "front": "A consumer spends $25\\%$ of her income on Good $X$ ($s_x = 0.25$). The income elasticity of demand for Good $X$ is $\\eta_x = 1.6$, and the uncompensated (Marshallian) own-price elasticity is $\\varepsilon_{xx} = -1.0$. Using the Slutsky equation in elasticity form, what is the compensated (Hicksian) own-price elasticity $\\varepsilon_{xx}^c$?\n\nA. $-0.6$\n\nB. $-1.4$\n\nC. $-0.4$\n\nD. $-0.8$",
+    "back": "**A. $-0.6$**\n\nBy the Slutsky elasticity identity: $\\varepsilon_{xx} = \\varepsilon_{xx}^c - s_x \\eta_x \\implies \\varepsilon_{xx}^c = \\varepsilon_{xx} + s_x \\eta_x = -1.0 + (0.25 \\times 1.6) = -1.0 + 0.4 = -0.6$."
+  },
+  {
+    "id": "seed-1.2-2",
+    "topicCode": "1.2",
+    "front": "A consumer spends $40\\%$ of her income on Good $X$ and $60\\%$ on Good $Y$. If the income elasticity of demand for Good $X$ is $\\eta_X = 1.6$, what must the income elasticity of demand for Good $Y$ ($\\eta_Y$) be?\n\nA. $0.6$\n\nB. $0.4$\n\nC. $1.2$\n\nD. $-0.6$",
+    "back": "**A. $0.6$**\n\nBy the **Engel Aggregation** identity $s_X \\eta_X + s_Y \\eta_Y = 1$: $0.4(1.6) + 0.6 \\eta_Y = 1 \\implies 0.64 + 0.6 \\eta_Y = 1 \\implies 0.6 \\eta_Y = 0.36 \\implies \\eta_Y = 0.6$ (a normal necessity)."
+  },
+  {
+    "id": "seed-1.3-1",
+    "topicCode": "1.3",
+    "front": "How is point price elasticity of demand calculated?",
+    "back": "$E_d=(dQ/dP)(P/Q)$. Use its absolute value to classify demand: above 1 is elastic, below 1 is inelastic, and 1 is unit elastic."
+  },
+  {
+    "id": "seed-1.3-2",
+    "topicCode": "1.3",
+    "front": "What happens to total revenue after a price rise along an elastic demand curve?",
+    "back": "Total revenue falls: the percentage fall in quantity exceeds the percentage rise in price. With inelastic demand, total revenue rises."
+  },
+  {
+    "id": "seed-1.4-1",
+    "topicCode": "1.4",
+    "front": "A consumer has Bernoulli utility $u(W) = \\sqrt{W}$ and faces a $50$-$50$ lottery that pays either INR $100$ or INR $400$. What are the Certainty Equivalent ($CE$) and Risk Premium ($\\pi$) of this lottery?\n\nA. $CE = 225$ and $\\pi = 25$\n\nB. $CE = 250$ and $\\pi = 0$\n\nC. $CE = 200$ and $\\pi = 50$\n\nD. $CE = 15$ and $\\pi = 235$",
+    "back": "**A. $CE = 225$ and $\\pi = 25$**\n\nExpected wealth is $E[W] = 0.5(100) + 0.5(400) = 250$. Expected utility is $E[u(W)] = 0.5\\sqrt{100} + 0.5\\sqrt{400} = 0.5(10) + 0.5(20) = 15$. Solving $u(CE) = \\sqrt{CE} = 15$ gives $CE = 225$, so the Risk Premium is $\\pi = E[W] - CE = 250 - 225 = 25$."
+  },
+  {
+    "id": "seed-1.4-2",
+    "topicCode": "1.4",
+    "front": "For the logarithmic Bernoulli utility function $u(W) = \\ln W$ ($W > 0$), what are the Arrow-Pratt measures of Absolute Risk Aversion $A(W)$ and Relative Risk Aversion $R(W)$?\n\nA. $A(W) = 1/W$ (DARA) and $R(W) = 1$ (CRRA)\n\nB. $A(W) = 1$ (CARA) and $R(W) = W$\n\nC. $A(W) = -1/W$ and $R(W) = -1$\n\nD. $A(W) = 1/W^2$ and $R(W) = 1/W$",
+    "back": "**A. $A(W) = 1/W$ (DARA) and $R(W) = 1$ (CRRA)**\n\nHere $u'(W) = 1/W$ and $u''(W) = -1/W^2$. Therefore $A(W) = -\\frac{u''(W)}{u'(W)} = \\frac{1/W^2}{1/W} = \\frac{1}{W}$ (Decreasing Absolute Risk Aversion, DARA) and $R(W) = W \\cdot A(W) = 1$ (Constant Relative Risk Aversion, CRRA)."
+  },
+  {
+    "id": "seed-1.5-1",
+    "topicCode": "1.5",
+    "front": "A consumer's indirect utility function is $V(P_x, P_y, M) = \\frac{M}{2 \\sqrt{P_x P_y}}$. Using **Roy's Identity**, what is the Marshallian demand function $X^*(P_x, P_y, M)$?\n\nA. $\\frac{M}{2 P_x}$\n\nB. $\\frac{M}{P_x}$\n\nC. $\\frac{M}{2 \\sqrt{P_x}}$\n\nD. $\\frac{M}{4 P_x}$",
+    "back": "**A. $\\frac{M}{2 P_x}$**\n\nWrite $V = \\frac{1}{2} M P_x^{-1/2} P_y^{-1/2}$. Then $\\frac{\\partial V}{\\partial P_x} = -\\frac{1}{4} M P_x^{-3/2} P_y^{-1/2}$ and $\\frac{\\partial V}{\\partial M} = \\frac{1}{2} P_x^{-1/2} P_y^{-1/2}$. By Roy's Identity, $X^* = -\\frac{\\partial V / \\partial P_x}{\\partial V / \\partial M} = \\frac{1/4}{1/2} M P_x^{-1} = \\frac{M}{2 P_x}$."
+  },
+  {
+    "id": "seed-1.5-2",
+    "topicCode": "1.5",
+    "front": "If a consumer's expenditure function is $e(P_x, P_y, U) = 2 U P_x^{0.4} P_y^{0.6}$, what is the Hicksian (compensated) demand function $h_x(P_x, P_y, U)$?\n\nA. $0.8 U \\left(\\frac{P_y}{P_x}\\right)^{0.6}$\n\nB. $1.2 U \\left(\\frac{P_x}{P_y}\\right)^{0.4}$\n\nC. $0.4 U \\left(\\frac{P_y}{P_x}\\right)^{0.6}$\n\nD. $2 U P_x^{-0.6} P_y^{0.6}$",
+    "back": "**A. $0.8 U \\left(\\frac{P_y}{P_x}\\right)^{0.6}$**\n\nBy **Shephard's Lemma**, $h_x(P_x, P_y, U) = \\frac{\\partial e}{\\partial P_x} = 2 U (0.4) P_x^{-0.6} P_y^{0.6} = 0.8 U \\left(\\frac{P_y}{P_x}\\right)^{0.6}$."
+  },
+  {
+    "id": "seed-1.6-1",
+    "topicCode": "1.6",
+    "front": "For the CES production function $Q = [0.5 K^{-0.5} + 0.5 L^{-0.5}]^{-2}$, what is the elasticity of substitution $\\sigma$?\n\nA. $2/3$\n\nB. $2$\n\nC. $0.5$\n\nD. $1.5$",
+    "back": "**A. $2/3$**\n\nMatching $Q = [\\alpha K^{-\\rho} + (1-\\alpha) L^{-\\rho}]^{-1/\\rho}$, we have $\\rho = 0.5$ (since $-1/\\rho = -2$). Therefore $\\sigma = \\frac{1}{1+\\rho} = \\frac{1}{1+0.5} = \\frac{2}{3}$."
+  },
+  {
+    "id": "seed-1.6-2",
+    "topicCode": "1.6",
+    "front": "The Long-Run Average Cost ($LAC$) curve is the lower envelope of Short-Run Average Cost ($SAC$) curves. At the minimum point of a U-shaped $LAC$, it is tangent to:\n\nA. The minimum point of the corresponding $SAC$ curve (where $LMC = LAC = SMC = SAC$)\n\nB. The falling portion of the corresponding $SAC$ curve\n\nC. The rising portion of the corresponding $SAC$ curve\n\nD. The Short-Run Marginal Cost curve only, not $SAC$",
+    "back": "**A. The minimum point of the corresponding $SAC$ curve (where $LMC = LAC = SMC = SAC$)**\n\nTo the left of minimum $LAC$, tangency occurs on the falling part of $SAC$; to the right, on the rising part; and **at the minimum of $LAC$**, tangency coincides with the minimum of $SAC$ where $LMC = LAC = SMC = SAC$."
+  },
+  {
+    "id": "seed-1.7-1",
+    "topicCode": "1.7",
+    "front": "For the Cobb-Douglas production function $Q = 10 L^{0.4} K^{0.6}$, what is the Marginal Rate of Technical Substitution of labour for capital ($MRTS_{LK}$) at the input bundle $(L, K) = (4, 12)$?\n\nA. $2$\n\nB. $0.5$\n\nC. $4.5$\n\nD. $2/9$",
+    "back": "**A. $2$**\n\nUsing $MRTS_{LK} = -\\frac{dK}{dL} = \\frac{MP_L}{MP_K} = \\frac{0.4 \\cdot 10 L^{-0.6} K^{0.6}}{0.6 \\cdot 10 L^{0.4} K^{-0.4}} = \\frac{0.4}{0.6} \\frac{K}{L} = \\frac{2}{3} \\times \\frac{12}{4} = 2$. That is, $2$ units of capital can be reduced when $1$ extra unit of labour is used while keeping $Q$ unchanged."
+  },
+  {
+    "id": "seed-1.7-2",
+    "topicCode": "1.7",
+    "front": "A firm operates with production function $Q = L^{0.5} K^{0.5}$ and faces factor prices $w = 16$ and $r = 4$. What is the minimum cost of producing $Q = 20$ units of output?\n\nA. ₹320\n\nB. ₹160\n\nC. ₹400\n\nD. ₹640",
+    "back": "**A. ₹320**\n\nCost minimization requires $MRTS_{LK} = \\frac{K}{L} = \\frac{w}{r} = \\frac{16}{4} = 4 \\implies K = 4L$. Substituting into $Q = L^{0.5}(4L)^{0.5} = 2L = 20$ gives $L^* = 10$ and $K^* = 40$. Hence minimum cost is $C = 16(10) + 4(40) = 160 + 160 = ₹320$."
+  },
+  {
+    "id": "seed-1.8-1",
+    "topicCode": "1.8",
+    "front": "Two identical firms compete simultaneously in quantities (Cournot duopoly) for a homogeneous product with market inverse demand $P = 100 - 2Q$ (where $Q = q_1 + q_2$) and constant marginal cost $MC_1 = MC_2 = 16$. What is the Cournot-Nash equilibrium industry output $Q^*$ and market price $P^*$?\n\nA. $Q^* = 28, \\; P^* = 44$\n\nB. $Q^* = 21, \\; P^* = 58$\n\nC. $Q^* = 31.5, \\; P^* = 37$\n\nD. $Q^* = 56, \\; P^* = 44$",
+    "back": "**A. $Q^* = 28, \\; P^* = 44$**\n\nHere $a = 100$, $b = 2$, $c = 16$. Firm 1's reaction curve is $q_1 = \\frac{100 - 16}{2(2)} - \\frac{1}{2}q_2 = 21 - 0.5q_2$. By symmetry, $q_1^* = q_2^* = \\frac{a-c}{3b} = \\frac{84}{6} = 14$. Hence total output is $Q^* = 28$ and price is $P^* = 100 - 2(28) = 44$ (equivalently $\\frac{a + 2c}{3} = \\frac{132}{3} = 44$)."
+  },
+  {
+    "id": "seed-1.8-2",
+    "topicCode": "1.8",
+    "front": "A third-degree price-discriminating monopolist faces constant marginal cost $MC = 20$ and sells in two separated markets with own-price elasticities $|\\varepsilon_1| = 2$ and $|\\varepsilon_2| = 5$. What profit-maximizing prices $(P_1, P_2)$ will it charge?\n\nA. $P_1 = 40, \\; P_2 = 25$\n\nB. $P_1 = 25, \\; P_2 = 40$\n\nC. $P_1 = 40, \\; P_2 = 100$\n\nD. $P_1 = 30, \\; P_2 = 25$",
+    "back": "**A. $P_1 = 40, \\; P_2 = 25$**\n\nEquating $MR_1 = MR_2 = MC$ via $P_i(1 - 1/|\\varepsilon_i|) = MC$: in Market 1, $P_1(1 - 1/2) = 20 \\implies P_1 = 40$; in Market 2, $P_2(1 - 1/5) = 20 \\implies 0.8 P_2 = 20 \\implies P_2 = 25$. As expected, the less elastic market ($|\\varepsilon_1| = 2$) is charged the higher price."
+  },
+  {
+    "id": "seed-1.9-1",
+    "topicCode": "1.9",
+    "front": "In a simultaneous $2 \\times 2$ game, Player 1 chooses ${U, D}$ and Player 2 chooses ${L, R}$ with payoffs $(u_1, u_2)$: $(U, L) = (3, 1)$, $(U, R) = (0, 2)$, $(D, L) = (1, 4)$, and $(D, R) = (2, 0)$. In the unique mixed-strategy Nash equilibrium, what probability $p$ does Player 1 assign to strategy $U$?\n\nA. $p = 0.8$\n\nB. $p = 0.5$\n\nC. $p = 0.2$\n\nD. $p = 0.4$",
+    "back": "**A. $p = 0.8$**\n\nThere is no pure-strategy NE. For Player 2 to mix, Player 1's probability $p$ on $U$ must make Player 2 indifferent between $L$ and $R$: $\\mathbb{E}[u_2(L)] = 1(p) + 4(1 - p) = 4 - 3p$, and $\\mathbb{E}[u_2(R)] = 2(p) + 0(1 - p) = 2p$. Equating $4 - 3p = 2p$ yields $5p = 4 \\implies p = 0.8$."
+  },
+  {
+    "id": "seed-1.9-2",
+    "topicCode": "1.9",
+    "front": "Two competing firms simultaneously choose between 'Collude' and 'Cheat', with profit payoffs $(\\pi_1, \\pi_2)$ given by: $(\\text{Collude}, \\text{Collude}) = (10, 10)$, $(\\text{Collude}, \\text{Cheat}) = (2, 14)$, $(\\text{Cheat}, \\text{Collude}) = (14, 2)$, and $(\\text{Cheat}, \\text{Cheat}) = (5, 5)$. Which statement accurately describes the equilibrium?\n\nA. (Cheat, Cheat) is the unique strictly dominant-strategy Nash equilibrium, even though it is Pareto-inefficient\n\nB. (Collude, Collude) is the unique Nash equilibrium because it maximizes joint industry profits\n\nC. The game has two pure-strategy Nash equilibria: (Collude, Collude) and (Cheat, Cheat)\n\nD. No pure-strategy Nash equilibrium exists in this payoff matrix",
+    "back": "**A. (Cheat, Cheat) is the unique strictly dominant-strategy Nash equilibrium, even though it is Pareto-inefficient**\n\nRegardless of the rival's move, each firm earns more by cheating ($14 > 10$ if rival colludes; $5 > 2$ if rival cheats). Thus 'Cheat' is strictly dominant for both firms, yielding unique Nash equilibrium (Cheat, Cheat) with payoffs $(5, 5)$, which is strictly Pareto-dominated by $(10, 10)$."
+  },
+  {
+    "id": "seed-1.10-1",
+    "topicCode": "1.10",
+    "front": "In a pure-exchange Edgeworth Box with total endowments $\\bar{X} = 10$ and $\\bar{Y} = 20$, Consumer A has utility $U_A = X_A Y_A$ and Consumer B has utility $U_B = X_B Y_B$. What is the equation of the Contract Curve?\n\nA. $Y_A = 2X_A$\n\nB. $Y_A = 0.5 X_A$\n\nC. $Y_A = 20 - 2X_A$\n\nD. $X_A + Y_A = 30$",
+    "back": "**A. $Y_A = 2X_A$**\n\nAlong the Contract Curve, $MRS_{XY}^A = MRS_{XY}^B$, which gives $\\frac{Y_A}{X_A} = \\frac{Y_B}{X_B} = \\frac{20 - Y_A}{10 - X_A}$. Cross-multiplying yields $Y_A(10 - X_A) = X_A(20 - Y_A) \\implies 10 Y_A = 20 X_A \\implies Y_A = 2X_A$."
+  },
+  {
+    "id": "seed-1.10-2",
+    "topicCode": "1.10",
+    "front": "Which statement accurately summarizes Kenneth Arrow's Impossibility Theorem (1951) for a society choosing among three or more alternatives?\n\nA. No social welfare function over ordinal preferences can satisfy Unrestricted Domain, Weak Pareto, Independence of Irrelevant Alternatives, and Non-Dictatorship simultaneously\n\nB. Pairwise majority voting always satisfies transitivity provided voters hold unrestricted ordinal preferences\n\nC. Allowing cardinal interpersonal utility comparisons makes Arrow's impossibility result hold even more strictly\n\nD. Amartya Sen proved that Weak Pareto and Non-Dictatorship alone cannot coexist in any society",
+    "back": "**A. No social welfare function over ordinal preferences can satisfy Unrestricted Domain, Weak Pareto, Independence of Irrelevant Alternatives, and Non-Dictatorship simultaneously**\n\nArrow proved that with $\\ge 3$ social alternatives and ordinal non-comparable utilities, the four axioms—Unrestricted Domain (U), Weak Pareto (P), Independence of Irrelevant Alternatives (IIA), and Non-Dictatorship (D)—are mutually inconsistent. Single-peaked preferences (Black) or cardinal comparisons bypass the impossibility."
+  },
+  {
+    "id": "seed-1.11-1",
+    "topicCode": "1.11",
+    "front": "In an Akerlof used-car market, $50\\%$ of cars are high-quality ('peaches') and $50\\%$ are low-quality ('lemons'). Buyers value a peach at ₹10 lakh and a lemon at ₹4 lakh, whereas sellers' minimum reservation prices are ₹8 lakh for a peach and ₹3 lakh for a lemon. If buyers observe only the $50:50$ market odds, what happens in equilibrium?\n\nA. Only lemons are traded at a price between ₹3 lakh and ₹4 lakh, as peach owners exit the market\n\nB. Both peaches and lemons trade at the expected pooling price of ₹7 lakh\n\nC. The entire market collapses completely and zero cars are traded\n\nD. Peaches trade at ₹9 lakh and lemons trade at ₹3.5 lakh",
+    "back": "**A. Only lemons are traded at a price between ₹3 lakh and ₹4 lakh, as peach owners exit the market**\n\nUnder $50:50$ pooling, buyers' maximum willingness to pay is $\\bar{V} = 0.5(10) + 0.5(4) = ₹7$ lakh. Because $₹7\\text{ lakh} < ₹8\\text{ lakh}$ (peach sellers' reservation price), peach owners refuse to sell. Recognizing only lemons remain, buyers drop their offer to $₹4$ lakh, so only lemons trade between $₹3$ lakh and $₹4$ lakh."
+  },
+  {
+    "id": "seed-1.11-2",
+    "topicCode": "1.11",
+    "front": "In a Principal-Agent model with unobservable effort $e$ and noisy output $y = e + \\varepsilon$ ($\\text{Var}(\\varepsilon) = \\sigma^2$), if the agent is strictly risk-averse ($r > 0$), what characterizes the optimal linear incentive contract $w(y) = \\alpha + \\beta y$?\n\nA. $0 < \\beta < 1$, balancing effort incentives against costly risk-bearing, with $\\beta^*$ falling as $\\sigma^2$ or $r$ increases\n\nB. $\\beta = 1$ (full residual claimancy) is always optimal regardless of agent risk aversion\n\nC. $\\beta = 0$ (pure fixed wage) induces first-best effort when monitoring is impossible\n\nD. $\\beta^*$ increases whenever output noise $\\sigma^2$ increases",
+    "back": "**A. $0 < \\beta < 1$, balancing effort incentives against costly risk-bearing, with $\\beta^*$ falling as $\\sigma^2$ or $r$ increases**\n\nOptimal incentive intensity satisfies $\\beta^* = \\frac{1}{1 + r \\sigma^2 c''(e)} \\in (0, 1)$. Higher risk aversion ($r$) or greater output variance ($\\sigma^2$) raises the risk premium required by the agent, reducing the optimal incentive slope $\\beta^*$."
+  },
+  {
+    "id": "seed-1.12-1",
+    "topicCode": "1.12",
+    "front": "For a competitive industry generating a negative production externality with rising Marginal External Cost $MEC(Q)$, the optimal per-unit Pigouvian tax $t^*$ must equal:\n\nA. Marginal External Cost evaluated at the socially optimal output $Q^*$, i.e., $t^* = MEC(Q^*)$\n\nB. Marginal External Cost evaluated at the unregulated market output $Q_m$, i.e., $t^* = MEC(Q_m)$\n\nC. Average External Cost at $Q_m$\n\nD. Total External Cost divided by total revenue",
+    "back": "**A. Marginal External Cost evaluated at the socially optimal output $Q^*$, i.e., $t^* = MEC(Q^*)$**\n\nBecause $MEC(Q)$ rises with output, taxing at $MEC(Q_m) > MEC(Q^*)$ would over-correct and reduce output below $Q^*$. Optimal Pigouvian correction sets $t^* = MEC(Q^*)$ where $MPC(Q^*) + t^* = MSC(Q^*) = MSB(Q^*)$."
+  },
+  {
+    "id": "seed-1.12-2",
+    "topicCode": "1.12",
+    "front": "Why might levying a full Pigouvian tax $t = MEC(Q^*)$ on an unregulated **monopolist** fail to maximize social welfare?\n\nA. Because the monopolist already restricts output below the competitive level ($MR < P$), so adding full $MEC$ can over-contract output below $Q^*$\n\nB. Because monopolists face zero marginal private cost\n\nC. Because Pigouvian taxes are always shifted $0\\%$ onto consumers under monopoly\n\nD. Because monopoly profits are exempt from deadweight loss",
+    "back": "**A. Because the monopolist already restricts output below the competitive level ($MR < P$), so adding full $MEC$ can over-contract output below $Q^*$**\n\nA polluting monopolist faces two opposing distortions: market power (too little output) and negative externality (too much pollution). As Buchanan (1969) showed, the second-best optimal tax on a monopolist is strictly less than $MEC(Q^*)$."
+  },
+  {
+    "id": "seed-2.1-1",
+    "topicCode": "2.1",
+    "front": "Suppose in an economy, Gross Value Added at Factor Cost ($GVA_{FC}$) is $1000$, Production Taxes are $80$, Production Subsidies are $30$, Product Taxes are $150$, Product Subsidies are $50$, Consumption of Fixed Capital ($CFC$) is $100$, and $NFIA = -40$. What are $GDP_{MP}$ and National Income ($NNP_{FC}$) respectively?\n\nA. $GDP_{MP} = 1150$ and $NNP_{FC} = 860$\n\nB. $GDP_{MP} = 1050$ and $NNP_{FC} = 940$\n\nC. $GDP_{MP} = 1150$ and $NNP_{FC} = 940$\n\nD. $GDP_{MP} = 1100$ and $NNP_{FC} = 860$",
+    "back": "**A. $GDP_{MP} = 1150$ and $NNP_{FC} = 860$**\n\nFirst compute $GVA_{BP} = GVA_{FC} + (\\text{Production Taxes} - \\text{Production Subsidies}) = 1000 + (80 - 30) = 1050$. Next, $GDP_{MP} = GVA_{BP} + (\\text{Product Taxes} - \\text{Product Subsidies}) = 1050 + (150 - 50) = 1150$. Finally, $NNP_{FC} = GVA_{FC} - CFC + NFIA = 1000 - 100 + (-40) = 860$ (equivalently $1150 - 100 - 40 - 150 = 860$)."
+  },
+  {
+    "id": "seed-2.1-2",
+    "topicCode": "2.1",
+    "front": "If an economy's Nominal GDP grows by $14\\%$ while its Real GDP grows by $8\\%$ in a given year, and Nordhaus-Tobin's Net Economic Welfare (NEW) adjusts GNP by adding leisure and subtracting pollution externalities, which statement is most accurate?\n\nA. The GDP Deflator inflation rate is approximately $6\\%$, and NEW explicitly deducts urban disamenities and defensive expenditures\n\nB. The GDP Deflator inflation rate is approximately $22\\%$, and NEW excludes leisure\n\nC. Real GDP exceeds Nominal GDP whenever inflation is positive\n\nD. The GDP Deflator uses fixed base-year weights and includes imported consumer goods",
+    "back": "**A. The GDP Deflator inflation rate is approximately $6\\%$, and NEW explicitly deducts urban disamenities and defensive expenditures**\n\nUsing the log growth identity, $\\pi \\approx \\%\\Delta \\text{Nominal GDP} - \\%\\Delta \\text{Real GDP} = 14\\% - 8\\% = 6\\%$. Further, Nordhaus & Tobin's MEW/NEW adds imputed leisure and household work while deducting environmental disamenities and regrettable/defensive expenditures."
+  },
+  {
+    "id": "seed-2.2-1",
+    "topicCode": "2.2",
+    "front": "In an open Keynesian economy, the marginal propensity to consume is $c = 0.8$, the proportional income tax rate is $t = 0.25$, and the marginal propensity to import is $m = 0.10$. If government expenditure rises by $\\Delta G = 50$, what is the foreign trade multiplier and the resulting increase in equilibrium income $\\Delta Y$?\n\nA. Multiplier $= 2.0$ and $\\Delta Y = 100$\n\nB. Multiplier $= 2.5$ and $\\Delta Y = 125$\n\nC. Multiplier $= 5.0$ and $\\Delta Y = 250$\n\nD. Multiplier $= 1.67$ and $\\Delta Y = 83.3$",
+    "back": "**A. Multiplier $= 2.0$ and $\\Delta Y = 100$**\n\nThe open-economy Keynesian multiplier is $\\alpha_G = \\frac{1}{1 - c(1 - t) + m} = \\frac{1}{1 - 0.8(1 - 0.25) + 0.10} = \\frac{1}{1 - 0.60 + 0.10} = \\frac{1}{0.50} = 2.0$. Thus $\\Delta Y = 2.0 \\times 50 = 100$."
+  },
+  {
+    "id": "seed-2.2-2",
+    "topicCode": "2.2",
+    "front": "In a closed Keynesian economy where $C = 100 + 0.75 Y_d$ and taxes are proportional ($T = T_0 + 0.20 Y$), the government simultaneously increases spending and lump-sum taxes by an equal amount ($\\Delta G = \\Delta T_0 = 40$). What is the Balanced Budget Multiplier and the change in output $\\Delta Y$?\n\nA. $\\alpha_{BB} = 0.625$ and $\\Delta Y = 25$\n\nB. $\\alpha_{BB} = 1.00$ and $\\Delta Y = 40$\n\nC. $\\alpha_{BB} = 2.50$ and $\\Delta Y = 100$\n\nD. $\\alpha_{BB} = 0.25$ and $\\Delta Y = 10$",
+    "back": "**A. $\\alpha_{BB} = 0.625$ and $\\Delta Y = 25$**\n\nWith $c = 0.75$ and $t = 0.20$, $\\alpha_G = \\frac{1}{1 - 0.75(0.80)} = \\frac{1}{1 - 0.60} = 2.5$, and $\\alpha_{T_0} = -0.75 \\times 2.5 = -1.875$. Hence $\\alpha_{BB} = \\frac{1 - c}{1 - c(1 - t)} = \\frac{0.25}{0.40} = 0.625 < 1$, giving $\\Delta Y = 0.625 \\times 40 = 25$."
+  },
+  {
+    "id": "seed-2.3-1",
+    "topicCode": "2.3",
+    "front": "Suppose an economy is described by $C = 100 + 0.8Y_d$, $T = 0.25Y$, $I = 200 - 10r$, $G = 200$, $L = 0.2Y - 5r$, and $M/P = 150$ (where $r$ is in percentage points, e.g., $r = 5$ means $5\\%$). What is the equilibrium level of income $Y^*$?\n\nA. $Y^* = 850$\n\nB. $Y^* = 1000$\n\nC. $Y^* = 900$\n\nD. $Y^* = 1250$",
+    "back": "**B. $Y^* = 1000$**\n\nFirst find the multiplier: $\\alpha_G = \\frac{1}{1 - c(1-t)} = \\frac{1}{1 - 0.8(0.75)} = \\frac{1}{1 - 0.6} = 2.5$. Autonomous spending $\\bar{A} = 100 + 200 + 200 = 500$, so IS is $Y = 2.5(500 - 10r) = 1250 - 25r$. From LM: $150 = 0.2Y - 5r \\implies 5r = 0.2Y - 150 \\implies 25r = Y - 750$. Substituting into IS gives $Y = 1250 - (Y - 750) \\implies 2Y = 2000 \\implies Y^* = 1000$ (with $r^* = 10\\%$)."
+  },
+  {
+    "id": "seed-2.3-2",
+    "topicCode": "2.3",
+    "front": "Under what combination of parameters will expansionary fiscal policy experience the **smallest** crowding-out effect (while keeping $b > 0$ and $h < \\infty$)?\n\nA. Small $b$ (interest sensitivity of investment) and large $h$ (interest sensitivity of money demand)\n\nB. Large $b$ and small $h$\n\nC. Large $k$ (income sensitivity of money demand) and small $h$\n\nD. Large marginal propensity to consume $c$ and small $h$",
+    "back": "**A. Small $b$ (interest sensitivity of investment) and large $h$ (interest sensitivity of money demand)**\n\nCrowding out is governed by the ratio $\\frac{kb\\alpha_G}{h}$ in the denominator of $\\gamma = \\frac{\\alpha_G}{1 + kb\\alpha_G/h}$. Crowding out is smallest when the IS curve is steep ($b$ is small, so higher $r$ barely hurts investment) and the LM curve is flat ($h$ is large, so higher $Y$ requires only a tiny increase in $r$)."
+  },
+  {
+    "id": "seed-2.4-1",
+    "topicCode": "2.4",
+    "front": "Suppose the public holds a currency-to-deposit ratio $c = 0.20$, the statutory required reserve ratio is $r_d = 0.10$, commercial banks hold an excess reserve ratio $e = 0.10$, and High-Powered Money is $H = 500$. What is the money multiplier $m$ and total money supply $M$?\n\nA. $m = 3.0$ and $M = 1500$\n\nB. $m = 4.0$ and $M = 2000$\n\nC. $m = 2.5$ and $M = 1250$\n\nD. $m = 5.0$ and $M = 2500$",
+    "back": "**A. $m = 3.0$ and $M = 1500$**\n\nUsing $m = \\frac{1 + c}{c + r_d + e} = \\frac{1 + 0.20}{0.20 + 0.10 + 0.10} = \\frac{1.20}{0.40} = 3.0$. Therefore, $M = m \\cdot H = 3.0 \\times 500 = 1500$. Notice that if $c$ rises to $0.40$, $m$ drops to $1.40 / 0.60 = 2.33$."
+  },
+  {
+    "id": "seed-2.4-2",
+    "topicCode": "2.4",
+    "front": "Suppose the Phillips Curve is $\\pi_t = \\pi_{t-1} - 0.5(u_t - u_n)$ and Okun's Law is $\\frac{Y - \\bar{Y}}{\\bar{Y}} = -2(u_t - u_n)$. To permanently reduce inflation by $3$ percentage points, what is the Sacrifice Ratio and the total cumulative percentage loss of potential GDP?\n\nA. Sacrifice Ratio $= 4$ and cumulative GDP loss $= 12\\%$\n\nB. Sacrifice Ratio $= 2$ and cumulative GDP loss $= 6\\%$\n\nC. Sacrifice Ratio $= 1$ and cumulative GDP loss $= 3\\%$\n\nD. Sacrifice Ratio $= 6$ and cumulative GDP loss $= 18\\%$",
+    "back": "**A. Sacrifice Ratio $= 4$ and cumulative GDP loss $= 12\\%$**\n\nFrom $\\Delta \\pi_t = -0.5(u_t - u_n)$, cutting inflation by $1$ percentage point requires $1 / 0.5 = 2$ point-years of excess unemployment. By Okun's Law ($\\beta = 2$), each point-year of excess unemployment costs $2\\%$ of potential GDP, so the Sacrifice Ratio is $\\beta / \\alpha = 2 / 0.5 = 4$. Reducing inflation by $3$ percentage points therefore costs $4 \\times 3\\% = 12\\%$ of annual GDP."
+  },
+  {
+    "id": "seed-2.5-1",
+    "topicCode": "2.5",
+    "front": "Under the Baumol-Tobin inventory model, an individual earns annual income $Y = 50{,}000$, faces a fixed transaction fee $b = 10$ per withdrawal, and can earn a nominal bond interest rate $i = 0.04$ ($4\\%$). What are the optimal withdrawal size $C^*$, average cash balance $M^*$, and number of trips $n^*$?\n\nA. $C^* = 5{,}000$, $M^* = 2{,}500$, $n^* = 10$\n\nB. $C^* = 2{,}500$, $M^* = 1{,}250$, $n^* = 20$\n\nC. $C^* = 5{,}000$, $M^* = 5{,}000$, $n^* = 10$\n\nD. $C^* = 10{,}000$, $M^* = 5{,}000$, $n^* = 5$",
+    "back": "**A. $C^* = 5{,}000$, $M^* = 2{,}500$, $n^* = 10$**\n\nOptimal withdrawal is $C^* = \\sqrt{\\frac{2bY}{i}} = \\sqrt{\\frac{2 \\times 10 \\times 50{,}000}{0.04}} = \\sqrt{\\frac{1{,}000{,}000}{0.04}} = \\sqrt{25{,}000{,}000} = 5{,}000$. Average cash holding is $M^* = C^*/2 = 2{,}500$, and optimal number of trips is $n^* = Y/C^* = 50{,}000 / 5{,}000 = 10$. (Note: brokerage cost $10 \\times 10 = 100$ equals foregone interest $0.04 \\times 2{,}500 = 100$.)"
+  },
+  {
+    "id": "seed-2.5-2",
+    "topicCode": "2.5",
+    "front": "In the Baumol-Tobin inventory model, if real income $Y$ quadruples ($4\\times$) while the real brokerage fee $b$ and nominal interest rate $i$ remain unchanged, what happens to optimal average real cash balances $M^*$ and transactions velocity $Y / M^*$?\n\nA. Both $M^*$ and velocity $Y / M^*$ double ($2\\times$)\n\nB. $M^*$ quadruples ($4\\times$) and velocity remains constant\n\nC. $M^*$ increases by $50\\%$ and velocity triples\n\nD. $M^*$ remains unchanged and velocity quadruples",
+    "back": "**A. Both $M^*$ and velocity $Y / M^*$ double ($2\\times$)**\n\nSince $M^* = \\sqrt{bY/(2i)}$, multiplying $Y$ by $4$ multiplies $M^*$ by $\\sqrt{4} = 2$ (a $100\\%$ increase, reflecting economies of scale). Consequently, velocity $V = Y / M^*$ changes by $4 / 2 = 2$ (it also doubles!)."
+  },
+  {
+    "id": "seed-2.6-1",
+    "topicCode": "2.6",
+    "front": "Given the following monetary data (in ₹ crore): Currency with public $= 1200$, Net demand deposits with banks $= 800$, Other deposits with RBI $= 50$, Inter-bank deposits $= 150$, Net time deposits with banks $= 3000$, Post office savings bank deposits $= 200$, Total post office deposits (excl. NSCs) $= 450$. What are $M_1$, $M_3$, and $M_4$?\n\nA. $M_1 = 2050$, $M_3 = 5050$, $M_4 = 5500$\n\nB. $M_1 = 2200$, $M_3 = 5200$, $M_4 = 5650$\n\nC. $M_1 = 2050$, $M_3 = 5250$, $M_4 = 5500$\n\nD. $M_1 = 2000$, $M_3 = 5000$, $M_4 = 5450$",
+    "back": "**A. $M_1 = 2050$, $M_3 = 5050$, $M_4 = 5500$**\n\nInter-bank deposits ($150$) are strictly excluded from all aggregates. Thus $M_1 = C + DD + OD = 1200 + 800 + 50 = 2050$. Adding Net Time Deposits gives $M_3 = 2050 + 3000 = 5050$. Adding total post office deposits (excl. NSCs) gives $M_4 = 5050 + 450 = 5500$ (note: $M_2 = 2050 + 200 = 2250$)."
+  },
+  {
+    "id": "seed-2.6-2",
+    "topicCode": "2.6",
+    "front": "Which of the following correctly arranges RBI's traditional monetary aggregates in **descending order of liquidity** (most liquid to least liquid)?\n\nA. $M_1 > M_2 > M_3 > M_4$\n\nB. $M_4 > M_3 > M_2 > M_1$\n\nC. $M_3 > M_1 > M_2 > M_4$\n\nD. $M_1 > M_3 > M_2 > M_4$",
+    "back": "**A. $M_1 > M_2 > M_3 > M_4$**\n\nCurrency and demand deposits ($M_1$) are immediately spendable (**most liquid**). Post Office savings ($M_2$) are more liquid than bank term/time deposits ($M_3$), and total post office deposits ($M_4$) are the least liquid. Hence liquidity strictly follows $M_1 > M_2 > M_3 > M_4$."
+  },
+  {
+    "id": "seed-2.7-1",
+    "topicCode": "2.7",
+    "front": "If the RBI's Monetary Policy Committee sets the Policy Repo Rate at $6.50\\%$ under its standard symmetric $50\\text{ bps}$ LAF corridor, what are the Standing Deposit Facility (SDF) rate and the Marginal Standing Facility (MSF) rate respectively?\n\nA. $\\text{SDF} = 6.25\\%$ and $\\text{MSF} = 6.75\\%$\n\nB. $\\text{SDF} = 6.00\\%$ and $\\text{MSF} = 7.00\\%$\n\nC. $\\text{SDF} = 6.75\\%$ and $\\text{MSF} = 6.25\\%$\n\nD. $\\text{SDF} = 5.50\\%$ and $\\text{MSF} = 7.50\\%$",
+    "back": "**A. $\\text{SDF} = 6.25\\%$ and $\\text{MSF} = 6.75\\%$**\n\nUnder the RBI's symmetric $50\\text{ bps}$ LAF corridor centered on the Policy Repo Rate ($6.50\\%$), the floor is $\\text{SDF} = \\text{Repo} - 0.25\\% = 6.25\\%$ and the ceiling is $\\text{MSF} = \\text{Repo} + 0.25\\% = 6.75\\%$ (aligned with the Bank Rate)."
+  },
+  {
+    "id": "seed-2.7-2",
+    "topicCode": "2.7",
+    "front": "Which of the following correctly identifies the **operating target** of monetary policy in India and the **financial accelerator** transmission mechanism?\n\nA. Weighted Average Call Rate (WACR) is the operating target; higher borrower net worth lowers the external finance premium\n\nB. Broad money ($M_3$) is the operating target; higher CRR directly raises Tobin's $q$\n\nC. Wholesale Price Index (WPI) is the nominal anchor; banks hold zero excess reserves\n\nD. Fixed-Rate Reverse Repo is the ceiling of the LAF corridor; MSF is the floor",
+    "back": "**A. Weighted Average Call Rate (WACR) is the operating target; higher borrower net worth lowers the external finance premium**\n\nRBI targets the **Weighted Average Call Rate (WACR)** as its day-to-day operating target inside the SDF–MSF corridor. Meanwhile, under the Bernanke-Gertler **balance sheet / financial accelerator** channel, monetary easing raises borrower net worth and collateral values, reducing agency costs and the external finance premium."
+  },
+  {
+    "id": "seed-2.8-1",
+    "topicCode": "2.8",
+    "front": "In a steady-state labor market with a constant labor force, if $2\\%$ of employed workers separate from their jobs each month ($s = 0.02$) and $38\\%$ of unemployed workers find a job each month ($f = 0.38$), what is the steady-state natural rate of unemployment $u^*$?\n\nA. $5.0\\%$\n\nB. $5.26\\%$\n\nC. $4.0\\%$\n\nD. $10.0\\%$",
+    "back": "**A. $5.0\\%$**\n\nUsing the bathtub steady-state formula $u^* = \\frac{s}{s + f} = \\frac{0.02}{0.02 + 0.38} = \\frac{0.02}{0.40} = 0.05 = 5.0\\%$."
+  },
+  {
+    "id": "seed-2.8-2",
+    "topicCode": "2.8",
+    "front": "According to standard macroeconomic theory, the **Natural Rate of Unemployment ($u_n$)** equals the sum of which components, and what is the marginal product of labor ($MP_L$) under **Disguised Unemployment**?\n\nA. Frictional + Structural unemployment; and $MP_L = 0$\n\nB. Cyclical + Structural unemployment; and $MP_L > W/P$\n\nC. Frictional + Cyclical unemployment; and $MP_L = 0$\n\nD. Seasonal + Cyclical unemployment; and $MP_L < 0$",
+    "back": "**A. Frictional + Structural unemployment; and $MP_L = 0$**\n\nAt the natural rate of unemployment, cyclical unemployment is zero, leaving only **frictional and structural** unemployment ($u_n = u_{\\text{frictional}} + u_{\\text{structural}}$). In **disguised unemployment** (Joan Robinson / Nurkse / Lewis), surplus workers add zero output at the margin ($MP_L = 0$)."
+  },
+  {
+    "id": "seed-2.9-1",
+    "topicCode": "2.9",
+    "front": "If the Laspeyres Price Index for a basket of goods is $144$ and the Paasche Price Index is $100$, what is the value of Fisher's Ideal Price Index?\n\nA. $122$\n\nB. $120$\n\nC. $118$\n\nD. $124$",
+    "back": "**B. $120$**\n\nFisher's Ideal Price Index is the geometric mean of Laspeyres and Paasche indices: $F = \\sqrt{L \\cdot P} = \\sqrt{144 \\times 100} = 12 \\times 10 = 120$. Note that $122 = (144 + 100)/2$ is the Bowley-Dorbish arithmetic mean index."
+  },
+  {
+    "id": "seed-2.9-2",
+    "topicCode": "2.9",
+    "front": "Using Okun's Law $\\frac{Y - \\bar{Y}}{\\bar{Y}} = -\\beta (u - u_n)$ with $\\beta = 2$, natural rate of unemployment $u_n = 5\\%$, and potential GDP $\\bar{Y} = 2000$, what is actual GDP $Y$ if actual unemployment rises to $8\\%$?\n\nA. $1940$\n\nB. $1900$\n\nC. $1880$\n\nD. $1840$",
+    "back": "**C. $1880$**\n\nUnemployment exceeds the natural rate by $u - u_n = 8\\% - 5\\% = 3\\%$. By Okun's Law, the percentage output gap is $-2 \\times 3\\% = -6\\%$. Thus actual GDP is $Y = 2000 \\times (1 - 0.06) = 1880$."
+  },
+  {
+    "id": "seed-2.10-1",
+    "topicCode": "2.10",
+    "front": "Under Modigliani's Life-Cycle Hypothesis ($C = \\frac{W + R \\cdot Y}{T}$), a consumer has initial wealth $W = 120,000$, expects to work $R = 30$ years earning $Y = 36,000$ annually, and expects to live $T = 40$ more years (assuming $r = 0$). What are annual consumption $C$ and the MPC out of current labor income ($MPC_Y$)?\n\nA. $C = 30,000$ and $MPC_Y = 0.75$\n\nB. $C = 30,000$ and $MPC_Y = 0.025$\n\nC. $C = 27,000$ and $MPC_Y = 0.75$\n\nD. $C = 36,000$ and $MPC_Y = 0.80$",
+    "back": "**A. $C = 30,000$ and $MPC_Y = 0.75$**\n\nLifetime resources equal $W + R \\cdot Y = 120,000 + 30(36,000) = 1,200,000$. Spreading evenly over $T = 40$ years yields $C = 1,200,000 / 40 = 30,000$. The MPC out of current labor income is $R / T = 30 / 40 = 0.75$ (while $1/T = 0.025$ is the MPC out of wealth)."
+  },
+  {
+    "id": "seed-2.10-2",
+    "topicCode": "2.10",
+    "front": "In Samuelson's multiplier-accelerator model ($C_t = \\alpha Y_{t-1}$ and $I_t = \\beta (C_t - C_{t-1})$), if $\\alpha = 0.6$ and $\\beta = 1.0$, what trajectory will national income follow after an autonomous spending shock?\n\nA. Damped monotonic convergence without oscillations\n\nB. Explosive oscillatory cycles\n\nC. Constant-amplitude regular cycles\n\nD. Damped oscillatory cycles converging to equilibrium",
+    "back": "**D. Damped oscillatory cycles converging to equilibrium**\n\nCheck the two Samuelson criteria: (1) $\\alpha(1 + \\beta)^2 = 0.6(1 + 1.0)^2 = 2.4 < 4\\beta = 4.0$, indicating **oscillatory (cyclical)** roots; (2) $\\alpha\\beta = 0.6 \\times 1.0 = 0.6 < 1$, indicating **damped** amplitude. Hence the economy experiences damped oscillatory cycles."
+  },
+  {
+    "id": "seed-2.11-1",
+    "topicCode": "2.11",
+    "front": "A machine costs $P_K = 2,000$. The nominal interest rate is $i = 9\\%$, the expected rate of price appreciation of the machine is $\\pi_K^e = 4\\%$, and the annual depreciation rate is $\\delta = 10\\%$ (ignoring taxes). What is the annual nominal user cost of capital $u_K$?\n\nA. $260$\n\nB. $300$\n\nC. $380$\n\nD. $460$",
+    "back": "**B. $300$**\n\nNominal user cost is $u_K = P_K (i - \\pi_K^e + \\delta) = 2,000(0.09 - 0.04 + 0.10) = 2,000 \\times 0.15 = 300$. Notice that expected appreciation of the machine's price lowers user cost."
+  },
+  {
+    "id": "seed-2.11-2",
+    "topicCode": "2.11",
+    "front": "A firm has production function $Y = A K^{0.25} L^{0.75}$ with $Y = 8,000$, relative capital price $P_K / P = 1$, real interest rate $r = 5\\%$, and depreciation $\\delta = 5\\%$. If existing capital is $K_{t-1} = 16,000$ and the partial adjustment speed is $\\lambda = 0.5$, what is **Gross Investment ($I_t$)**?\n\nA. $2,000$\n\nB. $2,800$\n\nC. $3,000$\n\nD. $1,800$",
+    "back": "**B. $2,800$**\n\nReal user cost is $r_K = (P_K/P)(r + \\delta) = 1(0.05 + 0.05) = 0.10$. Desired capital is $K^* = \\frac{\\alpha Y}{r_K} = \\frac{0.25 \\times 8,000}{0.10} = 20,000$. Net investment is $\\lambda(K^* - K_{t-1}) = 0.5(20,000 - 16,000) = 2,000$, and replacement depreciation is $\\delta K_{t-1} = 0.05(16,000) = 800$. Thus Gross Investment $I_t = 2,000 + 800 = 2,800$."
+  },
+  {
+    "id": "seed-2.12-1",
+    "topicCode": "2.12",
+    "front": "In a small open economy, private saving $S_p = 650$, private investment $I = 500$, government spending $G = 400$, and tax revenue $T = 200$. Using national income identities, what is the Current Account balance ($CA$)?\n\nA. Surplus of $350$\n\nB. Deficit of $50$\n\nC. Surplus of $50$\n\nD. Deficit of $200$",
+    "back": "**B. Deficit of $50$**\n\nUsing the twin-deficit identity $CA = (S_p - I) + (T - G)$, we get $CA = (650 - 500) + (200 - 400) = 150 - 200 = -50$. The private sector surplus of $150$ finances most of the $200$ fiscal deficit, leaving a Current Account deficit of $50$."
+  },
+  {
+    "id": "seed-2.12-2",
+    "topicCode": "2.12",
+    "front": "Under **imperfect capital mobility** where the $BP$ curve is **steeper than the $LM$ curve** and the exchange rate is **flexible (floating)**, what happens following an expansionary fiscal policy ($\\uparrow G$)?\n\nA. A BoP surplus occurs, appreciating the currency and fully crowding out output\n\nB. Interest rates fall below $r^*$, triggering infinite capital outflows\n\nC. Import growth outweighs capital inflows, causing a BoP deficit, currency depreciation, and a larger output expansion than in a closed IS-LM economy\n\nD. Output remains completely unchanged at its initial level",
+    "back": "**C. Import growth outweighs capital inflows, causing a BoP deficit, currency depreciation, and a larger output expansion than in a closed IS-LM economy**\n\nWhen $BP$ is steeper than $LM$, the new $IS\\text{-}LM$ intersection lies below/right of $BP$ (BoP deficit, because import demand from higher $Y$ exceeds capital inflows from higher $r$). Under floating rates, the resulting currency depreciation improves $NX$, shifting both $IS$ and $BP$ right and amplifying output growth."
+  },
+  {
+    "id": "seed-2.13-1",
+    "topicCode": "2.13",
+    "front": "Initially a central bank holds Net Foreign Assets $NFA = 1,200$ and Net Domestic Assets $NDA = 800$ (so $H = 2,000$). The bank buys foreign reserves worth $300$ and sterilises two-thirds of this purchase by selling domestic bonds via OMO. What are the new values of $NFA$, $NDA$, and $H$?\n\nA. $NFA = 1,500$, $NDA = 600$, $H = 2,100$\n\nB. $NFA = 1,500$, $NDA = 800$, $H = 2,300$\n\nC. $NFA = 1,500$, $NDA = 500$, $H = 2,000$\n\nD. $NFA = 900$, $NDA = 1,000$, $H = 1,900$",
+    "back": "**A. $NFA = 1,500$, $NDA = 600$, $H = 2,100$**\n\nBuying foreign reserves raises $NFA$ to $1,200 + 300 = 1,500$. Sterilising two-thirds ($2/3 \\times 300 = 200$) via OMO bond sales lowers $NDA$ to $800 - 200 = 600$. Thus $H = NFA + NDA = 1,500 + 600 = 2,100$ (only the unsterilised $100$ enters the monetary base)."
+  },
+  {
+    "id": "seed-2.13-2",
+    "topicCode": "2.13",
+    "front": "In a fixed exchange rate economy with **perfect capital mobility**, what is the value of the Kouri-Porter capital-flow Offset Coefficient $\\omega = -\\frac{\\Delta NFA}{\\Delta NDA}$ when the central bank attempts to expand domestic credit?\n\nA. $0$\n\nB. $0.5$\n\nC. $1.0$\n\nD. $\\infty$",
+    "back": "**C. $1.0$**\n\nUnder perfect capital mobility and a fixed peg, every unit of domestic credit expansion ($\\Delta NDA > 0$) lowers domestic interest rates below $r^*$, causing an equal capital outflow and reserve loss ($\\Delta NFA = -\\Delta NDA$) until $H$ and $r$ return to initial levels. Hence $\\omega = 1.0$ ($100\\%$ offset)."
+  },
+  {
+    "id": "seed-2.14-1",
+    "topicCode": "2.14",
+    "front": "In the Harrod-Domar model, if the saving rate is $s = 20\\%$ and the desired capital-output ratio is $C_r = 4$, what is the Warranted Growth Rate $G_w$, and what happens if actual growth $G_a$ reaches $6\\%$?\n\nA. $G_w = 5\\%$; excess capacity develops and $G_a$ spirals downward\n\nB. $G_w = 5\\%$; capital shortage ($C < C_r$) induces higher investment, pushing $G_a$ further above $G_w$\n\nC. $G_w = 8\\%$; the economy returns smoothly to $G_w$\n\nD. $G_w = 4\\%$; saving rate automatically rises to $24\\%$",
+    "back": "**B. $G_w = 5\\%$; capital shortage ($C < C_r$) induces higher investment, pushing $G_a$ further above $G_w$**\n\nThe warranted rate is $G_w = s / C_r = 0.20 / 4 = 0.05 = 5\\%$. Since $G_a = 6\\% > G_w$, actual incremental capital $C = s/G_a = 3.33 < C_r = 4$, creating capital shortages that induce firms to invest more and trigger upward knife-edge instability."
+  },
+  {
+    "id": "seed-2.14-2",
+    "topicCode": "2.14",
+    "front": "Consider a Solow economy with Cobb-Douglas production $y = k^{0.5}$, population growth $n = 0.02$, depreciation $\\delta = 0.05$, and labor-augmenting technology growth $g = 0.03$. At the **Golden Rule** steady state, what are $k^*_{\\text{gold}}$, $c^*_{\\text{gold}}$, and $s_{\\text{gold}}$?\n\nA. $k^*_{\\text{gold}} = 16$, $c^*_{\\text{gold}} = 2.4$, $s_{\\text{gold}} = 0.40$\n\nB. $k^*_{\\text{gold}} = 25$, $c^*_{\\text{gold}} = 5.0$, $s_{\\text{gold}} = 0.50$\n\nC. $k^*_{\\text{gold}} = 25$, $c^*_{\\text{gold}} = 2.5$, $s_{\\text{gold}} = 0.50$\n\nD. $k^*_{\\text{gold}} = 100$, $c^*_{\\text{gold}} = 5.0$, $s_{\\text{gold}} = 0.25$",
+    "back": "**C. $k^*_{\\text{gold}} = 25$, $c^*_{\\text{gold}} = 2.5$, $s_{\\text{gold}} = 0.50$**\n\nThe Golden Rule requires $f'(k) = n + \\delta + g = 0.02 + 0.05 + 0.03 = 0.10$. Setting $0.5 k^{-0.5} = 0.10$ gives $k^{0.5} = 5 \\implies k^*_{\\text{gold}} = 25$ and $y^*_{\\text{gold}} = 5$. Consumption is $c^*_{\\text{gold}} = y^* - (n + \\delta + g)k^* = 5 - 0.10(25) = 2.5$, and $s_{\\text{gold}} = \\alpha = 0.50$."
+  },
+  {
+    "id": "seed-2.15-1",
+    "topicCode": "2.15",
+    "front": "Arrange W.W. Rostow's five stages of economic growth in the **correct chronological order** from earliest to latest:\n(I) Drive to Maturity, (II) Take-Off, (III) Traditional Society, (IV) Age of High Mass Consumption, (V) Preconditions for Take-Off\n\nA. (III) $\\to$ (II) $\\to$ (V) $\\to$ (I) $\\to$ (IV)\n\nB. (V) $\\to$ (III) $\\to$ (II) $\\to$ (I) $\\to$ (IV)\n\nC. (III) $\\to$ (V) $\\to$ (II) $\\to$ (I) $\\to$ (IV)\n\nD. (III) $\\to$ (V) $\\to$ (I) $\\to$ (II) $\\to$ (IV)",
+    "back": "**C. (III) $\\to$ (V) $\\to$ (II) $\\to$ (I) $\\to$ (IV)**\n\nRostow's (1960) exact sequence is: (III) Traditional Society $\\to$ (V) Preconditions for Take-Off $\\to$ (II) Take-Off $\\to$ (I) Drive to Maturity $\\to$ (IV) Age of High Mass Consumption."
+  },
+  {
+    "id": "seed-2.15-2",
+    "topicCode": "2.15",
+    "front": "If the area bounded between the $45^\\circ$ line of perfect equality and an economy's Lorenz curve is $0.18$, what is the Gini Coefficient of income inequality?\n\nA. $0.18$\n\nB. $0.36$\n\nC. $0.64$\n\nD. $0.72$",
+    "back": "**B. $0.36$**\n\nThe total area beneath the $45^\\circ$ line in the unit square is $A + B = 0.5$. Thus $G = \\frac{A}{A + B} = \\frac{0.18}{0.50} = 2 \\times 0.18 = 0.36$."
+  },
+  {
+    "id": "seed-2.16-1",
+    "topicCode": "2.16",
+    "front": "Arrange the following landmark books in economics in **correct chronological order** from earliest to latest publication:\n(I) *The General Theory of Employment, Interest and Money* — J.M. Keynes\n(II) *Das Kapital* (Vol. I) — Karl Marx\n(III) *On the Principles of Political Economy and Taxation* — David Ricardo\n(IV) *Foundations of Economic Analysis* — Paul A. Samuelson\n(V) *Principles of Economics* — Alfred Marshall\n\nA. (III) $\\to$ (V) $\\to$ (II) $\\to$ (I) $\\to$ (IV)\n\nB. (III) $\\to$ (II) $\\to$ (V) $\\to$ (I) $\\to$ (IV)\n\nC. (II) $\\to$ (III) $\\to$ (V) $\\to$ (I) $\\to$ (IV)\n\nD. (III) $\\to$ (II) $\\to$ (I) $\\to$ (V) $\\to$ (IV)",
+    "back": "**B. (III) $\\to$ (II) $\\to$ (V) $\\to$ (I) $\\to$ (IV)**\n\nThe exact publication years are: Ricardo *Principles* (**1817**, III) $\\to$ Marx *Das Kapital* (**1867**, II) $\\to$ Marshall *Principles* (**1890**, V) $\\to$ Keynes *General Theory* (**1936**, I) $\\to$ Samuelson *Foundations* (**1947**, IV)."
+  },
+  {
+    "id": "seed-2.16-2",
+    "topicCode": "2.16",
+    "front": "The inaugural Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel (awarded in **1969**) honored which pair of economists for developing and applying dynamic models to the analysis of economic processes?\n\nA. Paul A. Samuelson and Simon Kuznets\n\nB. John R. Hicks and Kenneth J. Arrow\n\nC. Milton Friedman and Wassily Leontief\n\nD. Ragnar Frisch and Jan Tinbergen",
+    "back": "**D. Ragnar Frisch and Jan Tinbergen**\n\nThe very first Economics Nobel Memorial Prize in 1969 was awarded jointly to **Ragnar Frisch** (who coined the terms *microeconomics* and *macroeconomics*) and **Jan Tinbergen** for pioneering dynamic econometric modeling."
+  },
+  {
+    "id": "seed-3.1-1",
+    "topicCode": "3.1",
+    "front": "For a moderately skewed distribution, the Arithmetic Mean is $42$ and the Median is $40$. Using Karl Pearson's empirical relationship, what is the approximate Mode and direction of skewness?\n\nA. Mode $= 36$, positively skewed\n\nB. Mode $= 36$, negatively skewed\n\nC. Mode $= 44$, positively skewed\n\nD. Mode $= 46$, negatively skewed",
+    "back": "**A. Mode $= 36$, positively skewed**\n\nUsing $\\text{Mode} \\approx 3\\,\\text{Median} - 2\\,\\text{Mean} = 3(40) - 2(42) = 120 - 84 = 36$. Since $\\text{Mean } (42) > \\text{Median } (40) > \\text{Mode } (36)$, the distribution is **positively (right) skewed**."
+  },
+  {
+    "id": "seed-3.1-2",
+    "topicCode": "3.1",
+    "front": "Suppose a variable $X$ has mean $\\bar{X} = 15$ and standard deviation $\\sigma_X = 4$. If we define $Y = 25 - 3X$, what are the mean and variance of $Y$ respectively?\n\nA. Mean $= -20$, Variance $= 144$\n\nB. Mean $= -20$, Variance $= 169$\n\nC. Mean $= -20$, Variance $= -12$\n\nD. Mean $= 20$, Variance $= 36$",
+    "back": "**A. Mean $= -20$, Variance $= 144$**\n\nMean responds to both origin and scale: $\\bar{Y} = 25 - 3(15) = -20$. Variance is invariant to origin ($+25$) and scales with $b^2$: $Var(Y) = (-3)^2 \\sigma_X^2 = 9 \\times 4^2 = 9 \\times 16 = 144$."
+  },
+  {
+    "id": "seed-3.2-1",
+    "topicCode": "3.2",
+    "front": "Firm A has mean daily wage Rs. $500$ with standard deviation Rs. $25$, while Firm B has mean daily wage Rs. $800$ with standard deviation Rs. $32$. Which firm exhibits greater **consistency** in wage payments?\n\nA. Firm B ($CV = 4\\%$ vs. $5\\%$)\n\nB. Firm A ($CV = 5\\%$ vs. $4\\%$)\n\nC. Firm A (lower standard deviation Rs. $25 <$ Rs. $32$)\n\nD. Both are equally consistent",
+    "back": "**A. Firm B ($CV = 4\\%$ vs. $5\\%$)**\n\n$CV_A = \\frac{25}{500} \\times 100\\% = 5\\%$, whereas $CV_B = \\frac{32}{800} \\times 100\\% = 4\\%$. Lower $CV$ implies lower relative variability and **greater consistency**, so Firm B is more consistent despite a larger absolute SD."
+  },
+  {
+    "id": "seed-3.2-2",
+    "topicCode": "3.2",
+    "front": "In a dataset, the first quartile is $Q_1 = 24$ and the third quartile is $Q_3 = 44$. According to **Tukey's rule**, any observation exceeding what **upper fence** is flagged as a mild outlier?\n\nA. $74$\n\nB. $64$\n\nC. $54$\n\nD. $104$",
+    "back": "**A. $74$**\n\n$IQR = Q_3 - Q_1 = 44 - 24 = 20$. Tukey's upper mild outlier fence is $Q_3 + 1.5 \\times IQR = 44 + 1.5(20) = 44 + 30 = 74$."
+  },
+  {
+    "id": "seed-3.3-1",
+    "topicCode": "3.3",
+    "front": "If the Arithmetic Mean of two positive numbers is $25$ and their Geometric Mean is $20$, what is their **Harmonic Mean**?\n\nA. $16$\n\nB. $15$\n\nC. $22.5$\n\nD. $18$",
+    "back": "**A. $16$**\n\nFor $n = 2$ positive numbers, $GM^2 = AM \\times HM \\implies 20^2 = 25 \\times HM \\implies 400 = 25 \\times HM \\implies HM = 16$. (Notice $AM=25 > GM=20 > HM=16$; the numbers are $10$ and $40$.)"
+  },
+  {
+    "id": "seed-3.3-2",
+    "topicCode": "3.3",
+    "front": "A trader spends Rs. $1,200$ buying wheat at Rs. $20/\\text{kg}$ in Month 1 and another Rs. $1,200$ buying wheat at Rs. $30/\\text{kg}$ in Month 2. What is the **average price paid per kg** across both months?\n\nA. Rs. $24/\\text{kg}$\n\nB. Rs. $25/\\text{kg}$\n\nC. Rs. $24.5/\\text{kg}$\n\nD. Rs. $26/\\text{kg}$",
+    "back": "**A. Rs. $24/\\text{kg}$**\n\nBecause **rupee expenditure** (numerator) is fixed at Rs. $1,200$ each month, the appropriate average is the **Harmonic Mean**: $HM = \\frac{2(20)(30)}{20 + 30} = \\frac{1200}{50} = 24\\text{ Rs./kg}$. Check directly: total spent $=$ Rs. $2,400$ for $60 + 40 = 100\\text{ kg} \\implies 2400/100 = 24$."
+  },
+  {
+    "id": "seed-3.4-1",
+    "topicCode": "3.4",
+    "front": "For a random variable $X$, the fourth central moment is $\\mu_4 = 162$ and the standard deviation is $\\sigma = 3$. What are Pearson's kurtosis ($\\beta_2$) and Fisher's excess kurtosis ($\\gamma_2$)?\n\nA. $\\beta_2 = 2,\\; \\gamma_2 = -1$ (Platykurtic)\n\nB. $\\beta_2 = 18,\\; \\gamma_2 = 15$ (Leptokurtic)\n\nC. $\\beta_2 = 6,\\; \\gamma_2 = 3$ (Leptokurtic)\n\nD. $\\beta_2 = 3,\\; \\gamma_2 = 0$ (Mesokurtic)",
+    "back": "**A. $\\beta_2 = 2,\\; \\gamma_2 = -1$ (Platykurtic)**\n\nSince $\\sigma = 3$, the second central moment (variance) is $\\mu_2 = \\sigma^2 = 9$. Thus $\\beta_2 = \\frac{\\mu_4}{\\mu_2^2} = \\frac{162}{9^2} = \\frac{162}{81} = 2$, and $\\gamma_2 = \\beta_2 - 3 = 2 - 3 = -1 < 0$ (platykurtic)."
+  },
+  {
+    "id": "seed-3.4-2",
+    "topicCode": "3.4",
+    "front": "Suppose the first three raw moments of a distribution about the origin are $\\mu'_1 = 2$, $\\mu'_2 = 10$, and $\\mu'_3 = 46$. What is the third central moment $\\mu_3$?\n\nA. $2$\n\nB. $-2$\n\nC. $6$\n\nD. $10$",
+    "back": "**A. $2$**\n\nUsing $\\mu_3 = \\mu'_3 - 3\\mu'_2\\mu'_1 + 2(\\mu'_1)^3 = 46 - 3(10)(2) + 2(2)^3 = 46 - 60 + 16 = 2$."
+  },
+  {
+    "id": "seed-3.5-1",
+    "topicCode": "3.5",
+    "front": "For a sample of observations, $Cov(X, Y) = -60$, $Var(X) = 25$, and $Var(Y) = 225$. What is Karl Pearson's correlation coefficient $r$?\n\nA. $-0.80$\n\nB. $-0.40$\n\nC. $+0.80$\n\nD. $-0.01$",
+    "back": "**A. $-0.80$**\n\n$\\sigma_X = \\sqrt{25} = 5$ and $\\sigma_Y = \\sqrt{225} = 15$. Thus $r = \\frac{Cov(X,Y)}{\\sigma_X \\sigma_Y} = \\frac{-60}{5 \\times 15} = \\frac{-60}{75} = -0.80$."
+  },
+  {
+    "id": "seed-3.5-2",
+    "topicCode": "3.5",
+    "front": "The correlation coefficient between $X$ and $Y$ is $r_{XY} = +0.72$. If $U = 100 - 5X$ and $V = 20 + 4Y$, what is the correlation coefficient $r_{UV}$?\n\nA. $-0.72$\n\nB. $+0.72$\n\nC. $-0.90$\n\nD. $+0.576$",
+    "back": "**A. $-0.72$**\n\nOrigin shifts ($100, 20$) and scale magnitudes ($5, 4$) cancel out, leaving only the sign product $\\operatorname{sgn}(b \\cdot d) = \\operatorname{sgn}((-5)(+4)) = -1$. Hence $r_{UV} = -0.72$."
+  },
+  {
+    "id": "seed-3.6-1",
+    "topicCode": "3.6",
+    "front": "Two sample regression equations are given as $4X - 5Y + 33 = 0$ and $20X - 9Y - 107 = 0$. Identify the sample means $(\\bar{X}, \\bar{Y})$ and the correlation coefficient $r$:\n\nA. $(\\bar{X}, \\bar{Y}) = (13, 17)$ and $r = +0.60$\n\nB. $(\\bar{X}, \\bar{Y}) = (13, 17)$ and $r = -0.60$\n\nC. $(\\bar{X}, \\bar{Y}) = (17, 13)$ and $r = +0.60$\n\nD. $(\\bar{X}, \\bar{Y}) = (13, 17)$ and $r = +1.67$",
+    "back": "**A. $(\\bar{X}, \\bar{Y}) = (13, 17)$ and $r = +0.60$**\n\nBoth lines intersect at $(\\bar{X}, \\bar{Y})$: solving $4X - 5Y = -33$ and $20X - 9Y = 107$ gives $16Y = 272 \\implies \\bar{Y} = 17$ and $\\bar{X} = 13$. Next, test which line is $Y$ on $X$: treating the first as $Y = 0.8X + 6.6$ gives $b_{yx} = 0.8$, and the second as $X = 0.45Y + 5.35$ gives $b_{xy} = 0.45$. Since $b_{yx} \\cdot b_{xy} = 0.8 \\times 0.45 = 0.36 \\le 1$ (reversing would give $\\frac{20}{9} \\times \\frac{5}{4} > 1$!), this assignment is valid and $r = +\\sqrt{0.36} = +0.60$."
+  },
+  {
+    "id": "seed-3.6-2",
+    "topicCode": "3.6",
+    "front": "In a simple linear regression $Y_i = \\beta_0 + \\beta_1 X_i + u_i$ estimated on $n = 27$ observations, Total Sum of Squares is $TSS = 200$ and Residual Sum of Squares is $RSS = 50$. What are $R^2$ and the overall $F$-statistic?\n\nA. $R^2 = 0.75$ and $F = 75$\n\nB. $R^2 = 0.25$ and $F = 75$\n\nC. $R^2 = 0.75$ and $F = 25$\n\nD. $R^2 = 0.75$ and $F = 81$",
+    "back": "**A. $R^2 = 0.75$ and $F = 75$**\n\n$ESS = TSS - RSS = 200 - 50 = 150$, so $R^2 = \\frac{ESS}{TSS} = \\frac{150}{200} = 0.75$. With $k = 2$ parameters, $df_1 = k - 1 = 1$ and $df_2 = n - k = 27 - 2 = 25$. Thus $F = \\frac{150 / 1}{50 / 25} = \\frac{150}{2} = 75$."
+  },
+  {
+    "id": "seed-3.7-1",
+    "topicCode": "3.7",
+    "front": "Which assumption is **NOT** required for OLS estimators to be **BLUE** under the Gauss-Markov Theorem?\n\nA. The error term $u_i$ follows a Normal distribution\n\nB. Zero conditional mean $E(u_i \\mid X) = 0$\n\nC. Homoscedasticity: $Var(u_i \\mid X) = \\sigma^2$\n\nD. No serial correlation: $Cov(u_i, u_j \\mid X) = 0$ for $i \\ne j$",
+    "back": "**A. The error term $u_i$ follows a Normal distribution**\n\nGauss-Markov requires linearity in parameters, zero conditional mean/exogeneity, no perfect multicollinearity, $Var(X)>0$, homoscedasticity, and no autocorrelation. Normality ($u_i \\sim N(0,\\sigma^2)$) is only needed for exact finite-sample $t$ and $F$ hypothesis tests."
+  },
+  {
+    "id": "seed-3.7-2",
+    "topicCode": "3.7",
+    "front": "In a time-series regression model, if the estimated first-order autocorrelation coefficient is $\\hat{\\rho} = +0.75$, the approximate **Durbin-Watson $d$ statistic** is:\n\nA. $0.50$\n\nB. $1.50$\n\nC. $3.50$\n\nD. $2.00$",
+    "back": "**A. $0.50$**\n\nUsing $d \\approx 2(1 - \\hat{\\rho}) = 2(1 - 0.75) = 0.50$ (close to $0$, indicating strong positive autocorrelation)."
+  },
+  {
+    "id": "seed-3.8-1",
+    "topicCode": "3.8",
+    "front": "A discrete random variable $X$ follows a Poisson distribution such that $P(X = 2) = 2 \\cdot P(X = 1)$. What is the **standard deviation** of $X$?\n\nA. $4$\n\nB. $2$\n\nC. $16$\n\nD. $1$",
+    "back": "**B. $2$**\n\nUsing $P(X = x) = \\frac{e^{-\\lambda} \\lambda^x}{x!}$, the condition $\\frac{e^{-\\lambda} \\lambda^2}{2!} = 2 \\cdot \\frac{e^{-\\lambda} \\lambda^1}{1!}$ gives $\\frac{\\lambda}{2} = 2 \\implies \\lambda = 4$. In a Poisson distribution, Mean $= \\text{Variance} = \\lambda = 4$, so the **standard deviation** is $\\sqrt{4} = 2$."
+  },
+  {
+    "id": "seed-3.8-2",
+    "topicCode": "3.8",
+    "front": "If $Z \\sim N(0, 1)$ and $V \\sim \\chi^2_{12}$ are independent random variables, what exact distribution does $W = \\frac{Z^2}{V / 12}$ follow?\n\nA. $t$-distribution with $12$ degrees of freedom\n\nB. $\\chi^2$-distribution with $13$ degrees of freedom\n\nC. $F$-distribution with $(1, 12)$ degrees of freedom\n\nD. $F$-distribution with $(12, 1)$ degrees of freedom",
+    "back": "**C. $F$-distribution with $(1, 12)$ degrees of freedom**\n\nSince $Z \\sim N(0,1)$, we have $Z^2 \\sim \\chi^2_1$. Dividing two independent chi-square variables by their respective degrees of freedom gives $W = \\frac{Z^2 / 1}{V / 12} \\sim F_{1, 12}$ (which also equals $t_{12}^2$)."
+  },
+  {
+    "id": "seed-3.9-1",
+    "topicCode": "3.9",
+    "front": "A researcher studying rural household credit selects 12 districts randomly from a state and surveys **every** household inside those 12 selected districts. Which sampling design is being used, and how is it classified?\n\nA. Cluster Sampling; a non-probability sampling method\n\nB. Cluster Sampling; a probability (random) sampling method\n\nC. Stratified Random Sampling; a probability sampling method\n\nD. Quota Sampling; a non-probability sampling method",
+    "back": "**B. Cluster Sampling; a probability (random) sampling method**\n\nDividing the population into natural geographic clusters (districts), randomly drawing some clusters, and surveying all units within those selected clusters is **Cluster Sampling**, which is a **probability (random)** sampling method (unlike convenience, quota, and snowball sampling)."
+  },
+  {
+    "id": "seed-3.9-2",
+    "topicCode": "3.9",
+    "front": "A finite population of size $N = 101$ has variance $\\sigma^2 = 105$. A random sample of size $n = 21$ is drawn using **Simple Random Sampling Without Replacement (SRSWOR)**. Using the finite population correction factor $\\frac{N - n}{N - 1}$, what is $Var(\\bar{x})$?\n\nA. $5.0$\n\nB. $4.0$\n\nC. $0.8$\n\nD. $3.96$",
+    "back": "**B. $4.0$**\n\nUnder SRSWR, $Var(\\bar{x}) = \\frac{\\sigma^2}{n} = \\frac{105}{21} = 5.0$. Under SRSWOR, multiply by the FPC factor $\\frac{N - n}{N - 1} = \\frac{101 - 21}{101 - 1} = \\frac{80}{100} = 0.8$. Hence $Var(\\bar{x})_{WOR} = 5.0 \\times 0.8 = 4.0$."
+  },
+  {
+    "id": "seed-3.10-1",
+    "topicCode": "3.10",
+    "front": "A researcher draws a random sample of size $n = 100$ from a population with standard deviation $\\sigma = 500$ to estimate the population mean. If she wants to **halve** the Standard Error of the sample mean, what new sample size $n$ is required?\n\nA. $200$\n\nB. $400$\n\nC. $50$\n\nD. $1000$",
+    "back": "**B. $400$**\n\nInitially $SE(\\bar{X}) = \\frac{500}{\\sqrt{100}} = 50$. Since $SE(\\bar{X}) = \\frac{\\sigma}{\\sqrt{n}} \\propto \\frac{1}{\\sqrt{n}}$, halving the Standard Error (to $25$) requires doubling $\\sqrt{n}$ from $10$ to $20$, which means **quadrupling** $n$ to $20^2 = 400$."
+  },
+  {
+    "id": "seed-3.10-2",
+    "topicCode": "3.10",
+    "front": "For a random sample from $N(\\mu, \\sigma^2)$, compare $\\hat{\\sigma}_{MLE}^2 = \\frac{1}{n}\\sum (X_i - \\bar{X})^2$ and $s^2 = \\frac{1}{n-1}\\sum (X_i - \\bar{X})^2$. Which statement is **TRUE**?\n\nA. Both $\\hat{\\sigma}_{MLE}^2$ and $s^2$ are unbiased estimators of $\\sigma^2$\n\nB. $s^2$ is unbiased for $\\sigma^2$, whereas $s = \\sqrt{s^2}$ is slightly biased downward for $\\sigma$ due to Jensen's inequality\n\nC. $\\hat{\\sigma}_{MLE}^2$ always has strictly larger variance than $s^2$\n\nD. Dividing by $n - 1$ makes $s^2$ inconsistent as $n \\to \\infty$",
+    "back": "**B. $s^2$ is unbiased for $\\sigma^2$, whereas $s = \\sqrt{s^2}$ is slightly biased downward for $\\sigma$ due to Jensen's inequality**\n\nBessel's correction ($n - 1$) makes $s^2$ unbiased for $\\sigma^2$ ($E[s^2] = \\sigma^2$), whereas because $\\sqrt{\\cdot}$ is strictly concave, Jensen's inequality yields $E[s] = E[\\sqrt{s^2}] < \\sqrt{E[s^2]} = \\sigma$. Note also that $Var(\\hat{\\sigma}_{MLE}^2) = \\left(\\frac{n-1}{n}\\right)^2 Var(s^2) < Var(s^2)$."
+  },
+  {
+    "id": "seed-3.11-1",
+    "topicCode": "3.11",
+    "front": "An economist tests $H_0$: a wage subsidy has zero employment effect against $H_1$: it alters employment. The sample gives a $p$-value of $0.032$ at significance level $\\alpha = 0.05$. Which conclusion is **correct**?\n\nA. Fail to reject $H_0$; there is a $3.2\\%$ chance that $H_0$ is true\n\nB. Reject $H_0$; assuming $H_0$ is true, obtaining a test statistic at least as extreme as the observed one has probability $0.032$\n\nC. Reject $H_0$; the Type II error probability $\\beta$ equals $0.032$\n\nD. Accept $H_1$; the Power of the test equals $1 - 0.032 = 0.968$",
+    "back": "**B. Reject $H_0$; assuming $H_0$ is true, obtaining a test statistic at least as extreme as the observed one has probability $0.032$**\n\nSince $p = 0.032 \\le \\alpha = 0.05$, we **reject $H_0$**. By definition, the $p$-value is the probability of observing data at least as extreme as the sample *assuming $H_0$ is true*—it is neither $P(H_0 \\text{ true})$, nor $\\beta$, nor $1 - \\text{Power}$."
+  },
+  {
+    "id": "seed-3.11-2",
+    "topicCode": "3.11",
+    "front": "A survey cross-tabulates household income class ($3$ categories) against primary savings asset ($4$ categories) to run a $\\chi^2$ test of independence. What are the degrees of freedom of the test statistic?\n\nA. $12$\n\nB. $11$\n\nC. $6$\n\nD. $5$",
+    "back": "**C. $6$**\n\nFor an $r \\times c$ contingency table test of independence, the degrees of freedom are $(r - 1)(c - 1) = (3 - 1)(4 - 1) = 2 \\times 3 = 6$."
+  },
+  {
+    "id": "seed-3.12-1",
+    "topicCode": "3.12",
+    "front": "The Reserve Bank of India compiles annual fiscal deficit, state GDP, and inflation for the **exact same** 28 Indian states each year from 2010 to 2025. What kind of dataset is this?\n\nA. Pure Cross-Sectional Data\n\nB. Time Series Data\n\nC. Pooled Cross-Sectional Data\n\nD. Longitudinal (Panel) Data",
+    "back": "**D. Longitudinal (Panel) Data**\n\nTracking the **same** $N = 28$ cross-sectional entities (states) across $T = 16$ consecutive time periods creates a two-dimensional **Longitudinal (Panel) Dataset** $(Y_{it}, X_{it})$."
+  },
+  {
+    "id": "seed-3.12-2",
+    "topicCode": "3.12",
+    "front": "In the panel model $Y_{it} = \\beta_0 + \\beta_1 X_{it} + \\beta_2 Z_i + a_i + u_{it}$, where $Z_i$ is an observed **time-invariant** state attribute (such as coastline length), what happens under the **Fixed Effects (Within)** estimator?\n\nA. Both $\\beta_1$ and $\\beta_2$ are estimated with smaller standard errors than Random Effects\n\nB. $Z_i$ and $a_i$ are both eliminated by within-entity demeaning, so $\\beta_2$ cannot be identified\n\nC. Random Effects also sweeps out $Z_i$ completely\n\nD. Fixed Effects becomes biased whenever $Cov(a_i, X_{it}) \\ne 0$",
+    "back": "**B. $Z_i$ and $a_i$ are both eliminated by within-entity demeaning, so $\\beta_2$ cannot be identified**\n\nBecause $Z_i$ is constant over time for entity $i$, its within-entity mean equals itself ($\\bar{Z}_i = Z_i$), so $Z_i - \\bar{Z}_i = 0$. Within-demeaning wipes out both unobserved $a_i$ and observed time-invariant $Z_i$, preventing estimation of $\\beta_2$."
+  },
+  {
+    "id": "seed-3.13-1",
+    "topicCode": "3.13",
+    "front": "A recurring surge in jewelry and electronics sales across India every October–November during Diwali, followed by a slowdown in January, represents which time series component?\n\nA. Secular Trend ($T_t$)\n\nB. Seasonal Variation ($S_t$)\n\nC. Cyclical Variation ($C_t$)\n\nD. Irregular Component ($I_t$)",
+    "back": "**B. Seasonal Variation ($S_t$)**\n\nPredictable calendar fluctuations repeating every year within a fixed period $\\le 12$ months (such as festival seasons or monsoons) constitute **Seasonal Variation ($S_t$)**."
+  },
+  {
+    "id": "seed-3.13-2",
+    "topicCode": "3.13",
+    "front": "Consider the pure **Random Walk** $Y_t = Y_{t-1} + \\varepsilon_t$ with $Y_0 = 0$ and $\\varepsilon_t \\sim WN(0, \\sigma^2)$. What is $Var(Y_t)$, and what is the integration order of $Y_t$?\n\nA. $Var(Y_t) = \\sigma^2$ for all $t$; $I(0)$ stationary\n\nB. $Var(Y_t) = t\\sigma^2$ (grows linearly with $t$); $I(1)$ non-stationary\n\nC. $Var(Y_t) = \\sigma^2 / t$; $I(2)$ non-stationary\n\nD. $Var(Y_t) = t^2 \\sigma^2$; $I(0)$ stationary",
+    "back": "**B. $Var(Y_t) = t\\sigma^2$ (grows linearly with $t$); $I(1)$ non-stationary**\n\nBy recursive substitution, $Y_t = \\sum_{s=1}^t \\varepsilon_s$, so $Var(Y_t) = t\\sigma^2$ grows with time $t$ (violating constant variance). Since $\\Delta Y_t = \\varepsilon_t$ is stationary $I(0)$, $Y_t$ is integrated of order $1$, denoted **$I(1)$**."
+  },
+  {
+    "id": "seed-4.1-1",
+    "topicCode": "4.1",
+    "front": "Let $A = \\{1, 2, 3, 4\\}$. How many relations on $A$ are both reflexive and symmetric?\n\nA. $2^6 = 64$\n\nB. $2^{10} = 1024$\n\nC. $2^{12} = 4096$\n\nD. $2^4 = 16$",
+    "back": "**A. $2^6 = 64$**\n\nA reflexive relation must include all 4 diagonal pairs $(i, i)$. A symmetric relation requires $(i, j) \\in R \\iff (j, i) \\in R$. The number of unordered pairs $\\{i, j\\}$ with $i \\neq j$ from 4 elements is $\\binom{4}{2} = 6$. Each such pair can independently be included or not, giving $2^6 = 64$ relations."
+  },
+  {
+    "id": "seed-4.1-2",
+    "topicCode": "4.1",
+    "front": "In consumer theory, a rational preference relation $\\succsim$ on a consumption set $X$ must satisfy which of the following properties?\n\nA. Completeness and transitivity\n\nB. Reflexivity and symmetry\n\nC. Antisymmetry and transitivity\n\nD. Symmetry and completeness",
+    "back": "**A. Completeness and transitivity**\n\nA rational preference relation requires **completeness** (any two bundles can be compared: $x \\succsim y$ or $y \\succsim x$) and **transitivity** ($x \\succsim y$ and $y \\succsim z \\Rightarrow x \\succsim z$). Symmetry would imply indifference between all bundles, which is not required. Antisymmetry applies to partial orders, not preferences."
+  },
+  {
+    "id": "seed-4.2-1",
+    "topicCode": "4.2",
+    "front": "What is the difference between a necessary and a sufficient condition?",
+    "back": "If $A$ implies $B$, then $A$ is sufficient for $B$, and $B$ is necessary for $A$. Neither implication automatically runs in reverse."
+  },
+  {
+    "id": "seed-4.2-2",
+    "topicCode": "4.2",
+    "front": "How does the discriminant classify roots of a real quadratic?",
+    "back": "For $ax^2+bx+c=0$ with $a\\ne0$, $D=b^2-4ac$. If $D>0$, two distinct real roots; if $D=0$, a repeated real root; if $D<0$, two nonreal complex conjugate roots."
+  },
+  {
+    "id": "seed-4.3-1",
+    "topicCode": "4.3",
+    "front": "When does a function have an inverse on its image?",
+    "back": "When it is one-to-one: distinct inputs give distinct outputs. Strict monotonicity on an interval is a sufficient condition."
+  },
+  {
+    "id": "seed-4.3-2",
+    "topicCode": "4.3",
+    "front": "State the product and power rules for logarithms.",
+    "back": "For $x,y>0$, $\\ln(xy)=\\ln x+\\ln y$ and $\\ln(x^a)=a\\ln x$. The domain of the real logarithm contains only positive arguments."
+  },
+  {
+    "id": "seed-4.4-1",
+    "topicCode": "4.4",
+    "front": "What is the second-order Taylor approximation of f near a?",
+    "back": "$f(x)\\approx f(a)+f'(a)(x-a)+\\frac{1}{2}f''(a)(x-a)^2$. The error depends on higher derivatives and the distance from $a$."
+  },
+  {
+    "id": "seed-4.4-2",
+    "topicCode": "4.4",
+    "front": "State the binomial theorem for a nonnegative integer n.",
+    "back": "$(x+y)^n=\\sum_{k=0}^{n}\\binom{n}{k}x^{n-k}y^k$, where $\\binom{n}{k}=n!/[k!(n-k)!]$."
+  },
+  {
+    "id": "seed-4.5-1",
+    "topicCode": "4.5",
+    "front": "What makes a set convex?",
+    "back": "Every line segment between any two points of the set remains inside it: $\\lambda x+(1-\\lambda)y$ belongs to the set for all $\\lambda\\in[0,1]$."
+  },
+  {
+    "id": "seed-4.5-2",
+    "topicCode": "4.5",
+    "front": "What is the difference between concavity and quasiconcavity?",
+    "back": "Concavity requires $f(\\lambda x+(1-\\lambda)y)\\ge\\lambda f(x)+(1-\\lambda)f(y)$. Quasiconcavity only requires this value to be at least $\\min\\{f(x),f(y)\\}$. Concavity implies quasiconcavity."
+  },
+  {
+    "id": "seed-4.6-1",
+    "topicCode": "4.6",
+    "front": "What is a homogeneous function of degree k?",
+    "back": "A function satisfying $f(tx)=t^k f(x)$ for positive $t$. For a production function, $k=1$ gives constant returns to scale, $k>1$ increasing, and $k<1$ decreasing."
+  },
+  {
+    "id": "seed-4.6-2",
+    "topicCode": "4.6",
+    "front": "State Euler's theorem for a differentiable homogeneous function.",
+    "back": "If $f$ is homogeneous of degree $k$, then $\\sum_i x_i\\partial f/\\partial x_i=kf(x)$. With degree one and marginal-product factor payments, total output is exhausted."
+  },
+  {
+    "id": "seed-4.7-1",
+    "topicCode": "4.7",
+    "front": "For a demand function $Q = 100 - 2P$, the price elasticity of demand at $P = 20$ is:\n\nA. $-2/3$\n\nB. $-2$\n\nC. $-1$\n\nD. $-3/2$",
+    "back": "**A. $-2/3$**\n\nAt $P = 20$: $Q = 100 - 40 = 60$. The slope $dQ/dP = -2$. Elasticity: $\\varepsilon_d = (dQ/dP)(P/Q) = (-2)(20/60) = -40/60 = -2/3$. Since $|\\varepsilon_d| < 1$, demand is inelastic at this point."
+  },
+  {
+    "id": "seed-4.7-2",
+    "topicCode": "4.7",
+    "front": "Evaluate: $\\lim_{x \\to 0} \\frac{\\sin x - x}{x^3}$\n\nA. $-1/6$\n\nB. $0$\n\nC. $1/6$\n\nD. Does not exist",
+    "back": "**A. $-1/6$**\n\nThis is $0/0$ form. Apply L'Hôpital's: $\\lim \\frac{\\cos x - 1}{3x^2}$ (still $0/0$). Again: $\\lim \\frac{-\\sin x}{6x}$ (still $0/0$). Again: $\\lim \\frac{-\\cos x}{6} = -1/6$. Alternatively, use the Maclaurin expansion $\\sin x = x - x^3/6 + \\cdots$, so $(\\sin x - x)/x^3 \\to -1/6$."
+  },
+  {
+    "id": "seed-4.8-1",
+    "topicCode": "4.8",
+    "front": "A consumer maximizes $U = x^{1/2} y^{1/2}$ subject to $2x + 4y = 100$. The optimal consumption bundle $(x^*, y^*)$ is:\n\nA. $(25, 12.5)$\n\nB. $(50, 25)$\n\nC. $(20, 15)$\n\nD. $(30, 10)$",
+    "back": "**A. $(25, 12.5)$**\n\nFor CD utility $U = x^\\alpha y^\\beta$ with $\\alpha = \\beta = 1/2$: expenditure share on $x$ is $\\alpha/(\\alpha + \\beta) = 1/2$. So $p_x x^* = (1/2) \\times 100 = 50 \\Rightarrow x^* = 50/2 = 25$. $p_y y^* = 50 \\Rightarrow y^* = 50/4 = 12.5$."
+  },
+  {
+    "id": "seed-4.8-2",
+    "topicCode": "4.8",
+    "front": "A firm minimizes cost $C = w_1 x_1 + w_2 x_2$ subject to producing output $Q = x_1^{0.5} x_2^{0.5} = 100$ with $w_1 = 4, w_2 = 1$. The cost-minimizing input combination is:\n\nA. $x_1 = 50, x_2 = 200$\n\nB. $x_1 = 100, x_2 = 100$\n\nC. $x_1 = 200, x_2 = 50$\n\nD. $x_1 = 25, x_2 = 400$",
+    "back": "**A. $x_1 = 50, x_2 = 200$**\n\nMRTS = $MP_1/MP_2 = (0.5 x_1^{-0.5} x_2^{0.5})/(0.5 x_1^{0.5} x_2^{-0.5}) = x_2/x_1$. Setting MRTS = $w_1/w_2$: $x_2/x_1 = 4/1 = 4 \\Rightarrow x_2 = 4x_1$. Substituting into constraint: $x_1^{0.5}(4x_1)^{0.5} = 2x_1 = 100 \\Rightarrow x_1 = 50, x_2 = 200$."
+  },
+  {
+    "id": "seed-4.9-1",
+    "topicCode": "4.9",
+    "front": "If the marginal cost function is $MC(Q) = 6Q + 4$ and the fixed cost is ₹100, what is the total cost function $TC(Q)$?\n\nA. $TC(Q) = 3Q^2 + 4Q + 100$\n\nB. $TC(Q) = 6Q^2 + 4Q + 100$\n\nC. $TC(Q) = 3Q^2 + 4Q$\n\nD. $TC(Q) = 6Q + 4$",
+    "back": "**A. $TC(Q) = 3Q^2 + 4Q + 100$**\n\n$TC(Q) = \\int MC(Q) \\, dQ + FC = \\int (6Q + 4) dQ + 100 = 3Q^2 + 4Q + C$. Since $TC(0) = FC = 100$, $C = 100$. Thus $TC(Q) = 3Q^2 + 4Q + 100$."
+  },
+  {
+    "id": "seed-4.9-2",
+    "topicCode": "4.9",
+    "front": "Given a linear demand $P = 20 - 2Q$ and market equilibrium at $P^* = 8, Q^* = 6$, the consumer surplus is:\n\nA. ₹36\n\nB. ₹48\n\nC. ₹72\n\nD. ₹24",
+    "back": "**A. ₹36**\n\nFor linear demand, $CS = \\frac{1}{2}(P_{\\max} - P^*) \\times Q^* = \\frac{1}{2}(20 - 8)(6) = \\frac{1}{2}(12)(6) = 36$. Alternatively, $CS = \\int_0^6 (20 - 2Q) dQ - 8 \\times 6 = [20Q - Q^2]_0^6 - 48 = (120 - 36) - 48 = 36$."
+  },
+  {
+    "id": "seed-4.10-1",
+    "topicCode": "4.10",
+    "front": "Consider the first-order difference equation $y_t = -0.6\\,y_{t-1} + 32$ with initial condition $y_0 = 50$. What is the intertemporal equilibrium $y^*$ and the nature of its time path?\n\nA. $y^* = 80$, monotonic convergence\n\nB. $y^* = 20$, explosive oscillations\n\nC. $y^* = 20$, damped oscillations converging to $20$\n\nD. $y^* = 53.33$, damped monotonic convergence",
+    "back": "**C. $y^* = 20$, damped oscillations converging to $20$**\n\nThe stationary equilibrium is $y^* = \\frac{32}{1 - (-0.6)} = \\frac{32}{1.6} = 20$. Thus $y_t = (50 - 20)(-0.6)^t + 20 = 30(-0.6)^t + 20$. Since $-1 < -0.6 < 0$, the path exhibits damped oscillations converging to $20$."
+  },
+  {
+    "id": "seed-4.10-2",
+    "topicCode": "4.10",
+    "front": "In a Cobweb market model where $Q_{dt} = 100 - 4P_t$ and $Q_{st} = -20 + 2P_{t-1}$, what is the equilibrium price $P^*$ and dynamic stability behavior?\n\nA. $P^* = 20$; prices converge via damped oscillations because $d = 2 < b = 4$\n\nB. $P^* = 20$; prices diverge via explosive oscillations because $b > d$\n\nC. $P^* = 30$; prices oscillate with constant amplitude\n\nD. $P^* = 15$; prices converge monotonically without oscillating",
+    "back": "**A. $P^* = 20$; prices converge via damped oscillations because $d = 2 < b = 4$**\n\nEquating $Q_{dt} = Q_{st}$ gives $100 - 4P_t = -20 + 2P_{t-1} \\implies P_t = -0.5 P_{t-1} + 30$. Equilibrium is $P^* = \\frac{120}{6} = 20$. Because the root is $-0.5 \\in (-1, 0)$ (since $d = 2 < b = 4$), prices converge to $20$ through damped oscillations."
+  },
+  {
+    "id": "seed-4.11-1",
+    "topicCode": "4.11",
+    "front": "What are the **order** and **degree** respectively of the differential equation $\\left(\\frac{d^2 y}{dt^2}\\right)^3 + 5\\left(\\frac{dy}{dt}\right)^4 + y = \\sin t$?\n\nA. Order $3$, Degree $2$\n\nB. Order $2$, Degree $3$\n\nC. Order $2$, Degree $4$\n\nD. Order $4$, Degree $3$",
+    "back": "**B. Order $2$, Degree $3$**\n\nThe highest derivative present is $\\frac{d^2 y}{dt^2}$ (order $= 2$), and its exponent (degree) is $3$. The power $4$ on the lower-order derivative $\\frac{dy}{dt}$ does not determine the degree."
+  },
+  {
+    "id": "seed-4.11-2",
+    "topicCode": "4.11",
+    "front": "Find the definite solution $y(t)$ to the first-order linear ODE $\\frac{dy}{dt} + 3y = 12$ given the initial condition $y(0) = 10$.\n\nA. $y(t) = 10 e^{-3t} + 4$\n\nB. $y(t) = 6 e^{3t} + 4$\n\nC. $y(t) = 6 e^{-3t} + 4$\n\nD. $y(t) = 4 e^{-3t} + 6$",
+    "back": "**C. $y(t) = 6 e^{-3t} + 4$**\n\nThe stationary equilibrium is $y^* = 12/3 = 4$. With integrating factor $e^{3t}$, $y(t) = (y(0) - y^*)e^{-3t} + y^* = (10 - 4)e^{-3t} + 4 = 6e^{-3t} + 4$, which converges monotonically to $4$."
+  },
+  {
+    "id": "seed-4.12-1",
+    "topicCode": "4.12",
+    "front": "If $A$ is a $3 \\times 3$ non-singular matrix such that $\\det(A) = 4$, what is the value of $\\det(2 A^{-1})$?\n\nA. $1/2$\n\nB. $8$\n\nC. $2$\n\nD. $32$",
+    "back": "**C. $2$**\n\nUsing $\\det(kB) = k^n \\det(B)$ for $n = 3$ and $\\det(A^{-1}) = 1/\\det(A)$: $\\det(2 A^{-1}) = 2^3 \\cdot \\frac{1}{\\det(A)} = 8 \\cdot \\frac{1}{4} = 2$."
+  },
+  {
+    "id": "seed-4.12-2",
+    "topicCode": "4.12",
+    "front": "In Ordinary Least Squares (OLS) with an $n \\times k$ full-rank regressor matrix $X$, the residual-maker matrix $M = I_n - X(X^T X)^{-1} X^T$ is symmetric and idempotent ($M^2 = M$). What are its eigenvalues and rank?\n\nA. All eigenvalues equal $1$; $\\text{rank}(M) = n$\n\nB. Eigenvalues are $0$ (multiplicity $k$) and $1$ (multiplicity $n - k$); $\\text{rank}(M) = n - k$\n\nC. Eigenvalues are $-1$ and $+1$; $\\text{rank}(M) = k$\n\nD. All eigenvalues equal $0$; $\\text{rank}(M) = 0$",
+    "back": "**B. Eigenvalues are $0$ (multiplicity $k$) and $1$ (multiplicity $n - k$); $\\text{rank}(M) = n - k$**\n\nAny idempotent matrix has eigenvalues strictly in $\\{0, 1\\}$, and $\\text{rank}(M) = \\text{tr}(M) = \\text{tr}(I_n) - \\text{tr}(X(X^TX)^{-1}X^T) = n - \\text{tr}(I_k) = n - k$. Hence $n - k$ eigenvalues equal $1$ and $k$ equal $0$."
+  },
+  {
+    "id": "seed-4.13-1",
+    "topicCode": "4.13",
+    "front": "For a two-sector open Leontief economy with input coefficient matrix $A = \\begin{pmatrix} 0.2 & 0.4 \\\\ 0.3 & 0.5 \\end{pmatrix}$, are the **Hawkins-Simon conditions** satisfied?\n\nA. No, because $\\det(I - A) < 0$\n\nB. Yes, because $(1 - a_{11}) = 0.8 > 0$, $(1 - a_{22}) = 0.5 > 0$, and $\\det(I - A) = 0.28 > 0$\n\nC. No, because column sums exceed $1$\n\nD. Yes, because $\\det(A) = 0$",
+    "back": "**B. Yes, because $(1 - a_{11}) = 0.8 > 0$, $(1 - a_{22}) = 0.5 > 0$, and $\\det(I - A) = 0.28 > 0$**\n\n$I - A = \\begin{pmatrix} 0.8 & -0.4 \\\\ -0.3 & 0.5 \\end{pmatrix}$. Both diagonal elements are positive ($0.8 > 0, 0.5 > 0$) and $\\det(I - A) = (0.8)(0.5) - (-0.4)(-0.3) = 0.40 - 0.12 = 0.28 > 0$. Both Hawkins-Simon viability conditions hold."
+  },
+  {
+    "id": "seed-4.13-2",
+    "topicCode": "4.13",
+    "front": "For a square $n \\times n$ matrix $A$, the homogeneous system $Ax = 0$ has a **non-trivial solution** ($x \\ne 0$) if and only if:\n\nA. $\\det(A) \\ne 0$\n\nB. $A$ is symmetric\n\nC. $\\det(A) = 0$ (equivalently, $\\text{rank}(A) < n$)\n\nD. $\\text{trace}(A) = 0$",
+    "back": "**C. $\\det(A) = 0$ (equivalently, $\\text{rank}(A) < n$)**\n\nIf $\\det(A) \\ne 0$, $A^{-1}$ exists so $x = A^{-1}0 = 0$ uniquely. A non-zero solution exists if and only if $A$ is singular ($\\det(A) = 0$, i.e., $\\text{rank}(A) < n$)."
+  },
+  {
+    "id": "seed-4.14-1",
+    "topicCode": "4.14",
+    "front": "If a Primal Linear Programming problem has $4$ decision variables and $6$ structural inequality constraints (excluding non-negativity), how many decision variables and structural constraints will its **Dual** have?\n\nA. $4$ dual variables and $6$ dual constraints\n\nB. $6$ dual variables and $4$ dual constraints\n\nC. $10$ dual variables and $4$ dual constraints\n\nD. $6$ dual variables and $6$ dual constraints",
+    "back": "**B. $6$ dual variables and $4$ dual constraints**\n\nEach primal structural constraint generates one dual variable ($6$ variables), and each primal decision variable generates one dual structural constraint ($4$ constraints)."
+  },
+  {
+    "id": "seed-4.14-2",
+    "topicCode": "4.14",
+    "front": "In a Linear Programming problem, if the $i$-th resource constraint is **non-binding** (has strictly positive slack $s_i^* > 0$) at optimality, what must be the value of its corresponding dual shadow price $y_i^*$?\n\nA. Strictly positive\n\nB. Equal to $1$\n\nC. Zero ($y_i^* = 0$)\n\nD. Negative",
+    "back": "**C. Zero ($y_i^* = 0$)**\n\nBy the Complementary Slackness Theorem ($s_i^* y_i^* = 0$), any resource that is not fully exhausted ($s_i^* > 0$) has zero marginal value at the optimum, so $y_i^* = 0$."
+  },
+  {
+    "id": "seed-4.15-1",
+    "topicCode": "4.15",
+    "front": "In how many distinct ways can all the letters of the word `ECONOMICS` be arranged?\n\nA. $9! = 362,880$\n\nB. $\\frac{9!}{4!} = 15,120$\n\nC. $\\frac{9!}{2!\\,2!} = 90,720$\n\nD. $\\frac{9!}{2!} = 181,440$",
+    "back": "**C. $\\frac{9!}{2!\\,2!} = 90,720$**\n\nThe word `ECONOMICS` has $9$ letters in total, in which `C` appears $2$ times and `O` appears $2$ times (all other letters `E, N, M, I, S` appear once). Hence distinct arrangements $= \\frac{9!}{2!\\,2!} = \\frac{362,880}{4} = 90,720$."
+  },
+  {
+    "id": "seed-4.15-2",
+    "topicCode": "4.15",
+    "front": "A research panel of $4$ members is to be formed from $5$ macroeconomists and $4$ econometricians such that **at least $2$ econometricians** are included. In how many ways can this panel be formed?\n\nA. $60$\n\nB. $81$\n\nC. $126$\n\nD. $45$",
+    "back": "**B. $81$**\n\nValid compositions (Econometricians, Macroeconomists): $(2, 2) \\to \\binom{4}{2}\\binom{5}{2} = 6 \\times 10 = 60$; $(3, 1) \\to \\binom{4}{3}\\binom{5}{1} = 4 \\times 5 = 20$; $(4, 0) \\to \\binom{4}{4}\\binom{5}{0} = 1$. Total $= 60 + 20 + 1 = 81$ (equivalently $\\binom{9}{4} - \\binom{5}{4} - \\binom{4}{1}\\binom{5}{3} = 126 - 5 - 40 = 81$)."
+  },
+  {
+    "id": "seed-4.16-1",
+    "topicCode": "4.16",
+    "front": "Let $A$ and $B$ be two **statistically independent** events with $P(A) = 0.4$ and $P(B) = 0.5$. What is $P(A \\cup B)$?\n\nA. $0.90$\n\nB. $0.70$\n\nC. $0.20$\n\nD. $0.60$",
+    "back": "**B. $0.70$**\n\nBy independence, $P(A \\cap B) = P(A)P(B) = 0.4 \\times 0.5 = 0.20$. Then $P(A \\cup B) = P(A) + P(B) - P(A \\cap B) = 0.4 + 0.5 - 0.20 = 0.70$."
+  },
+  {
+    "id": "seed-4.16-2",
+    "topicCode": "4.16",
+    "front": "Factory I produces $60\\%$ of total output with a $2\\%$ defect rate, while Factory II produces $40\\%$ of output with a $5\\%$ defect rate. An item selected at random is found to be **defective**. What is the probability it was produced by **Factory II**?\n\nA. $0.375$\n\nB. $0.500$\n\nC. $0.625$\n\nD. $0.400$",
+    "back": "**C. $0.625$**\n\nBy Bayes' Theorem: $P(F_1 \\cap D) = 0.60(0.02) = 0.012$ and $P(F_2 \\cap D) = 0.40(0.05) = 0.020$. Total defect rate $P(D) = 0.012 + 0.020 = 0.032$. Posterior $P(F_2 \\mid D) = \\frac{0.020}{0.032} = \\frac{5}{8} = 0.625$."
+  },
+  {
+    "id": "seed-5.1-1",
+    "topicCode": "5.1",
+    "front": "According to Angus Maddison's historical estimates, India's share in world GDP fell from roughly ____ in 1700 to ____ by Independence (1947–1950):\n\nA. ~24% to under 4%\n\nB. ~12% to ~10%\n\nC. ~35% to ~15%\n\nD. ~18% to ~9%",
+    "back": "**A. ~24% to under 4%**\n\nMaddison's dataset estimates India's world GDP share at roughly $24.4\\%$ in 1700 (comparable to China), falling steadily under East India Company and Crown rule to about $4.2\\%$ in 1950 (below $4\\%$ on 1947 post-partition borders)."
+  },
+  {
+    "id": "seed-5.1-2",
+    "topicCode": "5.1",
+    "front": "Which of the following macroeconomic indicators accurately describes the colonial legacy inherited by India at Independence (c. 1947–51)?\n\nA. Life expectancy around 32 years, literacy around 16–18%, and over 70% workforce in agriculture\n\nB. Life expectancy around 52 years, literacy around 45%, and 40% workforce in manufacturing\n\nC. Gross domestic savings above 25% of GDP and universal canal irrigation across eastern India\n\nD. Complete absence of railways and telegraph lines alongside surplus domestic steel capacity",
+    "back": "**A. Life expectancy around 32 years, literacy around 16–18%, and over 70% workforce in agriculture**\n\nAt Independence, India had life expectancy of roughly $32$ years, overall literacy of $16\\%\\text{–}18\\%$, gross savings near $9\\%\\text{–}10\\%$, and roughly $70\\%\\text{–}72\\%$ of workers dependent on low-productivity agriculture."
+  },
+  {
+    "id": "seed-5.2-1",
+    "topicCode": "5.2",
+    "front": "Why is the **1921 Census** called the **Year of Great Divide** in India's demographic history?\n\nA. It marks the transition from erratic, stagnant/negative growth (due to famines and the 1918–19 influenza epidemic) to continuous, positive population growth\n\nB. India's Crude Birth Rate fell abruptly below 20 per 1,000 in 1921\n\nC. India experienced its highest ever decadal population growth rate between 1911 and 1921\n\nD. Urban population surpassed rural population in India for the first time in 1921",
+    "back": "**A. It marks the transition from erratic, stagnant/negative growth (due to famines and the 1918–19 influenza epidemic) to continuous, positive population growth**\n\nBetween 1911 and 1921, the 1918–19 influenza pandemic caused an absolute population decline ($-0.31\\%$). From 1921 onward, death rates began declining steadily while birth rates remained high, yielding sustained population growth."
+  },
+  {
+    "id": "seed-5.2-2",
+    "topicCode": "5.2",
+    "front": "Which statement is **NOT** true of macroeconomic trends in colonial India during 1900–1947?\n\nA. Per-capita real income roughly doubled between 1900 and 1947\n\nB. Aggregate industrial output grew at less than 2% per year for most of the period\n\nC. Services sector output grew relatively faster after 1920\n\nD. At Independence, life expectancy at birth was approximately 32 years",
+    "back": "**A. Per-capita real income roughly doubled between 1900 and 1947**\n\nPer-capita real income showed **no sustained increase**—growing only around $0.1\\%\\text{–}0.5\\%$ per annum across 1860–1947 (and virtually zero after 1914). Options B, C, and D are exact features of colonial macro stagnation."
+  },
+  {
+    "id": "seed-5.3-1",
+    "topicCode": "5.3",
+    "front": "Arrange the following colonial famines and famine commissions chronologically from **earliest to latest**: (I) Colonel Baird Smith's Report, (II) Sir Richard Strachey Commission, (III) Sir James Lyall Commission, (IV) Sir Anthony MacDonnell Commission, (V) Fourth Famine Inquiry (Woodhead) Commission.\n\nA. I, II, III, IV, V\n\nB. I, III, II, IV, V\n\nC. II, I, III, IV, V\n\nD. I, II, IV, III, V",
+    "back": "**A. I, II, III, IV, V**\n\nExact chronology: Baird Smith Report (1861) $\\to$ Campbell Commission (1866–67) $\\to$ Strachey Commission (1880, Famine Code 1883) $\\to$ Lyall Commission (1898) $\\to$ MacDonnell Commission (1901) $\\to$ Woodhead Commission (1944–45)."
+  },
+  {
+    "id": "seed-5.3-2",
+    "topicCode": "5.3",
+    "front": "In George Blyn's empirical study *Agricultural Trends in India (1891–1947)*, which combination of output trends was observed?\n\nA. Foodgrain output nearly stagnated (~0.11%/yr) and declined per capita, while non-food cash crops grew faster (~1.3%/yr), with Greater Punjab expanding and Greater Bengal stagnating\n\nB. Foodgrain yields grew at over 3% per year in Bengal while Punjab's canal colonies stagnated\n\nC. Both foodgrains and cash crops grew identically at 2.5% per year across all provinces\n\nD. Institutional credit from commercial banks financed over 60% of small peasant inputs by 1930",
+    "back": "**A. Foodgrain output nearly stagnated (~0.11%/yr) and declined per capita, while non-food cash crops grew faster (~1.3%/yr), with Greater Punjab expanding and Greater Bengal stagnating**\n\nBlyn found sharp divergence between stagnant foodgrains ($+0.11\\%$/yr, falling per capita) and faster cash crops ($+1.31\\%$/yr), and regionally between irrigated Greater Punjab and Zamindari-burdened Greater Bengal. Rural credit remained dominated by indigenous moneylenders."
+  },
+  {
+    "id": "seed-5.4-1",
+    "topicCode": "5.4",
+    "front": "Which economic historian famously described British-guaranteed colonial railway investment in India as **'private investment at public risk'**?\n\nA. Daniel Thorner\n\nB. Morris D. Morris\n\nC. Amiya Kumar Bagchi\n\nD. Tirthankar Roy",
+    "back": "**A. Daniel Thorner**\n\nDaniel Thorner (*Investment in Empire*, 1950) coined 'private investment at public risk' because the **Old Guarantee System** assured British private investors a $5\\%$ annual return paid from Indian tax revenues regardless of commercial performance."
+  },
+  {
+    "id": "seed-5.4-2",
+    "topicCode": "5.4",
+    "front": "Under the **Discriminating Protection** policy adopted on the recommendation of the 1921–22 Indian Fiscal Commission, which set of industries received key Tariff Board protection during the interwar period (1924–1939)?\n\nA. Iron & Steel (TISCO), Cotton Textiles, Paper, Matches, and Sugar\n\nB. Software Services, Petrochemicals, Automobiles, and Semiconductors\n\nC. Shipbuilding, Aircraft Manufacturing, and Heavy Electrical Turbines\n\nD. Jute Export Processing Zones and Electronics Hardware",
+    "back": "**A. Iron & Steel (TISCO), Cotton Textiles, Paper, Matches, and Sugar**\n\nProtection began with Iron & Steel in **1924**, followed by Paper (1925), Matches (1928), Cotton Textiles (1927/30), and **Sugar (1932)**, driving rapid import substitution in those consumer and basic intermediate sectors."
+  },
+  {
+    "id": "seed-5.5-1",
+    "topicCode": "5.5",
+    "front": "The **Garran Tribunal (1933)** was constituted during British rule primarily to:\n\nA. Decide the apportionment of military/defence expenditure between the British Crown and the Government of India\n\nB. Recommend the establishment of the Reserve Bank of India\n\nC. Settle the 1s 4d versus 1s 6d Rupee exchange-rate ratio\n\nD. Fix railway freight block rates across Bombay and Calcutta",
+    "back": "**A. Decide the apportionment of military/defence expenditure between the British Crown and the Government of India**\n\nTested directly in CUET PG 2023 Shift 2: the Garran Tribunal (1933) adjudicated how imperial defence and military costs were divided between Britain and colonial India."
+  },
+  {
+    "id": "seed-5.5-2",
+    "topicCode": "5.5",
+    "front": "Which celebrated economist served as a member of the **Royal Commission on Indian Currency and Finance of 1913 (Chamberlain Commission)**?\n\nA. John Maynard Keynes\n\nB. Alfred Marshall\n\nC. Lionel Robbins\n\nD. Arthur Cecil Pigou",
+    "back": "**A. John Maynard Keynes**\n\nJ.M. Keynes served on the 1913 Chamberlain Commission alongside publishing *Indian Currency and Finance* (1913), endorsing the Gold Exchange Standard."
+  },
+  {
+    "id": "seed-5.6-1",
+    "topicCode": "5.6",
+    "front": "Which Indian thinker is associated with the drain of wealth theory?",
+    "back": "Dadabhai Naoroji argued that transfers such as Home Charges and remittances drained income from colonial India without an equivalent return."
+  },
+  {
+    "id": "seed-5.6-2",
+    "topicCode": "5.6",
+    "front": "Which economic issue connected the Dandi March to colonial policy?",
+    "back": "The 1930 Dandi March challenged the colonial salt monopoly and salt tax. Gandhi used a widely consumed necessity to mobilise resistance."
+  },
+  {
+    "id": "seed-5.7-1",
+    "topicCode": "5.7",
+    "front": "Arrange India's post-1991 exchange-rate reforms in correct **chronological order** (earliest to latest): (I) Unified market-determined floating Rupee, (II) Acceptance of IMF Article VIII Current Account Convertibility, (III) Two-step devaluation of the Rupee, (IV) Introduction of LERMS (40:60 dual rate).\n\nA. III, IV, I, II\n\nB. III, I, IV, II\n\nC. IV, III, I, II\n\nD. III, IV, II, I",
+    "back": "**A. III, IV, I, II**\n\nTwo-step Rupee devaluation occurred on July 1 & 3, **1991** (III) $\\to$ LERMS dual rate in March **1992** (IV) $\\to$ Unified float in March **1993** (I) $\\to$ Full Current Account Convertibility under IMF Article VIII in August **1994** (II)."
+  },
+  {
+    "id": "seed-5.7-2",
+    "topicCode": "5.7",
+    "front": "Which committee recommended replacing the Monopolies and Restrictive Trade Practices (MRTP) Act 1969 with the modern **Competition Act 2002**?\n\nA. S.V.S. Raghavan Committee (1999)\n\nB. Raja Chelliah Committee (1991)\n\nC. S.S. Tarapore Committee (1997)\n\nD. Bimal Jalan Committee",
+    "back": "**A. S.V.S. Raghavan Committee (1999)**\n\nThe S.V.S. Raghavan Committee (1999) recommended shifting from curbing absolute asset size (MRTP) to regulating anti-competitive behavior via the Competition Act 2002 (tested in CUET PG 2026 Shift 1 Q50)."
+  },
+  {
+    "id": "seed-5.8-1",
+    "topicCode": "5.8",
+    "front": "Which of the following Five-Year Plan periods is **INCORRECTLY** matched?\n\nA. Fourth Five-Year Plan: 1972–1977\n\nB. First Five-Year Plan: 1951–1956\n\nC. Third Five-Year Plan: 1961–1966\n\nD. Eleventh Five-Year Plan: 2007–2012",
+    "back": "**A. Fourth Five-Year Plan: 1972–1977**\n\nTested directly in CUET PG 2026 Shift 1 (Q66): following the 1966–69 Plan Holiday, the **Fourth Five-Year Plan ran during 1969–1974**, NOT 1972–1977."
+  },
+  {
+    "id": "seed-5.8-2",
+    "topicCode": "5.8",
+    "front": "Which Five-Year Plan introduced the **Rao-Manmohan indicative planning model**, coinciding with the operationalization of the 1991 LPG reforms?\n\nA. Eighth Five-Year Plan (1992–1997)\n\nB. Seventh Five-Year Plan (1985–1990)\n\nC. Sixth Five-Year Plan (1980–1985)\n\nD. Ninth Five-Year Plan (1997–2002)",
+    "back": "**A. Eighth Five-Year Plan (1992–1997)**\n\nAfter the two Annual Plans of 1990–92, the **Eighth Five-Year Plan (1992–97)** shifted from directive Soviet-style physical planning to **indicative planning** under the Rao-Manmohan framework, achieving $6.8\\%$ growth against a $5.6\\%$ target."
+  },
+  {
+    "id": "seed-5.9-1",
+    "topicCode": "5.9",
+    "front": "Under the 2020 Composite MSME classification norms in India, a firm with ₹8 crore investment in plant and machinery and ₹60 crore annual turnover is classified as:\n\nA. Small Enterprise\n\nB. Medium Enterprise\n\nC. Micro Enterprise\n\nD. Large Enterprise (above MSME limit)",
+    "back": "**B. Medium Enterprise**\n\nUnder the 2020 composite 'AND' criteria, **Small** requires Investment $\\le ₹10$ cr **AND** Turnover $\\le ₹50$ cr. Because turnover is ₹60 crore ($> ₹50$ cr) while within Medium caps ($\\le ₹50$ cr investment and $\\le ₹250$ cr turnover), it is classified as a **Medium Enterprise**."
+  },
+  {
+    "id": "seed-5.9-2",
+    "topicCode": "5.9",
+    "front": "Under the Insolvency and Bankruptcy Code (IBC), 2016, which adjudicating authority handles corporate insolvency resolution (CIRP), and what is the outer statutory completion limit introduced by the 2019 amendment?\n\nA. NCLT; 330 days (including litigation delays)\n\nB. DRT; 180 days strictly with no extensions\n\nC. BIFR; 270 days\n\nD. CCI; 365 days",
+    "back": "**A. NCLT; 330 days (including litigation delays)**\n\nCorporate/LLP insolvency under IBC is adjudicated by **NCLT** (DRT handles individuals/partnerships). Originally 180+90 ($270$) days, the **2019 IBC Amendment** fixed an overall mandatory limit of **330 days** including legal delays."
+  },
+  {
+    "id": "seed-5.10-1",
+    "topicCode": "5.10",
+    "front": "Which CACP cost formula includes actual paid-out expenses, imputed value of family labour, AND imputed rental value of owned land and interest on owned fixed capital?\n\nA. Cost $A_1$\n\nB. Cost $A_2$\n\nC. Cost $A_2 + FL$\n\nD. Cost $C_2$",
+    "back": "**D. Cost $C_2$**\n\nCost **$C_2$** is CACP's comprehensive cost measure: $C_2 = (A_2 + FL) + \\text{imputed rent on owned land} + \\text{imputed interest on owned fixed capital}$. The Union Budget sets MSP at $1.5 \\times (A_2 + FL)$, whereas the Swaminathan Commission recommended $1.5 \\times C_2$."
+  },
+  {
+    "id": "seed-5.10-2",
+    "topicCode": "5.10",
+    "front": "Under the National Food Security Act (NFSA), 2013, what percentage of the rural and urban population is legally entitled to subsidized foodgrains?\n\nA. Up to $75\\%$ of rural and $50\\%$ of urban population\n\nB. Up to $50\\%$ of rural and $75\\%$ of urban population\n\nC. Up to $60\\%$ of rural and $40\\%$ of urban population\n\nD. Universal coverage ($100\\%$ rural and $50\\%$ urban)",
+    "back": "**A. Up to $75\\%$ of rural and $50\\%$ of urban population**\n\nNFSA 2013 covers up to **$75\\%$ of the rural** population and **$50\\%$ of the urban** population (approx. $67\\%$ overall), providing 5 kg/person/month to Priority Households and 35 kg/family/month to Antyodaya households."
+  },
+  {
+    "id": "seed-5.11-1",
+    "topicCode": "5.11",
+    "front": "According to India's Agriculture Census operational holding classification, 'Medium' farmers are those cultivating landholdings in the size range of:\n\nA. 1.0 to 2.0 hectares\n\nB. 2.0 to 4.0 hectares\n\nC. 4.0 to 10.0 hectares\n\nD. 10.0 hectares and above",
+    "back": "**C. 4.0 to 10.0 hectares**\n\nThe five Agriculture Census size classes are: Marginal ($<1$ ha), Small ($1\\text{–}2$ ha), Semi-medium ($2\\text{–}4$ ha), **Medium ($4\\text{–}10$ ha)**, and Large ($>10$ ha)."
+  },
+  {
+    "id": "seed-5.11-2",
+    "topicCode": "5.11",
+    "front": "Under RBI's Priority Sector Lending (PSL) norms for domestic scheduled commercial banks, what are the overall PSL target and the Agriculture target (as % of ANBC)?\n\nA. Overall $40\\%$; Agriculture $18\\%$\n\nB. Overall $50\\%$; Agriculture $25\\%$\n\nC. Overall $40\\%$; Agriculture $10\\%$\n\nD. Overall $75\\%$; Agriculture $18\\%$",
+    "back": "**A. Overall $40\\%$; Agriculture $18\\%$**\n\nDomestic scheduled commercial banks must allocate **$40\\%$** of Adjusted Net Bank Credit (ANBC) to Priority Sectors, of which **$18\\%$** is earmarked for Agriculture (including $10\\%$ for Small & Marginal Farmers). Note $75\\%$ applies to RRBs and SFBs."
+  },
+  {
+    "id": "seed-5.12-1",
+    "topicCode": "5.12",
+    "front": "Which of the following is NOT a statutory provision under the Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA, 2005)?\n\nA. At least one-third ($33\\%$) of beneficiaries must be women\n\nB. Unemployment allowance is payable if work is not provided within 15 days of application\n\nC. At least $50\\%$ of works may be subcontracted to private road contractors for speed\n\nD. Minimum $60:40$ wage-to-material ratio and mandatory social audit by Gram Sabha",
+    "back": "**C. At least $50\\%$ of works may be subcontracted to private road contractors for speed**\n\nPrivate **contractors and labour-displacing machinery are strictly banned** under MGNREGA. All other three provisions—$1/3$ women reservation, 15-day unemployment allowance, and 60:40 wage-material ratio + Gram Sabha social audit—are statutory pillars."
+  },
+  {
+    "id": "seed-5.12-2",
+    "topicCode": "5.12",
+    "front": "Read Assertion (A) and Reason (R) carefully:\n\nAssertion: Among the Foster–Greer–Thorbecke (FGT) poverty measures, the Headcount Ratio ($P_0$) fails the Transfer Axiom, whereas the Squared Poverty Gap ($P_2$) satisfies both the Monotonicity and Transfer Axioms.\n\nReason: Under the Headcount Ratio, an income transfer from a very poor person below the poverty line to a slightly less poor person (who remains below the line) leaves the number of poor unchanged, whereas squaring the normalized poverty shortfall weights the poorest households more heavily.\n\nA. Both (A) and (R) are true, and (R) is the correct explanation of (A)\n\nB. Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)\n\nC. (A) is true, but (R) is false\n\nD. (A) is false, but (R) is true",
+    "back": "**A. Both (A) and (R) are true, and (R) is the correct explanation of (A)**\n\nBoth (A) and (R) are true, and (R) explains why $FGT_2$ ($alpha = 2$) is distribution-sensitive while $H$ ($alpha = 0$) and $PG$ ($alpha = 1$) violate the Dalton–Pigou transfer axiom."
+  },
+  {
+    "id": "seed-5.13-1",
+    "topicCode": "5.13",
+    "front": "Per NFHS-5 (2019–21), India's Total Fertility Rate (TFR) stood at ______, compared to the standard replacement-level TFR of ______:\n\nA. 2.0 ; 2.1\n\nB. 2.2 ; 2.1\n\nC. 1.8 ; 2.5\n\nD. 2.4 ; 2.0",
+    "back": "**A. 2.0 ; 2.1**\n\nNFHS-5 recorded India's TFR at **$2.0$** ($2.1$ rural, $1.6$ urban), falling below the replacement-level threshold of **$2.1$** for the first time."
+  },
+  {
+    "id": "seed-5.13-2",
+    "topicCode": "5.13",
+    "front": "Which formula defines the Total Demographic Dependency Ratio, and which Indian state among the following exhibited the highest dependency ratio in 2023–24?\n\nA. $\\frac{\\text{Pop}_{0\\text{–}14} + \\text{Pop}_{65+}}{\\text{Pop}_{15\\text{–}64}} \\times 100$; Bihar\n\nB. $\\frac{\\text{Pop}_{15\\text{–}64}}{\\text{Pop}_{0\\text{–}14} + \\text{Pop}_{65+}} \\times 100$; Kerala\n\nC. $\\frac{\\text{Pop}_{65+}}{\\text{Total Pop}} \\times 100$; Andhra Pradesh\n\nD. $\\frac{\\text{Pop}_{0\\text{–}14}}{\\text{Total Pop}} \\times 100$; Uttar Pradesh",
+    "back": "**A. $\\frac{\\text{Pop}_{0\\text{–}14} + \\text{Pop}_{65+}}{\\text{Pop}_{15\\text{–}64}} \\times 100$; Bihar**\n\nThe Total Dependency Ratio divides dependents ($0\\text{–}14$ plus $65+$) by the working-age cohort ($15\\text{–}64$). Among major states, **Bihar** ($66.3$ in 2023–24, PYQ 2025) has the highest dependency ratio due to high youth share."
+  },
+  {
+    "id": "seed-5.14-1",
+    "topicCode": "5.14",
+    "front": "Which chronological sequence from earliest to latest is strictly correct for India's digital and tax milestones?\n\nA. PMJDY $\\to$ Digital India $\\to$ UPI Launch $\\to$ Demonetisation $\\to$ GST Rollout\n\nB. Digital India $\\to$ PMJDY $\\to$ Demonetisation $\\to$ UPI Launch $\\to$ GST Rollout\n\nC. PMJDY $\\to$ UPI Launch $\\to$ Digital India $\\to$ GST Rollout $\\to$ Demonetisation\n\nD. PMJDY $\\to$ Digital India $\\to$ Demonetisation $\\to$ UPI Launch $\\to$ GST Rollout",
+    "back": "**A. PMJDY $\\to$ Digital India $\\to$ UPI Launch $\\to$ Demonetisation $\\to$ GST Rollout**\n\nExact chronology: **PMJDY** (Aug 28, 2014) $\\to$ **Digital India** (July 1, 2015) $\\to$ **UPI Launch** (April 2016) $\\to$ **Demonetisation** (Nov 8, 2016) $\\to$ **GST Rollout** (July 1, 2017)."
+  },
+  {
+    "id": "seed-5.14-2",
+    "topicCode": "5.14",
+    "front": "Which institution promoted by the RBI and IBA operates UPI, RuPay, IMPS, and AePS as India's umbrella retail payment utility?\n\nA. National Payments Corporation of India (NPCI, est. 2008)\n\nB. Securities and Exchange Board of India (SEBI, est. 1988)\n\nC. Small Farmers' Agribusiness Consortium (SFAC, est. 1994)\n\nD. Deposit Insurance and Credit Guarantee Corporation (DICGC, est. 1978)",
+    "back": "**A. National Payments Corporation of India (NPCI, est. 2008)**\n\n**NPCI** (incorporated in **2008** under Section 8/25 of Companies Act with RBI and IBA support under Payment and Settlement Systems Act, 2007) runs UPI, RuPay, IMPS, AePS, and FASTag."
+  },
+  {
+    "id": "seed-5.15-1",
+    "topicCode": "5.15",
+    "front": "Arrange the following Indian Development Finance Institutions in strictly chronological order from oldest to newest:\n\nA. IFCI $\\to$ ICICI $\\to$ IDBI $\\to$ EXIM Bank $\\to$ NABARD $\\to$ SIDBI\n\nB. IDBI $\\to$ IFCI $\\to$ ICICI $\\to$ NABARD $\\to$ EXIM Bank $\\to$ SIDBI\n\nC. IFCI $\\to$ IDBI $\\to$ ICICI $\\to$ NABARD $\\to$ EXIM Bank $\\to$ NHB\n\nD. ICICI $\\to$ IFCI $\\to$ IDBI $\\to$ EXIM Bank $\\to$ SIDBI $\\to$ NABARD",
+    "back": "**A. IFCI $\\to$ ICICI $\\to$ IDBI $\\to$ EXIM Bank $\\to$ NABARD $\\to$ SIDBI**\n\nExact founding dates: **IFCI** (July 1948) $\\to$ **ICICI** (1955) $\\to$ **IDBI** (July 1964) $\\to$ **EXIM Bank** (Jan 1982) $\\to$ **NABARD** (July 1982) $\\to$ **SIDBI** (April 1990)."
+  },
+  {
+    "id": "seed-5.15-2",
+    "topicCode": "5.15",
+    "front": "Consider the following statements regarding Basel III norms and RBI's PCA framework in India:\n\nStatement I: RBI requires Indian scheduled commercial banks to maintain a minimum total CRAR of 9% (plus 2.5% Capital Conservation Buffer = 11.5%), stricter than the global Basel III floor of 8% (+ 2.5% CCB = 10.5%).\n\nStatement II: Under RBI's Prompt Corrective Action (PCA) framework, banks are monitored on Capital (CRAR), Asset Quality (Net NPA), and Leverage Ratio.\n\nA. Both Statement I and Statement II are true\n\nB. Both Statement I and Statement II are false\n\nC. Statement I is true, but Statement II is false\n\nD. Statement I is false, but Statement II is true",
+    "back": "**A. Both Statement I and Statement II are true**\n\nBoth statements are true: RBI enforces a $1\\%$ higher minimum CRAR ($9\\% + 2.5\\%$ CCB $= 11.5\\%$) than Basel III ($10.5\\%$), and the revised 2021 PCA framework tracks Capital, Asset Quality, and Leverage."
+  },
+  {
+    "id": "seed-5.16-1",
+    "topicCode": "5.16",
+    "front": "How should Budget Estimates, Revised Estimates and Actuals be compared?",
+    "back": "BE are initial plans; RE update expectations during the financial year; Actuals record realised outcomes. Keep the financial year, units and estimate category explicit when comparing figures."
+  },
+  {
+    "id": "seed-5.16-2",
+    "topicCode": "5.16",
+    "front": "How do you calculate an expenditure-to-GDP ratio and its change?",
+    "back": "Divide expenditure by nominal GDP for the same period and multiply by 100. A rise from 3% to 4% is 1 percentage point, but a 33.3% proportional increase."
+  },
+  {
+    "id": "seed-6.1-1",
+    "topicCode": "6.1",
+    "front": "According to Evsey Domar's public debt dynamics equation $\\Delta b = (r - g)\\,b - pb$, a country's debt-to-GDP ratio ($b$) explodes toward unsustainability whenever:\n\nA. The real interest rate exceeds the real GDP growth rate ($r > g$) without sufficient primary surpluses\n\nB. The real GDP growth rate exceeds the real interest rate ($g > r$) with a zero primary balance\n\nC. The primary deficit equals zero and $r = g$\n\nD. Revenue deficit is zero while capital expenditure rises",
+    "back": "**A. The real interest rate exceeds the real GDP growth rate ($r > g$) without sufficient primary surpluses**\n\nWhen $r > g$, existing debt grows faster than GDP, so $(r - g)\\,b > 0$ drives $\\Delta b > 0$ unless offset by a primary surplus $pb \\ge (r - g)\\,b$."
+  },
+  {
+    "id": "seed-6.1-2",
+    "topicCode": "6.1",
+    "front": "Which of the following best describes **Zero-Based Budgeting (ZBB)**, pioneered by Peter Pyhrr?\n\nA. Every budget proposal must justify all expenditures from scratch ('zero base') each fiscal cycle rather than taking last year's baseline as given\n\nB. The government commits to running a zero fiscal deficit and zero revenue deficit every year\n\nC. Tax rates are reset to zero at the start of every five-year plan\n\nD. Only capital expenditure is budgeted while revenue spending is frozen",
+    "back": "**A. Every budget proposal must justify all expenditures from scratch ('zero base') each fiscal cycle rather than taking last year's baseline as given**\n\nUnlike incremental budgeting, ZBB forces every department to re-evaluate and rank all programs from a zero base in every budget cycle."
+  },
+  {
+    "id": "seed-6.2-1",
+    "topicCode": "6.2",
+    "front": "In **James Buchanan's Economic Theory of Clubs (1965)**, optimal club membership size $N^*$ for a fixed facility capacity $S$ is reached when:\n\nA. The marginal cost-sharing benefit from adding an extra member equals the marginal congestion cost imposed on existing members\n\nB. Membership expands to infinity ($N \\to \\infty$) as in a pure public good\n\nC. Marginal cost of facility expansion $S$ equals zero\n\nD. Total revenue from membership fees is maximized regardless of crowding",
+    "back": "**A. The marginal cost-sharing benefit from adding an extra member equals the marginal congestion cost imposed on existing members**\n\nBuchanan showed that for excludable, congestible goods, optimal membership $N^*$ equates the marginal reduction in each member's fixed-cost share ($C(S)/N^2$) to the marginal disutility of crowding ($-MRS_{N,Y}$)."
+  },
+  {
+    "id": "seed-6.2-2",
+    "topicCode": "6.2",
+    "front": "An **uncongested toll highway** is classified as a __________, whereas a **congested toll-free city road** behaves as a __________:\n\nA. Club good; Common pool resource\n\nB. Pure public good; Pure private good\n\nC. Common pool resource; Club good\n\nD. Pure private good; Pure public good",
+    "back": "**A. Club good; Common pool resource**\n\nAn uncongested toll road is non-rival (extra cars do not slow others) and excludable (toll booths), making it a Club Good. A congested free road is rival (slowing other drivers) and non-excludable, making it a Common Pool Resource."
+  },
+  {
+    "id": "seed-6.3-1",
+    "topicCode": "6.3",
+    "front": "If the absolute price elasticity of demand for a good is $|E_d| = 0.4$ and the price elasticity of supply is $E_s = 1.6$ in a competitive market, a per-unit excise tax of ₹20 levied statutorily on **sellers** will raise the buyer's price by:\n\nA. ₹16\n\nB. ₹4\n\nC. ₹10\n\nD. ₹20",
+    "back": "**A. ₹16**\n\nRegardless of statutory liability, the buyers' share of the tax burden is $\\frac{E_s}{E_s + |E_d|} = \\frac{1.6}{1.6 + 0.4} = \\frac{1.6}{2.0} = 80\\%$. Thus buyers pay $0.80 \\times 20 = ₹16$ more, and sellers absorb $₹4$."
+  },
+  {
+    "id": "seed-6.3-2",
+    "topicCode": "6.3",
+    "front": "Holding market elasticities constant, if the government **triples** a specific commodity tax rate from $t$ to $3t$, the Harberger Deadweight Loss ($DWL$) increases by a factor of:\n\nA. $9$ times\n\nB. $3$ times\n\nC. $6$ times\n\nD. $27$ times",
+    "back": "**A. $9$ times**\n\nSince $DWL \\approx \\frac{1}{2} \\left(\\frac{|E_d| E_s}{|E_d| + E_s}\\right) \\frac{t^2 Q_0}{P_0}$ scales with the **square** of the tax rate ($t^2$), tripling $t$ multiplies Deadweight Loss by $3^2 = 9$."
+  },
+  {
+    "id": "seed-6.4-1",
+    "topicCode": "6.4",
+    "front": "Under the original **Fiscal Responsibility and Budget Management (FRBM) Act, 2003** and FRBM Rules (2004), the medium-term target ceiling for India's Central Fiscal Deficit and Revenue Deficit as a percentage of GDP were set at:\n\nA. Fiscal Deficit $= 3\\%$ of GDP and Revenue Deficit $= 0\\%$ of GDP\n\nB. Fiscal Deficit $= 4.5\\%$ of GDP and Revenue Deficit $= 2\\%$ of GDP\n\nC. Fiscal Deficit $= 2\\%$ of GDP and Primary Deficit $= 3\\%$ of GDP\n\nD. Fiscal Deficit $= 5\\%$ of GDP and Effective Revenue Deficit $= 1\\%$ of GDP",
+    "back": "**A. Fiscal Deficit $= 3\\%$ of GDP and Revenue Deficit $= 0\\%$ of GDP**\n\nThe FRBM Act, 2003 / Rules, 2004 targeted reducing Fiscal Deficit to **$3\\%$ of GDP** (by at least $0.3\\%$ per year) and completely eliminating Revenue Deficit to **$0\\%$** (by at least $0.5\\%$ per year)."
+  },
+  {
+    "id": "seed-6.4-2",
+    "topicCode": "6.4",
+    "front": "Which of the following is **NOT** one of the mandatory fiscal transparency documents required to be laid before Parliament under the FRBM framework?\n\nA. Annual Monetary Policy Inflation Target Report\n\nB. Medium-Term Fiscal Policy Statement (MTFP)\n\nC. Fiscal Policy Strategy Statement\n\nD. Macro-Economic Framework Statement",
+    "back": "**A. Annual Monetary Policy Inflation Target Report**\n\nSection 3 of the FRBM Act mandates the Macro-Economic Framework Statement, MTFP Statement, and Fiscal Policy Strategy Statement (plus MTEF added in 2012). The Inflation Target / Monetary Policy Report is governed by the RBI Act."
+  },
+  {
+    "id": "seed-6.5-1",
+    "topicCode": "6.5",
+    "front": "Arrange the following Chairpersons of the Finance Commission of India in **chronological order** of their appointment from earliest to latest:\n(A) A.M. Khusro, (B) N.K. Singh, (C) Dr. Vijay Kelkar, (D) N.K.P. Salve\n\nA. (D), (A), (C), (B)\n\nB. (A), (D), (C), (B)\n\nC. (D), (C), (A), (B)\n\nD. (C), (A), (D), (B)",
+    "back": "**A. (D), (A), (C), (B)**\n\nN.K.P. Salve (9th FC, 1987, D) $\\to$ A.M. Khusro (11th FC, 1998, A) $\\to$ Dr. Vijay Kelkar (13th FC, 2007, C) $\\to$ N.K. Singh (15th FC, 2017, B)."
+  },
+  {
+    "id": "seed-6.5-2",
+    "topicCode": "6.5",
+    "front": "Who was appointed Chairperson of the **16th Finance Commission of India** (constituted in December 2023 for the 2026–2031 award period), and which Constitutional Amendment unified all central taxes into the Divisible Pool?\n\nA. Dr. Arvind Panagariya; 80th Constitutional Amendment Act, 2000\n\nB. N.K. Singh; 101st Constitutional Amendment Act, 2016\n\nC. Dr. Y.V. Reddy; 73rd Constitutional Amendment Act, 1992\n\nD. Bibek Debroy; 86th Constitutional Amendment Act, 2002",
+    "back": "**A. Dr. Arvind Panagariya; 80th Constitutional Amendment Act, 2000**\n\nDr. Arvind Panagariya chairs the 16th Finance Commission (2026–31), while the **80th Amendment (2000)**—following the 10th FC's recommendation—pooled all central taxes under Article 270 into a unified Divisible Pool."
+  },
+  {
+    "id": "seed-6.6-1",
+    "topicCode": "6.6",
+    "front": "What are Musgrave's three functions of public finance?",
+    "back": "Allocation: address public goods and market failures. Distribution: adjust income and wealth distribution. Stabilisation: support employment and price stability."
+  },
+  {
+    "id": "seed-6.6-2",
+    "topicCode": "6.6",
+    "front": "How do automatic stabilisers differ from discretionary fiscal policy?",
+    "back": "Automatic stabilisers change taxes or transfers as income and employment change without a new policy decision. Discretionary policy requires an active decision to alter spending, taxes or transfers."
+  },
+  {
+    "id": "seed-7.1-1",
+    "topicCode": "7.1",
+    "front": "Country A requires $3$ labor hours per unit of Steel and $6$ for Textiles, whereas Country B requires $8$ labor hours per unit of Steel and $12$ for Textiles. According to **Ricardo's Comparative Advantage**, which trade pattern and Terms-of-Trade range ($P_{\\text{Steel}} / P_{\\text{Textiles}}$) is mutually beneficial?\n\nA. Country A exports Steel, Country B exports Textiles, with $0.50 < P_S/P_T < 0.67$\n\nB. Country A exports Textiles, Country B exports Steel, with $0.50 < P_S/P_T < 0.67$\n\nC. Country A exports both goods because it has absolute advantage in both\n\nD. Country A exports Steel, Country B exports Textiles, with $1.50 < P_S/P_T < 2.00$",
+    "back": "**A. Country A exports Steel, Country B exports Textiles, with $0.50 < P_S/P_T < 0.67$**\n\nOpportunity cost of $1$ unit of Steel in A is $3/6 = 0.50$ Textiles; in B it is $8/12 = 2/3 \\approx 0.67$ Textiles. Since $0.50 < 0.67$, A has comparative advantage in Steel and B in Textiles, with mutually beneficial TOT strictly between $0.50$ and $0.67$."
+  },
+  {
+    "id": "seed-7.1-2",
+    "topicCode": "7.1",
+    "front": "In the **Specific Factors (Ricardo-Viner) Model**, if the relative price of the manufacturing export ($X$, using specific capital $K_X$ and mobile labor $L$) rises relative to agriculture ($Y$, using specific land $T_Y$ and $L$), which factor experiences an **ambiguous** change in real income?\n\nA. Specific capital ($K_X$)\n\nB. Specific land ($T_Y$)\n\nC. Mobile labor ($L$)\n\nD. Both $K_X$ and $T_Y$",
+    "back": "**C. Mobile labor ($L$)**\n\nThe return to specific capital $K_X$ rises more than $P_X$ (unambiguous real gain), the return to specific land $T_Y$ falls (unambiguous real loss), while nominal wage $w$ rises by less than $P_X$ ($0 < \\hat{w} < \\hat{P}_X$), making mobile labor's real welfare dependent on consumption weights."
+  },
+  {
+    "id": "seed-7.2-1",
+    "topicCode": "7.2",
+    "front": "If Country A exports $\\$150\\text{ million}$ and imports $\\$90\\text{ million}$ worth of auto components (a single product category), what is the **Grubel-Lloyd (GL) Index** for this sector?\n\nA. $0.75$\n\nB. $0.60$\n\nC. $0.25$\n\nD. $0.80$",
+    "back": "**A. $0.75$**\n\nUsing $GL_i = 1 - \\frac{|X_i - M_i|}{X_i + M_i} = 1 - \\frac{|150 - 90|}{150 + 90} = 1 - \\frac{60}{240} = 1 - 0.25 = 0.75$ (or $\\frac{2 \\min(150, 90)}{240} = \\frac{180}{240} = 0.75$)."
+  },
+  {
+    "id": "seed-7.2-2",
+    "topicCode": "7.2",
+    "front": "When an industry engages in **strictly one-way (pure inter-industry)** trade—either $X_i > 0, M_i = 0$ or $X_i = 0, M_i > 0$—the Grubel-Lloyd Index equals:\n\nA. $1$\n\nB. $0$\n\nC. $0.5$\n\nD. $-1$",
+    "back": "**B. $0$**\n\nWhen either $X_i = 0$ or $M_i = 0$, $|X_i - M_i| = X_i + M_i$, so $GL_i = 1 - 1 = 0$ (zero intra-industry overlap). When $X_i = M_i > 0$, $GL_i = 1$."
+  },
+  {
+    "id": "seed-7.3-1",
+    "topicCode": "7.3",
+    "front": "Who replaced Ricardo's restrictive Labor Theory of Value with the **Opportunity Cost** formulation using Production Possibility Frontiers (PPFs)?\n\nA. Gottfried Haberler\n\nB. John Stuart Mill\n\nC. Wassily Leontief\n\nD. Bertil Ohlin",
+    "back": "**A. Gottfried Haberler**\n\nGottfried Haberler (1936) reformulated comparative advantage in terms of opportunity costs (MRT along the PPF), allowing multi-factor production under constant, increasing, or decreasing costs."
+  },
+  {
+    "id": "seed-7.3-2",
+    "topicCode": "7.3",
+    "front": "According to **J.S. Mill's Theory of Reciprocal Demand**, when a **very small country** trades freely with a **very large country**, how are the gains from trade distributed?\n\nA. The small country captures virtually all of the gains from trade because equilibrium TOT settles near the large country's autarky price ratio\n\nB. The large country captures virtually all of the gains from trade due to market power\n\nC. Gains are divided strictly 50-50 regardless of country size\n\nD. Neither country gains unless opportunity costs are decreasing",
+    "back": "**A. The small country captures virtually all of the gains from trade because equilibrium TOT settles near the large country's autarky price ratio**\n\nBecause the small country's supply cannot materially alter prices inside the large country, world TOT settles close to the large country's autarky relative price—maximizing the TOT improvement and trade gains for the small country."
+  },
+  {
+    "id": "seed-7.4-1",
+    "topicCode": "7.4",
+    "front": "If the elasticity of the foreign offer curve (foreign demand elasticity for Home's exports) is $E_f = 3.5$ (equivalently foreign export supply elasticity $\\varepsilon_{SX}^* = 2.5$), what is the **Optimum Tariff** rate $t^*$ for this large importing country?\n\nA. $40\\%$\n\nB. $28.6\\%$\n\nC. $50\\%$\n\nD. $33.3\\%$",
+    "back": "**A. $40\\%$**\n\nUsing $t^* = \\frac{1}{E_f - 1} = \\frac{1}{3.5 - 1} = \\frac{1}{2.5} = 0.40 = 40\\%$ (which matches $\\frac{1}{\\varepsilon_{SX}^*} = \\frac{1}{2.5} = 40\\%$)."
+  },
+  {
+    "id": "seed-7.4-2",
+    "topicCode": "7.4",
+    "front": "An imported cotton fabric accounts for $50\\%$ ($a_i = 0.5$) of a shirt's free-trade price. If the nominal tariff on shirts is $25\\%$ ($t_f = 0.25$) and the nominal tariff on imported cotton fabric is $10\\%$ ($t_i = 0.10$), what is the **Effective Rate of Protection (ERP)** for shirt tailoring?\n\nA. $40\\%$\n\nB. $25\\%$\n\nC. $15\\%$\n\nD. $30\\%$",
+    "back": "**A. $40\\%$**\n\nBy Corden's formula, $ERP = \\frac{t_f - a_i t_i}{1 - a_i} = \\frac{0.25 - 0.5(0.10)}{1 - 0.5} = \\frac{0.20}{0.5} = 0.40 = 40\\%$ (tariff escalation makes $ERP > t_f$)."
+  },
+  {
+    "id": "seed-7.5-1",
+    "topicCode": "7.5",
+    "front": "In international economics, **Transfer Pricing** specifically refers to:\n\nA. The internal price charged between affiliated subsidiaries of the same Multinational Corporation (MNC) across borders\n\nB. Selling goods to unrelated foreign consumers below marginal cost to drive out local competitors\n\nC. The difference between spot and forward exchange rates in interbank trading\n\nD. A World Bank concessional lending rate applied to low-income developing countries",
+    "back": "**A. The internal price charged between affiliated subsidiaries of the same Multinational Corporation (MNC) across borders**\n\nTransfer pricing is the accounting price set on cross-border intra-firm transactions between parent/subsidiary units of an MNC, often influenced by tax and tariff differentials."
+  },
+  {
+    "id": "seed-7.5-2",
+    "topicCode": "7.5",
+    "front": "Suppose an MNC manufactures components in Country 1 ($t_1 = 10\\%$) and assembles/sells in Country 2 ($t_2 = 30\\%$) with **zero import tariffs** ($\\tau = 0$). To maximize global after-tax profit, the MNC has an incentive to:\n\nA. Over-invoice (set $p_T$ artificially high) to shift taxable profit from Country 2 to Country 1\n\nB. Under-invoice (set $p_T$ artificially low) to shift taxable profit into Country 2\n\nC. Set $p_T = 0$ regardless of production costs\n\nD. Leave $p_T$ arbitrary because tax rates do not affect consolidated profit",
+    "back": "**A. Over-invoice (set $p_T$ artificially high) to shift taxable profit from Country 2 to Country 1**\n\nSince $\\partial \\Pi_{\\text{net}}/\\partial p_T = (t_2 - t_1)Q = (0.30 - 0.10)Q > 0$, raising $p_T$ increases tax-deductible costs in high-tax Country 2 and books profits in low-tax Country 1."
+  },
+  {
+    "id": "seed-7.6-1",
+    "topicCode": "7.6",
+    "front": "Suppose the annual risk-free interest rate is $8\\%$ in India and $4\\%$ in the USA, and the spot exchange rate is $₹80/\\text{USD}$. Under **linearized Covered Interest Parity (CIP)**, the $1$-year forward rate should be approximately:\n\nA. $₹83.20/\\text{USD}$ (USD at a $4\\%$ forward premium)\n\nB. $₹76.80/\\text{USD}$ (USD at a $4\\%$ forward discount)\n\nC. $₹89.60/\\text{USD}$ (USD at a $12\\%$ forward premium)\n\nD. $₹80.00/\\text{USD}$ (zero forward premium)",
+    "back": "**A. $₹83.20/\\text{USD}$ (USD at a $4\\%$ forward premium)**\n\nBy CIP, $\\frac{F - S}{S} \\approx i_d - i_f = 8\\% - 4\\% = +4\\%$. Hence $F \\approx 80 \\times 1.04 = ₹83.20/\\text{USD}$ (higher-interest INR trades at a forward discount, USD at a forward premium)."
+  },
+  {
+    "id": "seed-7.6-2",
+    "topicCode": "7.6",
+    "front": "Which key feature distinguishes **Currency Futures** from **Currency Forwards**?\n\nA. Futures are standardized exchange-traded contracts marked-to-market daily via a clearinghouse, whereas forwards are customized OTC contracts settled at maturity\n\nB. Futures give the buyer the right without an obligation, whereas forwards are binding\n\nC. Forwards eliminate counterparty default risk completely via daily margin calls\n\nD. Futures cannot be used for hedging commercial FX exposure",
+    "back": "**A. Futures are standardized exchange-traded contracts marked-to-market daily via a clearinghouse, whereas forwards are customized OTC contracts settled at maturity**\n\nBoth forwards and futures are binding obligations, but futures are standardized on organized exchanges with daily marking-to-market, minimizing counterparty credit risk."
+  },
+  {
+    "id": "seed-7.7-1",
+    "topicCode": "7.7",
+    "front": "Starting from balanced trade with infinite export and import supply elasticities, if a country's export demand elasticity is $|e_X| = 0.45$ and its import demand elasticity is $|e_M| = 0.40$, a $10\\%$ currency devaluation will:\n\nA. Worsen the trade balance because $|e_X| + |e_M| = 0.85 < 1$\n\nB. Improve the trade balance because both elasticities are positive\n\nC. Leave the trade balance unchanged because supply elasticities are infinite\n\nD. Eliminate the trade deficit immediately via the J-Curve",
+    "back": "**A. Worsen the trade balance because $|e_X| + |e_M| = 0.85 < 1$**\n\nThe Marshall-Lerner condition requires $|e_X| + |e_M| > 1$. Here $0.45 + 0.40 = 0.85 < 1$, so the valuation price effect dominates volume expansion and devaluation worsens $NX$."
+  },
+  {
+    "id": "seed-7.7-2",
+    "topicCode": "7.7",
+    "front": "According to **Sidney Alexander's Absorption Approach** ($B = Y - A$), if an economy is already operating at **full employment** ($\\Delta Y = 0$), a currency devaluation alone will:\n\nA. Fail to permanently improve the trade balance unless paired with contractionary policies that reduce domestic absorption ($\\Delta A < 0$)\n\nB. Automatically eliminate the trade deficit regardless of fiscal or monetary policy\n\nC. Double national output without generating inflation\n\nD. Always reduce domestic prices to restore Purchasing Power Parity",
+    "back": "**A. Fail to permanently improve the trade balance unless paired with contractionary policies that reduce domestic absorption ($\\Delta A < 0$)**\n\nWhen $Y$ cannot expand further ($\\Delta Y = 0$), improving $B = Y - A$ strictly requires lowering absorption $A$ via expenditure-reducing fiscal/monetary restraint; otherwise devaluation only triggers domestic inflation."
+  },
+  {
+    "id": "seed-7.8-1",
+    "topicCode": "7.8",
+    "front": "Under the Classical Gold Standard, **David Hume's Price-Specie Flow Mechanism** predicts that a country running a persistent trade surplus will automatically adjust through:\n\nA. Gold inflows expanding money supply, raising domestic prices, and eroding export competitiveness until trade rebalances\n\nB. Gold outflows contracting money supply and lowering domestic prices\n\nC. Immediate exchange-rate appreciation floating beyond gold points\n\nD. Permanent accumulation of bullion without any change in domestic prices",
+    "back": "**A. Gold inflows expanding money supply, raising domestic prices, and eroding export competitiveness until trade rebalances**\n\nTrade surplus $\\to$ specie (gold) inflow $\\to$ money supply rises $\\to$ domestic price level rises ($P \\uparrow$) relative to trading partners $\\to$ exports shrink and imports rise until surplus disappears."
+  },
+  {
+    "id": "seed-7.8-2",
+    "topicCode": "7.8",
+    "front": "Which five currencies currently compose the IMF's **Special Drawing Rights (SDR)** valuation basket?\n\nA. US Dollar, Euro, Chinese Renminbi, Japanese Yen, British Pound\n\nB. US Dollar, Euro, Indian Rupee, Japanese Yen, Swiss Franc\n\nC. US Dollar, Euro, Chinese Renminbi, Swiss Franc, Canadian Dollar\n\nD. US Dollar, Euro, British Pound, Australian Dollar, Japanese Yen",
+    "back": "**A. US Dollar, Euro, Chinese Renminbi, Japanese Yen, British Pound**\n\nThe Chinese Renminbi (RMB) joined USD, EUR, JPY, and GBP in the IMF SDR basket effective October 2016."
+  }
+]

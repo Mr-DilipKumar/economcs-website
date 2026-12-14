@@ -1,0 +1,443 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg-page: #fafafa;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f4f4f5;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --border-subtle: #e4e4e7;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.dark {
+  --bg-page: #0f172a;
+  --bg-surface: #1e293b;
+  --bg-subtle: #162033;
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --border-subtle: #334155;
+}
+
+html {
+  font-family: var(--font-sans);
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  transition: background-color 150ms ease, color 150ms ease;
+}
+
+code,
+kbd,
+pre {
+  font-family: var(--font-mono);
+}
+
+/* Accessible focus outlines for keyboard users */
+:focus-visible {
+  outline: 2px solid #4f46e5;
+  outline-offset: 2px;
+}
+
+.dark :focus-visible {
+  outline-color: #818cf8;
+}
+
+/* Crisp KaTeX responsiveness */
+.katex-display {
+  margin: 0.25rem 0 !important;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.25rem 0;
+}
+
+.katex {
+  font-size: 1.03em;
+}
+
+/* Subtle range slider styling for interactive economics simulators */
+input[type="range"].econ-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 9999px;
+  background: #e2e8f0;
+  outline: none;
+}
+
+.dark input[type="range"].econ-slider {
+  background: #334155;
+}
+
+input[type="range"].econ-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 9999px;
+  background: #4f46e5;
+  border: 2px solid #ffffff;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.25);
+  cursor: pointer;
+  transition: transform 120ms ease;
+}
+
+.dark input[type="range"].econ-slider::-webkit-slider-thumb {
+  background: #818cf8;
+  border-color: #0f172a;
+}
+
+input[type="range"].econ-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.12);
+}
+
+input[type="range"].econ-slider::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 9999px;
+  background: #4f46e5;
+  border: 2px solid #ffffff;
+  cursor: pointer;
+}
+
+.dark input[type="range"].econ-slider::-moz-range-thumb {
+  background: #818cf8;
+  border-color: #0f172a;
+}
+
+/* Subtle custom scrollbars for 3-column reading view */
+.thin-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.thin-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.thin-scrollbar::-webkit-scrollbar-thumb {
+  background-color: rgba(148, 163, 184, 0.35);
+  border-radius: 9999px;
+}
+
+.thin-scrollbar::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(148, 163, 184, 0.55);
+}
+
+.dark .thin-scrollbar::-webkit-scrollbar-thumb {
+  background-color: rgba(100, 116, 139, 0.45);
+}
+
+/* Preparation Mind Map centered spine & branch connectors */
+.mindmap-tree {
+  --mm-line: #cbd5e1;
+  --mm-accent: #166b5d;
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+  gap: 20px 54px;
+  padding: 20px 0;
+  margin: 0 auto 22px;
+  isolation: isolate;
+}
+
+.dark .mindmap-tree {
+  --mm-line: #334155;
+  --mm-accent: #2dd4bf;
+}
+
+.mindmap-tree::before {
+  content: "";
+  position: absolute;
+  width: 2px;
+  top: 0;
+  bottom: 22px;
+  background: var(--mm-line);
+  left: calc(50% - 1px);
+  z-index: -1;
+}
+
+.mindmap-tree::after {
+  content: "";
+  position: absolute;
+  width: 9px;
+  height: 9px;
+  top: 0;
+  background: var(--mm-accent);
+  border-radius: 9999px;
+  left: calc(50% - 4.5px);
+}
+
+.mindmap-branch {
+  position: relative;
+  min-width: 0;
+}
+
+.mindmap-branch::before {
+  content: "";
+  width: 28px;
+  height: 2px;
+  top: 28px;
+  position: absolute;
+  background: var(--mm-line);
+  z-index: -1;
+}
+
+.mindmap-branch:nth-child(odd)::before {
+  left: 100%;
+}
+
+.mindmap-branch:nth-child(even)::before {
+  right: 100%;
+}
+
+.mindmap-leaves {
+  border-left: 1px solid var(--mm-line);
+  list-style: none;
+  padding: 0 0 0 15px;
+}
+
+.mindmap-leaves li {
+  position: relative;
+  margin: 8px 0;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.mindmap-leaves li::before {
+  content: "";
+  position: absolute;
+  width: 10px;
+  height: 1px;
+  background: var(--mm-line);
+  top: 0.72em;
+  left: -15px;
+}
+
+@media (max-width: 767px) {
+  .mindmap-tree {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding: 14px 0 8px 18px;
+  }
+
+  .mindmap-tree::before {
+    left: 4px;
+    bottom: 28px;
+  }
+
+  .mindmap-tree::after {
+    left: 0;
+  }
+
+  .mindmap-branch:nth-child(odd)::before,
+  .mindmap-branch:nth-child(even)::before {
+    left: auto;
+    right: 100%;
+    width: 15px;
+    top: 26px;
+  }
+}
+
+/* Clean print layout for Formula Vault & Study Notes */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+
+  * {
+    box-shadow: none !important;
+  }
+}
+
+/* PDF.js v6 selectable TextLayer & Reader themes */
+.pdf-textLayer {
+  color-scheme: only light;
+  position: absolute;
+  text-align: initial;
+  inset: 0;
+  overflow: clip;
+  opacity: 1;
+  line-height: 1;
+  letter-spacing: normal;
+  word-spacing: normal;
+  -webkit-text-size-adjust: none;
+  -moz-text-size-adjust: none;
+  text-size-adjust: none;
+  forced-color-adjust: none;
+  transform-origin: 0 0;
+  caret-color: CanvasText;
+  z-index: 2;
+  --min-font-size: 1;
+  --text-scale-factor: calc(var(--total-scale-factor, 1) * var(--min-font-size));
+  --min-font-size-inv: calc(1 / var(--min-font-size));
+}
+
+.pdf-textLayer :is(span, br) {
+  color: transparent;
+  position: absolute;
+  white-space: pre;
+  cursor: text;
+  transform-origin: 0% 0%;
+  -webkit-user-select: text;
+  -moz-user-select: text;
+  user-select: text;
+}
+
+.pdf-textLayer > :not(.markedContent),
+.pdf-textLayer .markedContent span:not(.markedContent) {
+  z-index: 1;
+  --font-height: 0;
+  font-size: calc(var(--text-scale-factor) * var(--font-height));
+  --scale-x: 1;
+  --rotate: 0deg;
+  transform: rotate(var(--rotate)) scaleX(var(--scale-x)) scale(var(--min-font-size-inv));
+}
+
+.pdf-textLayer .markedContent {
+  display: contents;
+}
+
+.pdf-textLayer ::selection {
+  background: rgba(79, 70, 229, 0.28);
+}
+
+.pdf-textLayer .pdf-search-match {
+  background-color: rgba(250, 204, 21, 0.42);
+  border-radius: 2px;
+}
+
+.pdf-textLayer .pdf-search-match-active {
+  background-color: rgba(249, 115, 22, 0.55);
+  box-shadow: 0 0 0 1px rgba(234, 88, 12, 0.9);
+  border-radius: 2px;
+}
+
+.pdf-theme-sepia {
+  filter: sepia(0.24) brightness(0.97) contrast(0.98);
+}
+
+.pdf-theme-night {
+  filter: invert(0.91) hue-rotate(180deg) brightness(0.96) contrast(1.04);
+}
+
+/* Realistic 3D Book Page-Turning Animations */
+.pdf-book-stage {
+  perspective: 2200px;
+  perspective-origin: 50% 42%;
+}
+
+.pdf-page-stack-depth {
+  box-shadow:
+    3px 3px 0 -1px rgba(255, 255, 255, 0.92),
+    4px 4px 0 0 rgba(148, 163, 184, 0.45),
+    7px 7px 0 -1px rgba(248, 250, 252, 0.9),
+    8px 8px 0 0 rgba(148, 163, 184, 0.35),
+    0 20px 44px -14px rgba(15, 23, 42, 0.28);
+}
+
+.dark .pdf-page-stack-depth {
+  box-shadow:
+    3px 3px 0 -1px rgba(30, 41, 59, 0.95),
+    4px 4px 0 0 rgba(71, 85, 105, 0.55),
+    7px 7px 0 -1px rgba(15, 23, 42, 0.95),
+    8px 8px 0 0 rgba(71, 85, 105, 0.4),
+    0 22px 48px -14px rgba(2, 6, 23, 0.72);
+}
+
+@keyframes pdfLeafTurnNext {
+  0% {
+    transform: rotateY(0deg) skewY(0deg);
+    opacity: 1;
+  }
+  38% {
+    transform: rotateY(-54deg) skewY(-1.4deg);
+    opacity: 0.97;
+  }
+  78% {
+    transform: rotateY(-108deg) skewY(-2deg);
+    opacity: 0.65;
+  }
+  100% {
+    transform: rotateY(-136deg) skewY(-2deg);
+    opacity: 0;
+  }
+}
+
+@keyframes pdfLeafTurnPrev {
+  0% {
+    transform: rotateY(-92deg) skewY(-1.6deg);
+    opacity: 0.45;
+  }
+  52% {
+    transform: rotateY(-24deg) skewY(-0.5deg);
+    opacity: 0.98;
+  }
+  100% {
+    transform: rotateY(0deg) skewY(0deg);
+    opacity: 1;
+  }
+}
+
+@keyframes pdfPageRevealUnder {
+  0% {
+    filter: brightness(0.88);
+    transform: scale(0.99);
+  }
+  100% {
+    filter: brightness(1);
+    transform: scale(1);
+  }
+}
+
+@keyframes pdfPageCornerCurlHint {
+  0%,
+  100% {
+    border-width: 0 0 18px 18px;
+  }
+  50% {
+    border-width: 0 0 24px 24px;
+  }
+}
+
+.pdf-animate-turn-next-leaf {
+  transform-origin: left center;
+  transform-style: preserve-3d;
+  backface-visibility: hidden;
+  animation: pdfLeafTurnNext 520ms cubic-bezier(0.24, 0.62, 0.34, 1) forwards;
+  will-change: transform, opacity;
+}
+
+.pdf-animate-turn-prev-page {
+  transform-origin: left center;
+  transform-style: preserve-3d;
+  animation: pdfLeafTurnPrev 500ms cubic-bezier(0.22, 0.61, 0.36, 1) forwards;
+  will-change: transform, opacity;
+}
+
+.pdf-animate-reveal-under {
+  animation: pdfPageRevealUnder 480ms cubic-bezier(0.22, 0.61, 0.36, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pdf-animate-turn-next-leaf,
+  .pdf-animate-turn-prev-page,
+  .pdf-animate-reveal-under {
+    animation: none !important;
+  }
+}

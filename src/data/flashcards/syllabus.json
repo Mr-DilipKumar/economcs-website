@@ -1,0 +1,437 @@
+[
+  {
+    "code": "1.1",
+    "title": "Consumer Theory or Behaviour",
+    "description": "Consumer Theory or Behaviour: Demand, Utility, Indifference Curve, Revealed Preference Theory, Consumer Surplus; Cardinal and Ordinal Utility, Total and Marginal Utility, Completeness, Transitivity and Non-Satiation, Marginal Rate of Substitution (MRS), Perfect Substitutes, Perfect Complements, Neutral Goods and Bads, Budget Lines, Tangency and Corner Solutions, Cobb-Douglas Demand, Weak Axiom of Revealed Preference (WARP)"
+  },
+  {
+    "code": "1.2",
+    "title": "Income and Substitution Effects",
+    "description": "Income and Substitution Effects: Slutsky and Hicks Decompositions, Price and Income Consumption Curves and Engel Curves; Normal, Inferior and Giffen Goods"
+  },
+  {
+    "code": "1.3",
+    "title": "Elasticity of Demand and Supply",
+    "description": "Elasticity of Demand and Supply: Demand and Supply Shifts, Own-Price, Cross-Price and Income Elasticities, Elasticity along a Demand Curve, Revenue and Expenditure, Bandwagon Effect and Durable-Goods Supply"
+  },
+  {
+    "code": "1.4",
+    "title": "Choice under Uncertainty",
+    "description": "Choice under Uncertainty: Expected Utility Theory, Risk Aversion, Risk Neutrality and Risk Premium"
+  },
+  {
+    "code": "1.5",
+    "title": "Expenditure Function and Duality",
+    "description": "Expenditure Function and Duality: Hicksian Compensated Demand, Marshallian Demand and Compensating Variation"
+  },
+  {
+    "code": "1.6",
+    "title": "Production Theory",
+    "description": "Production Theory: Production Function, Law of Variable Proportions, Returns to Scale, Cost Function, Types and Concepts; Total, Average and Marginal Product, Cobb-Douglas, CES, Translog and Generalised Leontief Technologies; Fixed, Variable, Sunk and Opportunity Costs, Total, Average and Marginal Cost Curves, Short-Run Cost Minima, Long-Run Cost Envelopes and Learning Curves; Profit Maximisation, Normal Profit, Shutdown and Exit"
+  },
+  {
+    "code": "1.7",
+    "title": "Isoquants, MRTS and Producer Equilibrium",
+    "description": "Isoquants, MRTS and Producer Equilibrium: Marginal Rate of Technical Substitution, Isoquant-Isocost Tangency and Expansion Path"
+  },
+  {
+    "code": "1.8",
+    "title": "Price and Output Determination in Market",
+    "description": "Price and Output Determination in Market: Perfect and Imperfect Competition (Monopoly, Price Discrimination, Monopolistic Competition, Duopoly and Oligopoly Models); Price-Taking Supply, Entry and Long-Run Equilibrium; Monopoly Markup, Lerner Index, Barriers to Entry, Natural Monopoly and Regulation; First-, Second- and Third-Degree Price Discrimination, Bundling; Selling Costs and Excess Capacity; Cournot Reaction Functions, Bertrand Pricing, Stackelberg Leadership, Edgeworth and Chamberlin Models, Sweezy’s Kinked Demand Curve, Dominant-Firm Pricing, Signalling, Collusion and Cartels"
+  },
+  {
+    "code": "1.9",
+    "title": "Game Theory",
+    "description": "Game Theory: Nash Equilibrium, Dominant Strategies and Prisoner's Dilemma; Payoff Matrices"
+  },
+  {
+    "code": "1.10",
+    "title": "General Equilibrium, Efficiency and Welfare",
+    "description": "General Equilibrium, Efficiency and Welfare: Equilibrium and Efficiency under Pure Exchange and Production; Overall Efficiency and Welfare Economics; Externalities; Relative Prices, Numéraire and Walras’s Law, Edgeworth Box, Contract Curve and Pareto Improvements, Marginal Rate of Transformation (MRT), First Welfare Theorem and Total Surplus; Utility Possibility Frontier, Social Welfare Functions (Bentham, Bergson-Samuelson, Kaldor-Hicks, Rawls and Arrow); Input Allocation and Output Mix"
+  },
+  {
+    "code": "1.11",
+    "title": "Market Failure and Asymmetric Information",
+    "description": "Market Failure and Asymmetric Information: Adverse Selection, Moral Hazard and Incomplete Markets; Market Power"
+  },
+  {
+    "code": "1.12",
+    "title": "Coase Theorem and Pigouvian Corrective Taxes",
+    "description": "Coase Theorem and Pigouvian Corrective Taxes: Property Rights, Zero Transaction Costs and Internalising Externalities"
+  },
+  {
+    "code": "2.1",
+    "title": "National Income Accounting",
+    "description": "National Income Accounting: Income, Expenditure and Value-Added Methods; GDP, GNI/GNP, Net Domestic and National Product, Depreciation, Nominal and Real Output, Disposable Income, Final vs Intermediate Output, Transfers, Resale, Housing Investment and Open-Economy Saving Identities"
+  },
+  {
+    "code": "2.2",
+    "title": "Income and Output Determination",
+    "description": "Income and Output Determination: Aggregate Demand and Aggregate Supply, Effective Demand Principle, Classical and Keynesian Theory; Classical Wage and Price Adjustment, Say’s Law and Full Employment, Planned Spending, Unexpected Inventory Changes, Saving-Investment Balance and Paradox of Thrift"
+  },
+  {
+    "code": "2.3",
+    "title": "IS-LM Model and Policy Multipliers",
+    "description": "IS-LM Model and Policy Multipliers: Goods and Money Market Equilibrium, Liquidity Trap, Crowding Out, Fiscal and Monetary Policy Multipliers; Interest-Insensitive Money Demand, Interest-Rate Targeting and Derivation of Aggregate Demand; Slopes and Shifts of IS-LM Curves and Policy Effectiveness"
+  },
+  {
+    "code": "2.4",
+    "title": "Money and Inflation",
+    "description": "Money and Inflation: Demand and Supply of Money, Money Multiplier and High-Powered Money, Credit Creation, Role of Reserve Bank of India and Commercial Banks, Quantitative Theories of Money, Phillips Curve, Monetary and Fiscal Policy of India and Its Role; Functions of Money (Medium of Exchange, Unit of Account, Store of Value, Deferred Payment), Velocity, Currency-Deposit and Reserve-Deposit Ratios, Interbank Market; Currency and Bank Reserves, Liquidity and Commercial Bank Balance Sheets"
+  },
+  {
+    "code": "2.5",
+    "title": "Theories of Demand for Money",
+    "description": "Theories of Demand for Money: Baumol-Tobin Inventory Approach and Tobin's Portfolio Balance Model; Cambridge Cash Balances, Keynesian Liquidity Preference and Friedman’s Restatement"
+  },
+  {
+    "code": "2.6",
+    "title": "Monetary Aggregates and Measures of Money Supply",
+    "description": "Monetary Aggregates and Measures of Money Supply: M0-M4 and NM1-NM3"
+  },
+  {
+    "code": "2.7",
+    "title": "Monetary Policy Framework in India",
+    "description": "Monetary Policy Framework in India: Repo Rate as Policy Instrument, Inflation Targeting and Monetary Policy Committee; Lender of Last Resort, Reverse Repo, Bank Rate, CRR, SLR, Open-Market Operations, Selective Credit Controls, Interest-Rate and Spending Transmission Channels"
+  },
+  {
+    "code": "2.8",
+    "title": "Unemployment",
+    "description": "Unemployment: Types of Unemployment, Natural Rate of Unemployment and NAIRU"
+  },
+  {
+    "code": "2.9",
+    "title": "Price Indices, Stagflation, Okun's Law and Fisher Effect",
+    "description": "Price Indices, Stagflation, Okun's Law and Fisher Effect: CPI, GDP Deflator, Core vs Headline Inflation and Real Interest Rate; Demand-Pull and Cost-Push Shocks, Pigou Effect, Short-Run and Expectations-Augmented Phillips Curves"
+  },
+  {
+    "code": "2.10",
+    "title": "Consumption and Investment Function",
+    "description": "Consumption and Investment Function: Permanent, Relative and Life-Cycle Hypotheses; Determinants of Business Fixed Investment; Residential Investment and Inventory Investment; Multiplier and Accelerator; Keynes’s Absolute Income Hypothesis, Fisher’s Intertemporal Choice, APC/MPC and APS/MPS, Age Composition and Consumption Smoothing; Marginal Efficiency of Capital, Mortgage Rates, Employment Multiplier, Proportional Taxes and Balanced-Budget Multiplier; Transitory Income"
+  },
+  {
+    "code": "2.11",
+    "title": "User Cost of Capital and Tobin's q",
+    "description": "User Cost of Capital and Tobin's q: Neoclassical Theory of Investment"
+  },
+  {
+    "code": "2.12",
+    "title": "Open Economy Models",
+    "description": "Open Economy Models: Mundell and Fleming Model (IS, LM and BP Curves), Balance of Payments, Exchange-Rate Determination, Purchasing Power Parity; Current, Capital and Financial Accounts, Capital Mobility, Fixed and Floating Exchange Rates, Nominal and Real Exchange Rates, Absolute and Relative PPP, External Interest-Rate Shocks, Impossible Trinity, Foreign Exchange Reserves, Reserve Adjustment, Fiscal and Monetary Policy under a Peg or Float"
+  },
+  {
+    "code": "2.13",
+    "title": "Sterilised Intervention and Central Bank Balance Sheet",
+    "description": "Sterilised Intervention and Central Bank Balance Sheet: Foreign Exchange Intervention, Net Foreign Assets and Monetary Base"
+  },
+  {
+    "code": "2.14",
+    "title": "Economic Growth",
+    "description": "Economic Growth: Harrod-Domar Model, Solow Model; Capital-Output Ratio, Production per Worker, Depreciation, Population Growth, Steady State, Convergence, Labour-Augmenting Technology, Golden Rule Capital and Saving, Growth Accounting and Solow Residual"
+  },
+  {
+    "code": "2.15",
+    "title": "Economic Development",
+    "description": "Economic Development: Theories of Development and Underdevelopment, Inequality (Lorenz Curve, Gini Coefficient, Kuznets Curve) and Sustainable Development Goals (Gender Equality, Energy, Industry and Climate); Lewis’s Surplus Labour, Nurkse’s Poverty Trap, Rosenstein-Rodan’s Big Push, Leibenstein’s Critical Minimum Effort and Myrdal; Paris Agreement and Nationally Determined Contributions (NDCs)"
+  },
+  {
+    "code": "2.16",
+    "title": "History of Economic Thought",
+    "description": "History of Economic Thought: Classic Books, Thinkers and Their Contributions; Works of Smith, Ricardo, Marx, Mill, Keynes, Knight, Robinson, Chamberlin and Bhagwati"
+  },
+  {
+    "code": "3.1",
+    "title": "Mean, Mode, Median, Dispersion, Skewness, Quartile Deviation, Average Deviation, Standard Deviation",
+    "description": "Mean, Mode, Median, Dispersion, Skewness, Quartile Deviation, Average Deviation, Standard Deviation; Quartiles and Percentiles, Range, Sample and Population Variance, Raw and Central Moments, Symmetry"
+  },
+  {
+    "code": "3.2",
+    "title": "Coefficient of Variation and Interquartile Range",
+    "description": "Coefficient of Variation and Interquartile Range: Relative Measures of Dispersion and Positional Spread"
+  },
+  {
+    "code": "3.3",
+    "title": "Geometric, Harmonic and Weighted Means",
+    "description": "Geometric, Harmonic and Weighted Means: Including the Grand/Pooled Mean of Combined Data"
+  },
+  {
+    "code": "3.4",
+    "title": "Kurtosis",
+    "description": "Kurtosis"
+  },
+  {
+    "code": "3.5",
+    "title": "Correlation",
+    "description": "Correlation: Scatter and Direction of Association, Covariance, Pearson and Spearman Correlation, Changes of Origin and Scale, Correlation vs Causation or Independence"
+  },
+  {
+    "code": "3.6",
+    "title": "Simple Regression Model",
+    "description": "Simple Regression Model: Slope and Intercept, Linearity in Parameters, Fitted Values and Residuals, Regression in Both Directions, Least-Squares Estimation, Residual Degrees of Freedom, Explained and Residual Variation, Coefficient of Determination"
+  },
+  {
+    "code": "3.7",
+    "title": "Classical Linear Regression Model",
+    "description": "Classical Linear Regression Model: Gauss-Markov Theorem, Multicollinearity, Heteroscedasticity and Autocorrelation; Zero Conditional Mean, Interpretation of BLUE and White-Noise Errors"
+  },
+  {
+    "code": "3.8",
+    "title": "Probability Distribution",
+    "description": "Probability Distribution: Discrete and Continuous Random Variables, Probability Mass, Density and Cumulative Functions, Expectation and Variance under Transformations; Binomial, Poisson and Normal Distributions, Normal Scores, Tail Probabilities, Degrees of Freedom and Approximation Conditions"
+  },
+  {
+    "code": "3.9",
+    "title": "Sampling",
+    "description": "Sampling: Population, Sample, Parameter and Statistic; Probability and Non-Probability Sampling (Cluster, Convenience, Quota and Snowball Samples)"
+  },
+  {
+    "code": "3.10",
+    "title": "Sampling Distributions, Standard Error and Point Estimation",
+    "description": "Sampling Distributions, Standard Error and Point Estimation: Student's t-Distribution, Precision of Estimates and Consistency; Law of Large Numbers and Estimator Bias"
+  },
+  {
+    "code": "3.11",
+    "title": "Statistical Inference",
+    "description": "Statistical Inference: Hypothesis Testing, Type I and Type II Errors and Power of a Test"
+  },
+  {
+    "code": "3.12",
+    "title": "Data Types",
+    "description": "Data Types: Cross-Sectional, Time Series and Panel Data"
+  },
+  {
+    "code": "3.13",
+    "title": "Time Series Analysis",
+    "description": "Time Series Analysis: Trend, Seasonal and Cyclical Components; Irregular Changes"
+  },
+  {
+    "code": "4.1",
+    "title": "Sets and Vectors",
+    "description": "Sets and Vectors: Set Operations, Power Sets, Intervals, Vector Equality, Linear and Convex Combinations"
+  },
+  {
+    "code": "4.2",
+    "title": "Mathematical Logic, Quadratic Equations and Algebraic Inequalities",
+    "description": "Mathematical Logic, Quadratic Equations and Algebraic Inequalities: Propositions, Necessary and Sufficient Conditions and Complex Roots"
+  },
+  {
+    "code": "4.3",
+    "title": "Functions of One and Several Real Variables",
+    "description": "Functions of One and Several Real Variables: Domains, Inverses, Monotonicity, Exponents and Logarithms"
+  },
+  {
+    "code": "4.4",
+    "title": "Series",
+    "description": "Series: Binomial Theorem and Taylor Series Expansion"
+  },
+  {
+    "code": "4.5",
+    "title": "Convexity and Concavity",
+    "description": "Convexity and Concavity: Convex Sets, Quasi-Concave and Quasi-Convex Functions"
+  },
+  {
+    "code": "4.6",
+    "title": "Homogeneous Functions",
+    "description": "Homogeneous Functions: Degree of Homogeneity and Euler's Theorem"
+  },
+  {
+    "code": "4.7",
+    "title": "Differential Calculus",
+    "description": "Differential Calculus: Ordinary, Implicit, Partial, Mixed and Total Derivatives, Chain Rule, Slopes of Level Curves, Marginal Functions, Elasticities and Growth Rates of Sums"
+  },
+  {
+    "code": "4.8",
+    "title": "Single-Variable and Multivariable Optimization",
+    "description": "Single-Variable and Multivariable Optimization: First- and Second-Order Tests, Hessian, Curvature, Inflection, Unconstrained and Equality-Constrained Choice, Lagrange Multipliers, Tangencies and Corners in Utility, Profit and Cost Problems"
+  },
+  {
+    "code": "4.9",
+    "title": "Integration of Functions",
+    "description": "Integration of Functions: Definite and Indefinite Integrals (Power, Logarithmic, Exponential and Trigonometric Forms), Cost Recovery and Surplus Areas"
+  },
+  {
+    "code": "4.10",
+    "title": "Difference Equations",
+    "description": "Difference Equations: First-Order Difference Equations, Initial Conditions, Particular and General Solutions, Steady States and Stability"
+  },
+  {
+    "code": "4.11",
+    "title": "Differential Equations",
+    "description": "Differential Equations: First-Order Differential Equations and Dynamic Stability"
+  },
+  {
+    "code": "4.12",
+    "title": "Matrices and Determinants",
+    "description": "Matrices and Determinants: Matrix Products and Transposes, Symmetric and Orthogonal Matrices, Minors, Cofactors, Adjugate, Inverse, Rank and Linear Dependence"
+  },
+  {
+    "code": "4.13",
+    "title": "System of Linear Equations",
+    "description": "System of Linear Equations: Homogeneous and Non-Homogeneous Systems and Matrix Inversion Method"
+  },
+  {
+    "code": "4.14",
+    "title": "Linear Programming",
+    "description": "Linear Programming: Objective Functions, Inequalities, Non-Negativity, Feasible Regions and Corner-Point Solutions"
+  },
+  {
+    "code": "4.15",
+    "title": "Permutations and Combinations",
+    "description": "Permutations and Combinations: Fundamental Principles of Counting"
+  },
+  {
+    "code": "4.16",
+    "title": "Probability",
+    "description": "Probability: Sample Spaces, Unions, Intersections, Complements, Conditional Probability, Independence, Total Probability and Bayes’ Theorem"
+  },
+  {
+    "code": "5.1",
+    "title": "Overview of the Colonial Economy",
+    "description": "Overview of the Colonial Economy"
+  },
+  {
+    "code": "5.2",
+    "title": "Macro Trends",
+    "description": "Macro Trends: National Income; Population; Occupational Structure; Per-Capita Income and Output per Worker"
+  },
+  {
+    "code": "5.3",
+    "title": "Agriculture",
+    "description": "Agriculture: Agrarian Structure and Land Relations; Agricultural Markets and Institutions—Credit, Commerce and Technology; Trends in Performance and Productivity; Famines; Zamindari, Ryotwari and Mahalwari Systems, Tenancy, Irrigation and Famine Inquiries"
+  },
+  {
+    "code": "5.4",
+    "title": "Railways and Industry",
+    "description": "Railways and Industry: Railways; the De-industrialisation Debate; Evolution of Entrepreneurial and Industrial Structure; Nature of Industrialisation in the Interwar Period; Constraints to Industrial Breakthrough; Labour Relations; Railway Guarantees, Freight and Trade Routes; Cotton, Jute, Coal and Steel; Wages and Working Conditions"
+  },
+  {
+    "code": "5.5",
+    "title": "Economy and State in the Imperial Context",
+    "description": "Economy and State in the Imperial Context: Imperial Priorities and the Indian Economy; Drain of Wealth; International Trade, Capital Flows and the Colonial Economy—Changes and Continuities; Government and Fiscal Policy; Naoroji’s Drain Theory, Home Charges, Sterling Debt, Military Costs, Salt Tax and Colonial Finance Commissions"
+  },
+  {
+    "code": "5.6",
+    "title": "Indian Economic Thinkers and Historical Movements",
+    "description": "Indian Economic Thinkers and Historical Movements: Ambedkar, Ranade, Gandhi and Naoroji; Deccan Riots, Swadeshi, Champaran and Dandi"
+  },
+  {
+    "code": "5.7",
+    "title": "New Economic Policy",
+    "description": "New Economic Policy: 1991 Economic Reforms, Delicensing, Trade and Investment Liberalisation, Privatisation and Disinvestment"
+  },
+  {
+    "code": "5.8",
+    "title": "Economic Planning",
+    "description": "Economic Planning: Five-Year Plans, Planning Commission and NITI Aayog"
+  },
+  {
+    "code": "5.9",
+    "title": "Industrial Policy",
+    "description": "Industrial Policy: Industrial Policy Resolutions, Public Sector, MRTP Act, Competition Act and Insolvency and Bankruptcy Code; 1948 Industrial Policy and NCLT"
+  },
+  {
+    "code": "5.10",
+    "title": "Agriculture since Independence",
+    "description": "Agriculture since Independence: Green Revolution, Minimum Support Price, Food Corporation of India and Public Distribution System; Irrigation, High-Yielding Varieties (HYV), White Revolution and Foodgrain Production"
+  },
+  {
+    "code": "5.11",
+    "title": "Land Reforms, Farm Size and Agricultural Credit",
+    "description": "Land Reforms, Farm Size and Agricultural Credit: Landholding Patterns, Fragmentation of Holdings and Kisan Credit Card (KCC)"
+  },
+  {
+    "code": "5.12",
+    "title": "Poverty and Rural Development",
+    "description": "Poverty and Rural Development: Poverty Line Estimation, Poverty Headcount, Poverty Alleviation and Employment Guarantee Programmes (MGNREGA, NREP, RLEGP and Food for Work)"
+  },
+  {
+    "code": "5.13",
+    "title": "Population and Demographics",
+    "description": "Population and Demographics: Demographic Transition Model, Dependency Ratio (including State Dependency Ratios) and Demographic Dividend"
+  },
+  {
+    "code": "5.14",
+    "title": "Government Schemes and Recent Economic Measures",
+    "description": "Government Schemes and Recent Economic Measures: Jan Dhan Yojana, Digital India, Ayushman Bharat, UPI, PLI Scheme, Demonetisation and GST; PM-KUSUM, Samarth, Sukanya Samriddhi and FEMA"
+  },
+  {
+    "code": "5.15",
+    "title": "Financial and Regulatory Institutions and Reform Committees",
+    "description": "Financial and Regulatory Institutions and Reform Committees: SEBI, NABARD, IDBI, EXIM Bank, Narasimham Committee and Raghavan Committee; Bank Nationalisation, Chakravarty Committee and Development Banks"
+  },
+  {
+    "code": "5.16",
+    "title": "Union Budget Highlights and Recent Macro Indicators",
+    "description": "Union Budget Highlights and Recent Macro Indicators: Reference-Year Comparisons of Tax Receipts, Capital Spending, Deficits and Food Output"
+  },
+  {
+    "code": "6.1",
+    "title": "Public and Private Goods, Externalities, Budget, Deficits, Public Debt, Fiscal Federalism in India",
+    "description": "Public and Private Goods, Externalities, Budget, Deficits, Public Debt, Fiscal Federalism in India; Rivalry and Excludability, Free Riding, Lindahl Pricing and Public Provision; Budget Estimates, Revised Estimates and Actuals, Revenue and Capital Accounts, Revenue, Fiscal, Primary and Monetised Deficits; Internal and External Debt, Debt Service and Sustainability, Ricardian Equivalence"
+  },
+  {
+    "code": "6.2",
+    "title": "Club Goods and Common Pool Resources",
+    "description": "Club Goods and Common Pool Resources"
+  },
+  {
+    "code": "6.3",
+    "title": "Taxation",
+    "description": "Taxation: Its Economic Effects; Deadweight Loss and Distortion; Efficiency and Equity Considerations; Tax Incidence; Optimal Taxation; Benefit and Ability-to-Pay Principles, Tax Wedges, Statutory vs Economic Incidence and Elasticities"
+  },
+  {
+    "code": "6.4",
+    "title": "FRBM Act (Fiscal Responsibility and Budget Management) and Fiscal Deficit Targets",
+    "description": "FRBM Act (Fiscal Responsibility and Budget Management) and Fiscal Deficit Targets"
+  },
+  {
+    "code": "6.5",
+    "title": "Finance Commissions and Centre-State Tax Devolution",
+    "description": "Finance Commissions and Centre-State Tax Devolution: Constitutional Provisions (Article 280), Tax Sharing Criteria and Finance Commission Chairmen; Union and State Tax Powers, Seventh Schedule, Vertical and Horizontal Devolution"
+  },
+  {
+    "code": "6.6",
+    "title": "Fiscal Stabilisation and Public Finance Principles",
+    "description": "Fiscal Stabilisation and Public Finance Principles: Discretionary Spending, Taxes, Transfers, Subsidies and Automatic Stabilisers; Musgrave’s Budget Functions and Dalton’s Maximum Social Advantage"
+  },
+  {
+    "code": "7.1",
+    "title": "International Trade Theories",
+    "description": "International Trade Theories: Adam Smith, Ricardo, Heckscher-Ohlin Model and New Trade Theories; Gains from Trade, Factor-Price Equalisation, Rybczynski Theorem and Leontief Paradox; Increasing Returns, Imperfect Competition, Linder Hypothesis, Technological Gaps, Product Cycles and Specific Factors Model; Absolute Advantage and Comparative Costs"
+  },
+  {
+    "code": "7.2",
+    "title": "Intra-Industry Trade Measurement and Grubel-Lloyd Index",
+    "description": "Intra-Industry Trade Measurement and Grubel-Lloyd Index: Formula and Product Differentiation"
+  },
+  {
+    "code": "7.3",
+    "title": "Haberler's Opportunity Cost Theory, Mill's Reciprocal Demand and Offer Curves",
+    "description": "Haberler's Opportunity Cost Theory, Mill's Reciprocal Demand and Offer Curves"
+  },
+  {
+    "code": "7.4",
+    "title": "Trade Policy",
+    "description": "Trade Policy: Tariffs (and National Welfare Effects), Quotas, Non-Tariff Barriers, Free Trade versus Protection, Economic Integration (Customs Union, Common Market) and WTO; Export Subsidies, Infant Industry Argument, Trade Creation and Trade Diversion"
+  },
+  {
+    "code": "7.5",
+    "title": "Transfer Pricing",
+    "description": "Transfer Pricing: Intra-firm Trade and Pricing by Multinational Corporations"
+  },
+  {
+    "code": "7.6",
+    "title": "Foreign Exchange Markets and Instruments",
+    "description": "Foreign Exchange Markets and Instruments: Forward, Futures, Swaps and Hedging; Forward Premiums"
+  },
+  {
+    "code": "7.7",
+    "title": "Exchange Rate Dynamics",
+    "description": "Exchange Rate Dynamics: Marshall-Lerner Condition, J-Curve Effect and Dornbusch Overshooting Model"
+  },
+  {
+    "code": "7.8",
+    "title": "International Monetary System and Global Economic Events",
+    "description": "International Monetary System and Global Economic Events: Gold Standard, Great Depression, Bretton Woods and Major Financial Crises; Oil Shocks, Asian Financial Crisis and Pandemic-Era Growth"
+  }
+]

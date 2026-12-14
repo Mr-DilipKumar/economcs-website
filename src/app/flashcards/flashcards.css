@@ -1,0 +1,71 @@
+.fc-header { display:flex; align-items:center; justify-content:space-between; gap:24px; flex-wrap:wrap }
+.fc-header p,.fc-source,.fc-footnote { color:var(--muted); font-size:13px; line-height:1.65 }
+.fc-eyebrow { display:flex; align-items:center; gap:8px; font-size:11px; letter-spacing:.65px; font-weight:600; color:var(--accent) }
+.fc-actions { display:flex; align-items:center; gap:10px; flex-wrap:wrap }
+.fc-summary { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px; margin:26px 0 15px }
+.fc-summary>div { background:var(--surface); border:1px solid var(--rule); padding:19px 22px; border-radius:13px }
+.fc-summary strong { display:block; font-size:28px; font-weight:650; letter-spacing:-1px }
+.fc-summary span { font-size:12px; color:var(--muted) }
+.fc-source { max-width:900px }
+.fc-notice { min-height:30px; padding:5px 0; font-size:13px; color:var(--accent) }
+.fc-subjects { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px; margin:6px 0 10px }
+.fc-subjects button { text-align:left; background:var(--surface); border:1px solid var(--rule); padding:13px 16px; border-radius:10px }
+.fc-subjects button:hover,.fc-topic:hover { border-color:var(--accent) }
+.fc-subjects button[aria-pressed=true] { border-color:var(--accent); background:var(--soft); color:var(--accent) }
+.fc-subjects span { display:block; font-size:13px; font-weight:600 }
+.fc-subjects small { display:block; margin-top:4px; color:var(--muted); font-size:11px }
+.fc-filters { display:grid; grid-template-columns:minmax(0,1.5fr) minmax(140px,.7fr) minmax(180px,1fr); gap:14px; margin-bottom:24px }
+.fc-page label { font-size:12px; font-weight:600; color:var(--copy); display:block; min-width:0 }
+.fc-page select,.fc-page input[type=search],.fc-page textarea { display:block; width:100%; min-width:0; border:1px solid var(--rule); border-radius:9px; padding:10px 12px; background:var(--surface); color:var(--ink); font:inherit; font-size:13px; font-weight:400; margin-top:7px }
+.fc-search>div { position:relative }
+.fc-search svg { position:absolute; left:12px; top:12px; color:var(--muted) }
+.fc-page input[type=search] { padding-left:36px }
+.fc-study { max-width:900px; margin:0 auto }
+.fc-study-top,.fc-study-bottom { display:flex; align-items:center; justify-content:space-between; gap:12px; margin:14px 0 }
+.fc-study-top h2 { font-size:15px; letter-spacing:0; color:var(--copy) }
+.fc-card { padding:28px 32px; background:var(--surface); border:1px solid var(--rule); border-radius:18px; box-shadow:var(--lift); overflow-wrap:anywhere }
+.fc-card-meta { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; color:var(--accent); font-size:11px; font-weight:600 }
+.fc-card-meta span:last-child { background:var(--soft); border-radius:20px; padding:5px 10px }
+.fc-card h3 { color:var(--muted); font-size:13px; font-weight:500; margin:12px 0 24px }
+.fc-label { display:block; font-size:10px; letter-spacing:1.3px; font-weight:700; color:var(--muted); margin-bottom:12px }
+.fc-question,.fc-answer { font-size:15px; line-height:1.8 }
+.fc-answer { border-top:1px solid var(--rule); padding:24px 0 0; margin-top:24px }
+.fc-answer>.fc-label { color:var(--accent) }
+.fc-reveal { text-align:center; padding:28px 0 8px; color:var(--muted); font-size:12px }
+.fc-reveal-button { display:flex; margin:20px auto 0; min-width:160px }
+.fc-study-bottom>span { color:var(--muted); font-size:12px; font-variant-numeric:tabular-nums }
+.fc-grade { display:flex; justify-content:center; gap:12px; margin:18px 0 8px }
+.fc-grade button { min-width:145px }
+.fc-footnote { font-size:11px; margin:10px 0; text-align:center }
+.fc-topic-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px }
+.fc-topic { display:flex; flex-direction:column; text-align:left; background:var(--surface); border:1px solid var(--rule); border-radius:12px; padding:19px; gap:16px; min-width:0 }
+.fc-topic strong { font-size:14px; line-height:1.6; font-weight:600 }
+.fc-topic>span:last-child { display:flex; justify-content:space-between; margin-top:auto; color:var(--muted); font-size:12px }
+.fc-topic .fc-eyebrow { font-size:10px }
+.fc-empty { padding:42px 20px; text-align:center }
+.fc-empty svg { margin:0 auto 16px; color:var(--accent) }
+.fc-empty p { margin:10px 0 22px; color:var(--muted); font-size:13px }
+.fc-dialog { margin:auto; width:min(740px,94vw); max-height:90dvh; overflow:auto; padding:26px; border:1px solid var(--rule); border-radius:18px; background:var(--surface); color:var(--ink) }
+.fc-import-head { display:flex; justify-content:space-between; align-items:center; gap:15px }
+.fc-import-head h2 { font-size:23px; font-weight:650; margin:8px 0 }
+.fc-dialog>p { font-size:12px; line-height:1.7; color:var(--muted); margin:8px 0 16px }
+.fc-dialog>label { margin:16px 0 }
+.fc-import-tools { display:flex; align-items:center; flex-wrap:wrap; gap:15px; margin:18px 0 }
+.fc-file { flex:1 }
+.fc-file input { display:block; max-width:100%; font-size:12px; margin-top:10px }
+.fc-file input::file-selector-button { background:var(--soft); border:0; padding:8px 12px; color:var(--accent); border-radius:6px; margin-right:10px; cursor:pointer }
+.fc-page textarea { min-height:160px; resize:vertical; font-family:monospace; line-height:1.6 }
+.fc-preview,.fc-error { padding:14px; border-radius:9px; font-size:12px; line-height:1.7; margin:14px 0; overflow-wrap:anywhere }
+.fc-preview { background:var(--soft); color:var(--ink) }
+.fc-error { background:color-mix(in srgb,#e5484d 10%,var(--surface)); color:var(--ink); border:1px solid #e5484d }
+.fc-dialog>.fc-actions { justify-content:flex-end; margin-top:18px }
+.fc-page :is(button,input,select,textarea):focus-visible { outline:2px solid var(--accent); outline-offset:3px }
+@media(max-width:1100px) { .fc-topic-grid { grid-template-columns:repeat(2,minmax(0,1fr)) } }
+@media(max-width:700px) {
+  .fc-subjects,.fc-summary { grid-template-columns:repeat(2,minmax(0,1fr)) }
+  .fc-filters,.fc-topic-grid { grid-template-columns:1fr }
+  .fc-card { padding:21px 18px }
+  .fc-dialog { padding:20px }
+  .fc-header .fc-actions { width:100% }
+  .fc-header .fc-actions button { flex:1 }
+}

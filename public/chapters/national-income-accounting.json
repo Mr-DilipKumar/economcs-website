@@ -1,0 +1,1936 @@
+{
+  "schemaVersion": "1.0",
+  "id": "macro-2.1",
+  "subject": "Macroeconomics",
+  "unit": "2.1",
+  "title": "National Income Accounting",
+  "exams": [
+    "CUET PG Economics (COQP10)",
+    "UGC NET Economics"
+  ],
+  "language": "en",
+  "contentFormat": "hybrid-markdown-json",
+  "mathSyntax": "$inline$ and $$display$$ (LaTeX)",
+  "answerIndexBase": 0,
+  "references": [
+    {
+      "id": "syllabus",
+      "title": "COQP10 Advanced Syllabus, 3rd Edition",
+      "location": "Unit 2.1"
+    },
+    {
+      "id": "mankiw",
+      "title": "Macroeconomics — N. Gregory Mankiw, 11th Edition",
+      "location": "Chapters 2 and 6 (6-1)"
+    },
+    {
+      "id": "dfs",
+      "title": "Macroeconomics — Dornbusch, Fischer and Startz, 11th Edition",
+      "location": "Chapter 2, sections 2-1 to 2-5, printed pp. 23–38"
+    },
+    {
+      "id": "pyq-compilation",
+      "title": "CUET PG Economics PYQs_2022_2026_Advanced_Syllabus_Subtopic_Wise.md",
+      "location": "Section 3, subtopic 2.1, questions 1–12",
+      "verification": "User-supplied compilation; original papers not independently authenticated"
+    }
+  ],
+  "sections": [
+    {
+      "id": "macro-2.1-s01",
+      "number": 1,
+      "title": "Previous-year examination analysis",
+      "blocks": [
+        {
+          "id": "macro-2.1-s01-b01",
+          "type": "markdown",
+          "content": "These notes follow COQP10 Advanced Syllabus, 3rd Edition, using Mankiw's *Macroeconomics* (11th Edition), Dornbusch, Fischer and Startz's *Macroeconomics* (11th Edition), and the supplied 2022–2026 PYQ compilation. Each major topic includes concepts, examples, shortcuts and hidden-answer questions.\n\n| Metric | Value |\n|---|---:|\n| Total classified PYQs (2022–2026) | 12 |\n| Questions per paper | 1.71 |\n| Historical gross marks per paper (+4/question) | 6.86 |\n\n| Paper | Questions |\n|---|---:|\n| 2022 | 2 |\n| 2023 Shift 1 | 2 |\n| 2023 Shift 2 | 0 |\n| 2024 | 1 |\n| 2025 | 1 |\n| 2026 Set 1 | 2 |\n| 2026 Set 2 | 4 |\n\nThe compilation includes three general macroeconomic questions under this chapter. Historical weightage is not a guarantee of future weightage.\n\n### Preparation priority\n\n| Topic | Priority |\n|---|---|\n| GDP inclusions and exclusions | Very high |\n| Three measurement methods | Very high |\n| GDP, GNP, NDP and NNP conversions | Very high |\n| Nominal and real GDP | Very high |\n| Final and intermediate goods | Very high |\n| Housing and inventory investment | Very high |\n| Open-economy saving identities | Very high |\n| Transfers and resale | Very high |\n| Disposable income | High |\n| Depreciation | High |\n| GDP and welfare | Medium |\n\nPriorities reflect supplied PYQ themes and conceptual importance, not independently estimated probabilities."
+        },
+        {
+          "id": "macro-2.1-s01-b02",
+          "type": "chart",
+          "title": "CUET PG historical question distribution",
+          "chartType": "bar",
+          "xKey": "paper",
+          "series": [
+            {
+              "key": "questions",
+              "label": "Questions"
+            }
+          ],
+          "data": [
+            {
+              "paper": "2022",
+              "questions": 2
+            },
+            {
+              "paper": "23 S1",
+              "questions": 2
+            },
+            {
+              "paper": "23 S2",
+              "questions": 0
+            },
+            {
+              "paper": "2024",
+              "questions": 1
+            },
+            {
+              "paper": "2025",
+              "questions": 1
+            },
+            {
+              "paper": "26 S1",
+              "questions": 2
+            },
+            {
+              "paper": "26 S2",
+              "questions": 4
+            }
+          ],
+          "yMin": 0,
+          "yMax": 4
+        }
+      ]
+    },
+    {
+      "id": "macro-2.1-s02",
+      "number": 2,
+      "title": "Fundamentals of national income accounting",
+      "blocks": [
+        {
+          "id": "macro-2.1-s02-b01",
+          "type": "markdown",
+          "content": "### 2.1 Meaning and objectives\nNational Income Accounting is a systematic framework for measuring the economic activities of a country during a specified period. It measures production (output), income generated through production, and expenditure on output. These are three perspectives on the same activity.\n\n$$\\boxed{\\text{Output}\\equiv\\text{Income}\\equiv\\text{Expenditure}}$$\n\nThe symbol $\\equiv$ denotes an accounting identity.\n\n### Circular flow of income\nIn a simplified two-sector economy, households supply factors to firms, firms pay factor incomes, households purchase goods and services, and expenditure becomes firms' revenue. This diagram abstracts from government, foreign trade and financial markets."
+        },
+        {
+          "id": "macro-2.1-s02-b02",
+          "type": "diagram",
+          "title": "Circular flow of income",
+          "asset": "assets/circular-flow.svg",
+          "alt": "Households supply factors to firms and receive wages, rent, interest and profit; firms supply goods and services and receive household expenditure.",
+          "mimeType": "image/svg+xml",
+          "dataUri": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3NjAgMjkyIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkNpcmN1bGFyIGZsb3cgb2YgaW5jb21lIj48dGl0bGU+Q2lyY3VsYXIgZmxvdyBvZiBpbmNvbWU8L3RpdGxlPjxkZWZzPjxtYXJrZXIgaWQ9ImFyciIgbWFya2VyV2lkdGg9IjgiIG1hcmtlckhlaWdodD0iOCIgcmVmWD0iNyIgcmVmWT0iNCIgb3JpZW50PSJhdXRvIj48cGF0aCBkPSJNMCAwTDggNEwwIDhaIiBmaWxsPSIjMTU4MDNkIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYmx1ZSIgbWFya2VyV2lkdGg9IjgiIG1hcmtlckhlaWdodD0iOCIgcmVmWD0iNyIgcmVmWT0iNCIgb3JpZW50PSJhdXRvIj48cGF0aCBkPSJNMCAwTDggNEwwIDhaIiBmaWxsPSIjMjU2M2ViIi8+PC9tYXJrZXI+PC9kZWZzPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHJ4PSIxMiIgZmlsbD0iI2Y4ZmFmYyIvPjxnIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZmlsbD0iIzE3MmIyNSI+PHJlY3QgeD0iMjYiIHk9IjEwOCIgd2lkdGg9IjE1MCIgaGVpZ2h0PSI2NCIgcng9IjgiIGZpbGw9IiNlY2ZkZjUiIHN0cm9rZT0iIzE1ODAzZCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48dGV4dCB4PSIxMDEuMCIgeT0iMTQ1LjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxNzJiMjUiPkhvdXNlaG9sZHM8L3RleHQ+PHJlY3QgeD0iNTg0IiB5PSIxMDgiIHdpZHRoPSIxNTAiIGhlaWdodD0iNjQiIHJ4PSI4IiBmaWxsPSIjZWNmZGY1IiBzdHJva2U9IiMxNTgwM2QiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNjU5LjAiIHk9IjE0NS4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMTcyYjI1Ij5GaXJtczwvdGV4dD48cGF0aCBkPSJNMTAxIDEwOFYzMkg2NTlWMTA0IiBmaWxsPSJub25lIiBzdHJva2U9IiMxNTgwM2QiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+PHRleHQgeD0iMzgwIiB5PSIyMyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzE1ODAzZCI+RmFjdG9ycyBvZiBwcm9kdWN0aW9uPC90ZXh0PjxwYXRoIGQ9Ik02MTQgMTA4Vjc4SDE0NlYxMDQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI1NjNlYiIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI2JsdWUpIi8+PHRleHQgeD0iMzgwIiB5PSI2OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzI1NjNlYiI+V2FnZXMsIHJlbnQsIGludGVyZXN0IGFuZCBwcm9maXQ8L3RleHQ+PHBhdGggZD0iTTE0NiAxNzJWMjAySDYxNFYxNzYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI1NjNlYiIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI2JsdWUpIi8+PHRleHQgeD0iMzgwIiB5PSIxOTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMyNTYzZWIiPkNvbnN1bXB0aW9uIGV4cGVuZGl0dXJlPC90ZXh0PjxwYXRoIGQ9Ik02NTkgMTcyVjI1MkgxMDFWMTc2IiBmaWxsPSJub25lIiBzdHJva2U9IiMxNTgwM2QiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+PHRleHQgeD0iMzgwIiB5PSIyNzMiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMxNTgwM2QiPkdvb2RzIGFuZCBzZXJ2aWNlczwvdGV4dD48L2c+PC9zdmc+"
+        },
+        {
+          "id": "macro-2.1-s02-b03",
+          "type": "markdown",
+          "content": "### 2.2 Stock versus flow variables\n| Stock | Flow |\n|---|---|\n| Measured at a point in time | Measured over a period |\n| Wealth | Income |\n| Capital stock | Investment |\n| Money supply | Consumption |\n| Public debt | Budget deficit |\n| Inventory stock | Change in inventories |\n| Bank balance | Saving |\n\nGDP and national income are flow variables."
+        },
+        {
+          "id": "macro-2.1-s02-b04",
+          "type": "tip",
+          "content": "Capital accumulates through net investment; debt accumulates through borrowing (subject to other changes). Saving is a flow, wealth a stock."
+        },
+        {
+          "id": "macro-2.1-s02-b05",
+          "type": "quiz",
+          "title": "Topic test 1 — Fundamentals",
+          "mode": "reveal",
+          "questions": [
+            {
+              "id": "macro-2.1-q01",
+              "number": 1,
+              "format": "mcq",
+              "question": "Which of the following is a stock variable?",
+              "options": [
+                "National income",
+                "Gross investment",
+                "Public debt",
+                "Depreciation"
+              ],
+              "correctAnswer": 2,
+              "explanation": "Public debt is measured on a particular date. Income, investment and depreciation are flows.",
+              "source": {
+                "type": "mock"
+              }
+            },
+            {
+              "id": "macro-2.1-q02",
+              "number": 2,
+              "format": "assertion_reason",
+              "question": "Assertion (A): Aggregate income equals aggregate expenditure on domestically produced output.\n\nReason (R): Expenditure on current domestic output generates an equivalent amount of income in the production process.",
+              "options": [
+                "Both are true, and R explains A",
+                "Both are true, but R does not explain A",
+                "A is true, but R is false",
+                "A is false, but R is true"
+              ],
+              "correctAnswer": 0,
+              "explanation": "Production generates income and equivalent expenditure, including inventory investment when output remains unsold.",
+              "source": {
+                "type": "mock"
+              }
+            }
+          ],
+          "answerVisibility": "hidden",
+          "scoring": null
+        }
+      ]
+    },
+    {
+      "id": "macro-2.1-s03",
+      "number": 3,
+      "title": "Gross Domestic Product (GDP)",
+      "blocks": [
+        {
+          "id": "macro-2.1-s03-b01",
+          "type": "markdown",
+          "content": "GDP is the monetary value of all final goods and services produced within the economic territory of a country during a specified accounting period.\n\n### 3.1 Four essential elements\n| Element | Meaning |\n|---|---|\n| Gross | Depreciation has not been deducted |\n| Domestic | Production within domestic economic territory |\n| Product | Goods and services produced |\n| Accounting period | Current production during a year or quarter |\n\nGDP includes production by resident-owned and foreign-owned firms operating within the domestic economy. A Japanese-owned automobile factory in India contributes to India's GDP.\n\n### 3.2 Economic territory\nEconomic territory is not always identical to geographical territory; it includes territorial enclaves abroad such as embassies.\n\n| Activity | India's GDP? |\n|---|---|\n| Foreign-owned factory in India | Yes |\n| Indian embassy services abroad | Yes |\n| Foreign embassy services in India | No |\n| Indian-owned factory in Germany | No |\n\n### 3.3 What GDP measures\nGDP measures current production, not total wealth, financial transactions or the value of all transactions."
+        },
+        {
+          "id": "macro-2.1-s03-b02",
+          "type": "tip",
+          "content": "Ask: Was output produced this period? Within the domestic economy? Is it final output or new value added? If all three are satisfied, generally include it."
+        },
+        {
+          "id": "macro-2.1-s03-b03",
+          "type": "diagram",
+          "title": "GDP inclusion decision",
+          "asset": "assets/gdp-decision.svg",
+          "alt": "Current production → domestic economic territory → final output or value added → generally included in GDP.",
+          "mimeType": "image/svg+xml",
+          "dataUri": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3NjAgMjkwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkdEUCBpbmNsdXNpb24gZGVjaXNpb24iPjx0aXRsZT5HRFAgaW5jbHVzaW9uIGRlY2lzaW9uPC90aXRsZT48ZGVmcz48bWFya2VyIGlkPSJhcnIiIG1hcmtlcldpZHRoPSI4IiBtYXJrZXJIZWlnaHQ9IjgiIHJlZlg9IjciIHJlZlk9IjQiIG9yaWVudD0iYXV0byI+PHBhdGggZD0iTTAgMEw4IDRMMCA4WiIgZmlsbD0iIzE1ODAzZCIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImJsdWUiIG1hcmtlcldpZHRoPSI4IiBtYXJrZXJIZWlnaHQ9IjgiIHJlZlg9IjciIHJlZlk9IjQiIG9yaWVudD0iYXV0byI+PHBhdGggZD0iTTAgMEw4IDRMMCA4WiIgZmlsbD0iIzI1NjNlYiIvPjwvbWFya2VyPjwvZGVmcz48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiByeD0iMTIiIGZpbGw9IiNmOGZhZmMiLz48ZyBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiIGZpbGw9IiMxNzJiMjUiPjxyZWN0IHg9IjEyMCIgeT0iMTUiIHdpZHRoPSI1MjAiIGhlaWdodD0iNDYiIHJ4PSI4IiBmaWxsPSIjZWNmZGY1IiBzdHJva2U9IiMxNTgwM2QiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iMzgwLjAiIHk9IjQzLjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxNzJiMjUiPlByb2R1Y2VkIGluIHRoZSBjdXJyZW50IHBlcmlvZD88L3RleHQ+PHBhdGggZD0iTTM4MCA2MVY4MyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTU4MDNkIiBzdHJva2Utd2lkdGg9IjIiIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPjx0ZXh0IHg9IjQxMyIgeT0iNzciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMxNzJiMjUiPlllczwvdGV4dD48cmVjdCB4PSIxMjAiIHk9Ijg3IiB3aWR0aD0iNTIwIiBoZWlnaHQ9IjQ2IiByeD0iOCIgZmlsbD0iI2VjZmRmNSIgc3Ryb2tlPSIjMTU4MDNkIiBzdHJva2Utd2lkdGg9IjEuNSIvPjx0ZXh0IHg9IjM4MC4wIiB5PSIxMTUuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzE3MmIyNSI+V2l0aGluIHRoZSBkb21lc3RpYyBlY29ub21pYyB0ZXJyaXRvcnk/PC90ZXh0PjxwYXRoIGQ9Ik0zODAgMTMzVjE1NSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTU4MDNkIiBzdHJva2Utd2lkdGg9IjIiIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPjx0ZXh0IHg9IjQxMyIgeT0iMTQ5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMTcyYjI1Ij5ZZXM8L3RleHQ+PHJlY3QgeD0iMTIwIiB5PSIxNTkiIHdpZHRoPSI1MjAiIGhlaWdodD0iNDYiIHJ4PSI4IiBmaWxsPSIjZWNmZGY1IiBzdHJva2U9IiMxNTgwM2QiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iMzgwLjAiIHk9IjE4Ny4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMTcyYjI1Ij5GaW5hbCBvdXRwdXQgb3IgbmV3bHkgY3JlYXRlZCB2YWx1ZSBhZGRlZD88L3RleHQ+PHBhdGggZD0iTTM4MCAyMDVWMjI3IiBmaWxsPSJub25lIiBzdHJva2U9IiMxNTgwM2QiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+PHRleHQgeD0iNDEzIiB5PSIyMjEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMxNzJiMjUiPlllczwvdGV4dD48cmVjdCB4PSIxMjAiIHk9IjIzMSIgd2lkdGg9IjUyMCIgaGVpZ2h0PSI0NiIgcng9IjgiIGZpbGw9IiNlY2ZkZjUiIHN0cm9rZT0iIzE1ODAzZCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48dGV4dCB4PSIzODAuMCIgeT0iMjU5LjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxNzJiMjUiPkdlbmVyYWxseSBpbmNsdWRlZCBpbiBHRFA8L3RleHQ+PC9nPjwvc3ZnPg=="
+        },
+        {
+          "id": "macro-2.1-s03-b04",
+          "type": "quiz",
+          "title": "Topic test 2 — GDP",
+          "mode": "reveal",
+          "questions": [
+            {
+              "id": "macro-2.1-q03",
+              "number": 3,
+              "format": "mcq",
+              "question": "Which activity contributes to India's GDP?",
+              "options": [
+                "Production by an Indian-owned factory located in Canada",
+                "Production by a foreign-owned factory located in Mumbai",
+                "Purchase of existing company shares",
+                "Receipt of an old-age pension"
+              ],
+              "correctAnswer": 1,
+              "explanation": "GDP depends on the location of production rather than nationality of owners.",
+              "source": {
+                "type": "mock"
+              }
+            },
+            {
+              "id": "macro-2.1-q04",
+              "number": 4,
+              "format": "mcq",
+              "question": "GDP is primarily a measure of:",
+              "options": [
+                "National wealth",
+                "Income distribution",
+                "Current domestic production",
+                "Total financial transactions"
+              ],
+              "correctAnswer": 2,
+              "explanation": "GDP is a flow of newly produced output, not accumulated wealth or financial asset exchanges.",
+              "source": {
+                "type": "mock"
+              }
+            }
+          ],
+          "answerVisibility": "hidden",
+          "scoring": null
+        }
+      ]
+    },
+    {
+      "id": "macro-2.1-s04",
+      "number": 4,
+      "title": "GDP, GNP/GNI, NDP and NNP",
+      "blocks": [
+        {
+          "id": "macro-2.1-s04-b01",
+          "type": "markdown",
+          "content": "### 4.1 Gross National Product (GNP)\nGNP measures income attributable to resident factors of production, including net factor income from abroad. Gross National Income (GNI) is the modern terminology broadly corresponding to GNP.\n\n$$\\boxed{GNP=GDP+NFIA}$$\n$$NFIA=\\text{Factor income received from abroad}-\\text{Factor income paid abroad}$$\nModern accounts use the broader term net primary income from the rest of the world.\n\n### 4.2 GDP versus GNP\n| Basis | GDP | GNP/GNI |\n|---|---|---|\n| Criterion | Domestic production | Resident income |\n| Foreign-owned production in India | Included | Adjust for income payable abroad |\n| Income earned abroad by Indian residents | Not part of Indian GDP | Included |\n| NFIA adjustment | No | Yes |\n\nResidence, not citizenship or nationality, is relevant.\n\n### 4.3 Relationship\n| NFIA | Relationship |\n|---|---|\n| Positive | GNP > GDP |\n| Negative | GNP < GDP |\n| Zero | GNP = GDP |\n\n### 4.4 Net Domestic Product\n$$\\boxed{NDP=GDP-D}$$\n\n### 4.5 Net National Product\n$$\\boxed{NNP=GNP-D}$$\n$$NNP=GDP+NFIA-D$$\n$D$ = depreciation or consumption of fixed capital.\n\n### 4.6 Master conversion diagram\nAll aggregates are measured using the same valuation basis."
+        },
+        {
+          "id": "macro-2.1-s04-b02",
+          "type": "diagram",
+          "title": "Gross/net and domestic/national conversions",
+          "asset": "assets/gdp-conversion.svg",
+          "alt": "GDP plus NFIA gives GNP; subtract depreciation from GDP or GNP to obtain NDP or NNP; reverse operations to go back.",
+          "mimeType": "image/svg+xml",
+          "dataUri": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3NjAgMjgwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkdEUCBhbmQgR05QIGNvbnZlcnNpb24gZGlhZ3JhbSI+PHRpdGxlPkdEUCBhbmQgR05QIGNvbnZlcnNpb24gZGlhZ3JhbTwvdGl0bGU+PGRlZnM+PG1hcmtlciBpZD0iYXJyIiBtYXJrZXJXaWR0aD0iOCIgbWFya2VySGVpZ2h0PSI4IiByZWZYPSI3IiByZWZZPSI0IiBvcmllbnQ9ImF1dG8iPjxwYXRoIGQ9Ik0wIDBMOCA0TDAgOFoiIGZpbGw9IiMxNTgwM2QiLz48L21hcmtlcj48bWFya2VyIGlkPSJibHVlIiBtYXJrZXJXaWR0aD0iOCIgbWFya2VySGVpZ2h0PSI4IiByZWZYPSI3IiByZWZZPSI0IiBvcmllbnQ9ImF1dG8iPjxwYXRoIGQ9Ik0wIDBMOCA0TDAgOFoiIGZpbGw9IiMyNTYzZWIiLz48L21hcmtlcj48L2RlZnM+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgcng9IjEyIiBmaWxsPSIjZjhmYWZjIi8+PGcgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmaWxsPSIjMTcyYjI1Ij48cmVjdCB4PSIzNSIgeT0iMzUiIHdpZHRoPSIxNjAiIGhlaWdodD0iNjAiIHJ4PSI4IiBmaWxsPSIjZWNmZGY1IiBzdHJva2U9IiMxNTgwM2QiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iMTE1LjAiIHk9IjYyLjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxNzJiMjUiPkdEUDwvdGV4dD48dGV4dCB4PSIxMTUuMCIgeT0iODMuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzE3MmIyNSI+R3Jvc3MgZG9tZXN0aWM8L3RleHQ+PHJlY3QgeD0iNTY1IiB5PSIzNSIgd2lkdGg9IjE2MCIgaGVpZ2h0PSI2MCIgcng9IjgiIGZpbGw9IiNlY2ZkZjUiIHN0cm9rZT0iIzE1ODAzZCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48dGV4dCB4PSI2NDUuMCIgeT0iNjIuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzE3MmIyNSI+R05QPC90ZXh0Pjx0ZXh0IHg9IjY0NS4wIiB5PSI4My4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMTcyYjI1Ij5Hcm9zcyBuYXRpb25hbDwvdGV4dD48cmVjdCB4PSIzNSIgeT0iMTk1IiB3aWR0aD0iMTYwIiBoZWlnaHQ9IjYwIiByeD0iOCIgZmlsbD0iI2VjZmRmNSIgc3Ryb2tlPSIjMTU4MDNkIiBzdHJva2Utd2lkdGg9IjEuNSIvPjx0ZXh0IHg9IjExNS4wIiB5PSIyMjIuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzE3MmIyNSI+TkRQPC90ZXh0Pjx0ZXh0IHg9IjExNS4wIiB5PSIyNDMuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzE3MmIyNSI+TmV0IGRvbWVzdGljPC90ZXh0PjxyZWN0IHg9IjU2NSIgeT0iMTk1IiB3aWR0aD0iMTYwIiBoZWlnaHQ9IjYwIiByeD0iOCIgZmlsbD0iI2VjZmRmNSIgc3Ryb2tlPSIjMTU4MDNkIiBzdHJva2Utd2lkdGg9IjEuNSIvPjx0ZXh0IHg9IjY0NS4wIiB5PSIyMjIuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzE3MmIyNSI+Tk5QPC90ZXh0Pjx0ZXh0IHg9IjY0NS4wIiB5PSIyNDMuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzE3MmIyNSI+TmV0IG5hdGlvbmFsPC90ZXh0PjxwYXRoIGQ9Ik0xOTUgNTVINTYxIiBmaWxsPSJub25lIiBzdHJva2U9IiMxNTgwM2QiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+PHRleHQgeD0iMzgwIiB5PSI0NyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzE3MmIyNSI+KyBORklBPC90ZXh0PjxwYXRoIGQ9Ik01NjUgNzdIMTk5IiBmaWxsPSJub25lIiBzdHJva2U9IiMxNTgwM2QiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+PHRleHQgeD0iMzgwIiB5PSI5NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzE3MmIyNSI+4oiSIE5GSUE8L3RleHQ+PHBhdGggZD0iTTE5NSAyMTVINTYxIiBmaWxsPSJub25lIiBzdHJva2U9IiMxNTgwM2QiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+PHRleHQgeD0iMzgwIiB5PSIyMDciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMxNzJiMjUiPisgTkZJQTwvdGV4dD48cGF0aCBkPSJNNTY1IDIzN0gxOTkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE1ODAzZCIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz48dGV4dCB4PSIzODAiIHk9IjI1NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzE3MmIyNSI+4oiSIE5GSUE8L3RleHQ+PHBhdGggZD0iTTkwIDk1VjE5MSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTU4MDNkIiBzdHJva2Utd2lkdGg9IjIiIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPjx0ZXh0IHg9IjY3IiB5PSIxNDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMxNzJiMjUiPuKIkiBEPC90ZXh0PjxwYXRoIGQ9Ik0xNDAgMTk1Vjk5IiBmaWxsPSJub25lIiBzdHJva2U9IiMxNTgwM2QiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+PHRleHQgeD0iMTYzIiB5PSIxNDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMxNzJiMjUiPisgRDwvdGV4dD48cGF0aCBkPSJNNjIwIDk1VjE5MSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTU4MDNkIiBzdHJva2Utd2lkdGg9IjIiIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPjx0ZXh0IHg9IjU5NyIgeT0iMTQ4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMTcyYjI1Ij7iiJIgRDwvdGV4dD48cGF0aCBkPSJNNjcwIDE5NVY5OSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTU4MDNkIiBzdHJva2Utd2lkdGg9IjIiIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPjx0ZXh0IHg9IjY5MyIgeT0iMTQ4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMTcyYjI1Ij4rIEQ8L3RleHQ+PC9nPjwvc3ZnPg=="
+        },
+        {
+          "id": "macro-2.1-s04-b03",
+          "type": "tip",
+          "content": "Gross to net: subtract depreciation. Domestic to national: add NFIA. Reverse the operation in the opposite direction."
+        }
+      ]
+    },
+    {
+      "id": "macro-2.1-s05",
+      "number": 5,
+      "title": "Market price, basic price and factor cost",
+      "blocks": [
+        {
+          "id": "macro-2.1-s05-b01",
+          "type": "markdown",
+          "content": "### 5.1 Market price\nMarket price incorporates relevant product taxes less product subsidies.\n\n### 5.2 Factor cost\nFactor cost measures factor incomes excluding net taxes on production and products. Traditional textbook formulas:\n$$NIT=\\text{Indirect taxes}-\\text{Subsidies}$$\n$$\\boxed{GDP_{FC}=GDP_{MP}-NIT}$$\n$$GDP_{MP}=GDP_{FC}+NIT$$\n\n### 5.3 Basic price — advanced\n$$GDP_{MP}=\\sum GVA_{BP}+\\text{Product taxes}-\\text{Product subsidies}$$\n$$GVA_{BP}=GVA_{FC}+\\text{Other production taxes}-\\text{Other production subsidies}$$\nGST is an example of product taxes; certain business licence taxes independent of output are other production taxes. Basic price and factor cost are not necessarily identical.\n\n### 5.4 Traditional examination definition\n$$\\boxed{NI=NNP_{FC}=GDP_{MP}+NFIA-D-NIT}$$\nModern accounts may report Net National Income at market prices. Follow the valuation basis specified in the question.\n\n### Solved numerical example (₹ crore)\n| Component | Value |\n|---|---:|\n| GDP at market price | 10,000 |\n| Depreciation | 800 |\n| Factor income received from abroad | 500 |\n| Factor income paid abroad | 700 |\n| Indirect taxes | 1,200 |\n| Subsidies | 200 |\n\n1. $NFIA=500-700=-200$\n2. $GNP_{MP}=10000-200=9800$\n3. $NNP_{MP}=9800-800=9000$\n4. $NIT=1200-200=1000$\n5. $\\boxed{NNP_{FC}=8000}$"
+        },
+        {
+          "id": "macro-2.1-s05-b02",
+          "type": "calculator",
+          "title": "National income calculator",
+          "component": "national-income-conversion",
+          "inputs": [
+            {
+              "key": "gdp",
+              "label": "GDP at market price",
+              "default": 10000,
+              "unit": "₹ crore"
+            },
+            {
+              "key": "depreciation",
+              "label": "Depreciation",
+              "default": 800,
+              "unit": "₹ crore"
+            },
+            {
+              "key": "received",
+              "label": "Factor income received",
+              "default": 500,
+              "unit": "₹ crore"
+            },
+            {
+              "key": "paid",
+              "label": "Factor income paid",
+              "default": 700,
+              "unit": "₹ crore"
+            },
+            {
+              "key": "tax",
+              "label": "Indirect taxes",
+              "default": 1200,
+              "unit": "₹ crore"
+            },
+            {
+              "key": "subsidies",
+              "label": "Subsidies",
+              "default": 200,
+              "unit": "₹ crore"
+            }
+          ],
+          "outputs": [
+            {
+              "key": "nfia",
+              "label": "NFIA",
+              "formula": "received-paid"
+            },
+            {
+              "key": "nit",
+              "label": "Net indirect taxes",
+              "formula": "tax-subsidies"
+            },
+            {
+              "key": "gnpMP",
+              "label": "GNP at market price",
+              "formula": "gdp+nfia"
+            },
+            {
+              "key": "ndpMP",
+              "label": "NDP at market price",
+              "formula": "gdp-depreciation"
+            },
+            {
+              "key": "nnpMP",
+              "label": "NNP at market price",
+              "formula": "gdp+nfia-depreciation"
+            },
+            {
+              "key": "gdpFC",
+              "label": "GDP at factor cost",
+              "formula": "gdp-nit"
+            },
+            {
+              "key": "ndpFC",
+              "label": "NDP at factor cost",
+              "formula": "gdp-depreciation-nit"
+            },
+            {
+              "key": "gnpFC",
+              "label": "GNP at factor cost",
+              "formula": "gdp+nfia-nit"
+            },
+            {
+              "key": "ni",
+              "label": "National income (NNP at factor cost)",
+              "formula": "gdp+nfia-depreciation-nit"
+            }
+          ],
+          "executionPolicy": "Use registered application component; formulas are descriptive arithmetic metadata, never eval imported content.",
+          "defaultResults": {
+            "nfia": -200,
+            "nit": 1000,
+            "gnpMP": 9800,
+            "ndpMP": 9200,
+            "nnpMP": 9000,
+            "gdpFC": 9000,
+            "ndpFC": 8200,
+            "gnpFC": 8800,
+            "ni": 8000
+          }
+        },
+        {
+          "id": "macro-2.1-s05-b03",
+          "type": "quiz",
+          "title": "Topic test 3 — National income aggregates",
+          "mode": "reveal",
+          "questions": [
+            {
+              "id": "macro-2.1-q05",
+              "number": 5,
+              "format": "mcq",
+              "question": "GDP at market price is ₹5,000 crore, NFIA is −₹200 crore, depreciation is ₹400 crore and net indirect taxes are ₹300 crore. National income at factor cost is:",
+              "options": [
+                "₹4,700 crore",
+                "₹4,100 crore",
+                "₹4,500 crore",
+                "₹4,300 crore"
+              ],
+              "correctAnswer": 1,
+              "explanation": "$5000-200-400-300=4100$.",
+              "source": {
+                "type": "mock"
+              }
+            },
+            {
+              "id": "macro-2.1-q06",
+              "number": 6,
+              "format": "statements",
+              "question": "I. GNP may be smaller than GDP.\n\nII. NDP may exceed GDP when depreciation is positive.",
+              "options": [
+                "Both statements are correct",
+                "Both statements are incorrect",
+                "Only statement I is correct",
+                "Only statement II is correct"
+              ],
+              "correctAnswer": 2,
+              "explanation": "GNP < GDP when NFIA is negative. Positive depreciation makes NDP smaller than GDP.",
+              "source": {
+                "type": "mock"
+              }
+            },
+            {
+              "id": "macro-2.1-q07",
+              "number": 7,
+              "format": "mcq",
+              "question": "If subsidies exceed indirect taxes, which relationship holds?",
+              "options": [
+                "GDP at factor cost > GDP at market price",
+                "GDP at factor cost < GDP at market price",
+                "GDP at factor cost = GDP at market price",
+                "No relationship can be established"
+              ],
+              "correctAnswer": 0,
+              "explanation": "Net indirect taxes become negative. Subtracting a negative amount increases factor-cost GDP.",
+              "source": {
+                "type": "mock"
+              }
+            }
+          ],
+          "answerVisibility": "hidden",
+          "scoring": null
+        }
+      ]
+    },
+    {
+      "id": "macro-2.1-s06",
+      "number": 6,
+      "title": "Depreciation and capital formation",
+      "blocks": [
+        {
+          "id": "macro-2.1-s06-b01",
+          "type": "markdown",
+          "content": "Depreciation is the decline in economic value of fixed capital due to normal wear and tear, ageing and expected obsolescence. National accounts call this consumption of fixed capital (CFC).\n\n| Cause | Example |\n|---|---|\n| Wear and tear | Machinery deteriorates through use |\n| Ageing | Buildings deteriorate over time |\n| Obsolescence | Old computers become technologically outdated |\n\nUnexpected catastrophic destruction is generally treated separately from CFC.\n\n### 6.1 Gross versus net investment\n$$\\boxed{I_N=I_G-D}$$\nIn a simplified capital accumulation model:\n$$K_t=K_{t-1}+I_G-D$$\n\n| Condition | Capital stock |\n|---|---|\n| Gross investment > depreciation | Increases |\n| Gross investment = depreciation | Remains constant |\n| Gross investment < depreciation | Decreases |\n\nExample: gross investment ₹100 crore less depreciation ₹30 crore = ₹70 crore net investment."
+        },
+        {
+          "id": "macro-2.1-s06-b02",
+          "type": "chart",
+          "title": "Gross investment decomposition",
+          "chartType": "stackedBar",
+          "xKey": "category",
+          "series": [
+            {
+              "key": "depreciation",
+              "label": "Depreciation"
+            },
+            {
+              "key": "net",
+              "label": "Net investment"
+            }
+          ],
+          "data": [
+            {
+              "category": "Gross investment",
+              "depreciation": 30,
+              "net": 70
+            }
+          ]
+        },
+        {
+          "id": "macro-2.1-s06-b03",
+          "type": "tip",
+          "content": "Gross investment can be positive even if net investment is zero or negative."
+        },
+        {
+          "id": "macro-2.1-s06-b04",
+          "type": "quiz",
+          "title": "Topic test 4 — Depreciation",
+          "mode": "reveal",
+          "questions": [
+            {
+              "id": "macro-2.1-q08",
+              "number": 8,
+              "format": "mcq",
+              "question": "If gross investment is ₹800 crore and depreciation is ₹1,000 crore, net investment is:",
+              "options": [
+                "₹200 crore",
+                "−₹200 crore",
+                "₹1,800 crore",
+                "Zero"
+              ],
+              "correctAnswer": 1,
+              "explanation": "Net investment = 800 − 1,000 = −200. Capital consumed exceeds replacement.",
+              "source": {
+                "type": "mock"
+              }
+            },
+            {
+              "id": "macro-2.1-q09",
+              "number": 9,
+              "format": "mcq",
+              "question": "If gross investment exactly equals depreciation, which statement is correct in a simple capital accumulation model?",
+              "options": [
+                "GDP must be zero",
+                "Gross investment is zero",
+                "Net investment is zero",
+                "Capital stock increases"
+              ],
+              "correctAnswer": 2,
+              "explanation": "Investment exactly replaces depreciation, so net investment is zero.",
+              "source": {
+                "type": "mock"
+              }
+            }
+          ],
+          "answerVisibility": "hidden",
+          "scoring": null
+        }
+      ]
+    },
+    {
+      "id": "macro-2.1-s07",
+      "number": 7,
+      "title": "Three methods of measuring national income",
+      "blocks": [
+        {
+          "id": "macro-2.1-s07-methods-diagram",
+          "type": "diagram",
+          "title": "Three national income measurement approaches",
+          "asset": "assets/three-methods.svg",
+          "alt": "Product (value added), income (factor incomes), and expenditure (final spending) measure the same aggregate with consistent valuation and coverage.",
+          "mimeType": "image/svg+xml",
+          "dataUri": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3NjAgMjMwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlRocmVlIGVxdWl2YWxlbnQgbmF0aW9uYWwgaW5jb21lIG1lYXN1cmVtZW50IGFwcHJvYWNoZXMiPjx0aXRsZT5UaHJlZSBlcXVpdmFsZW50IG5hdGlvbmFsIGluY29tZSBtZWFzdXJlbWVudCBhcHByb2FjaGVzPC90aXRsZT48ZGVmcz48bWFya2VyIGlkPSJhcnIiIG1hcmtlcldpZHRoPSI4IiBtYXJrZXJIZWlnaHQ9IjgiIHJlZlg9IjciIHJlZlk9IjQiIG9yaWVudD0iYXV0byI+PHBhdGggZD0iTTAgMEw4IDRMMCA4WiIgZmlsbD0iIzE1ODAzZCIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImJsdWUiIG1hcmtlcldpZHRoPSI4IiBtYXJrZXJIZWlnaHQ9IjgiIHJlZlg9IjciIHJlZlk9IjQiIG9yaWVudD0iYXV0byI+PHBhdGggZD0iTTAgMEw4IDRMMCA4WiIgZmlsbD0iIzI1NjNlYiIvPjwvbWFya2VyPjwvZGVmcz48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiByeD0iMTIiIGZpbGw9IiNmOGZhZmMiLz48ZyBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiIGZpbGw9IiMxNzJiMjUiPjxyZWN0IHg9IjIzMCIgeT0iMTUiIHdpZHRoPSIzMDAiIGhlaWdodD0iNDgiIHJ4PSI4IiBmaWxsPSIjZWNmZGY1IiBzdHJva2U9IiMxNTgwM2QiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iMzgwLjAiIHk9IjQ0LjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxNzJiMjUiPk5hdGlvbmFsIGluY29tZSBhY2NvdW50aW5nPC90ZXh0PjxwYXRoIGQ9Ik0zODAgNjNWODVIMTMwVjEwNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTU4MDNkIiBzdHJva2Utd2lkdGg9IjIiIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPjxwYXRoIGQ9Ik0zODAgNjNWMTA2IiBmaWxsPSJub25lIiBzdHJva2U9IiMxNTgwM2QiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+PHBhdGggZD0iTTM4MCA2M1Y4NUg2MzBWMTA2IiBmaWxsPSJub25lIiBzdHJva2U9IiMxNTgwM2QiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+PHJlY3QgeD0iMjAiIHk9IjEwOSIgd2lkdGg9IjIyMCIgaGVpZ2h0PSI2NCIgcng9IjgiIGZpbGw9IiNlY2ZkZjUiIHN0cm9rZT0iIzE1ODAzZCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48dGV4dCB4PSIxMzAuMCIgeT0iMTM4LjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxNzJiMjUiPlByb2R1Y3QgbWV0aG9kPC90ZXh0Pjx0ZXh0IHg9IjEzMC4wIiB5PSIxNTkuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzE3MmIyNSI+VmFsdWUgYWRkZWQ8L3RleHQ+PHJlY3QgeD0iMjcwIiB5PSIxMDkiIHdpZHRoPSIyMjAiIGhlaWdodD0iNjQiIHJ4PSI4IiBmaWxsPSIjZWNmZGY1IiBzdHJva2U9IiMxNTgwM2QiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iMzgwLjAiIHk9IjEzOC4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMTcyYjI1Ij5JbmNvbWUgbWV0aG9kPC90ZXh0Pjx0ZXh0IHg9IjM4MC4wIiB5PSIxNTkuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzE3MmIyNSI+RmFjdG9yIGluY29tZXM8L3RleHQ+PHJlY3QgeD0iNTIwIiB5PSIxMDkiIHdpZHRoPSIyMjAiIGhlaWdodD0iNjQiIHJ4PSI4IiBmaWxsPSIjZWNmZGY1IiBzdHJva2U9IiMxNTgwM2QiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNjMwLjAiIHk9IjEzOC4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMTcyYjI1Ij5FeHBlbmRpdHVyZSBtZXRob2Q8L3RleHQ+PHRleHQgeD0iNjMwLjAiIHk9IjE1OS4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMTcyYjI1Ij5GaW5hbCBzcGVuZGluZzwvdGV4dD48dGV4dCB4PSIzODAiIHk9IjIwNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzE3MmIyNSI+U2FtZSBhZ2dyZWdhdGUgd2l0aCBjb25zaXN0ZW50IHZhbHVhdGlvbiBhbmQgY292ZXJhZ2U8L3RleHQ+PC9nPjwvc3ZnPg=="
+        },
+        {
+          "id": "macro-2.1-s07-b01",
+          "type": "markdown",
+          "content": "The product, income and expenditure methods provide equivalent estimates in theory when coverage and valuation are consistent. In practice, incomplete information, timing differences and measurement errors can generate statistical discrepancies.\n\n## 7.1 Income method\nMeasures income generated by factors of production during the accounting period.\n\n| Factor | Factor income |\n|---|---|\n| Land | Rent |\n| Labour | Wages and salaries |\n| Capital | Interest |\n| Entrepreneurship | Profit |\n| Self-employment | Mixed income |\n\nModern classifications: compensation of employees (wages, salaries, in-kind payments and employer social contributions), operating surplus (income from production attributable to capital and entrepreneurial activity), and mixed income (labour and capital returns that cannot be separately identified, e.g. household-owned business).\n\n$$\\boxed{NDP_{FC}=COE+NOS+NMI}$$\nCOE = compensation of employees; NOS = net operating surplus; NMI = net mixed income. Using gross operating surplus and gross mixed income gives a gross measure.\n\nTraditional simplified formula, without overlapping components:\n$$NDP_{FC}=W+R+i+P+MI$$\n$$NI=NDP_{FC}+NFIA$$\n\n| Included | Excluded |\n|---|---|\n| Wages and salaries | Scholarships and cash gifts |\n| Employer social contributions | Social pensions as transfers |\n| Rental income from production | Capital gains |\n| Undistributed corporate profits | Lottery winnings |\n| Mixed income | Sale proceeds of existing assets |\n| Imputed rental income | Pure transfers |\n\nUndistributed profits are current production income even when retained by companies.\n\n### Solved example (₹ crore)\n| Item | Value |\n|---|---:|\n| Compensation of employees | 500 |\n| Rent | 100 |\n| Factor interest | 80 |\n| Net profit | 120 |\n| Net mixed income | 200 |\n| NFIA | −50 |\n\n$$NDP_{FC}=500+100+80+120+200=1000$$\n$$NI=1000-50=\\boxed{950}$$"
+        },
+        {
+          "id": "macro-2.1-s07-b02",
+          "type": "tip",
+          "content": "WRIP + M: Wages, Rent, Interest, Profit and Mixed income. Do not add dividends separately if already included in total corporate profits. Do not deduct depreciation twice."
+        },
+        {
+          "id": "macro-2.1-s07-b03",
+          "type": "quiz",
+          "title": "Topic test 5 — Income method",
+          "mode": "reveal",
+          "questions": [
+            {
+              "id": "macro-2.1-q10",
+              "number": 10,
+              "format": "mcq",
+              "question": "Which of the following is included in national income?",
+              "options": [
+                "Lottery winnings",
+                "Old-age pension as a social transfer",
+                "Undistributed corporate profit",
+                "Capital gains from shares"
+              ],
+              "correctAnswer": 2,
+              "explanation": "Retained corporate profit is generated by current production. The other options are not newly generated factor income.",
+              "source": {
+                "type": "mock"
+              }
+            },
+            {
+              "id": "macro-2.1-q11",
+              "number": 11,
+              "format": "mcq",
+              "question": "A self-employed shopkeeper's income cannot be separately identified as wages and profit. It is classified as:",
+              "options": [
+                "Transfer income",
+                "Mixed income",
+                "Capital gain",
+                "Public revenue"
+              ],
+              "correctAnswer": 1,
+              "explanation": "The shopkeeper contributes both labour and capital; their returns cannot readily be separated.",
+              "source": {
+                "type": "mock"
+              }
+            },
+            {
+              "id": "macro-2.1-q12",
+              "number": 12,
+              "format": "mcq",
+              "question": "Net domestic factor income is ₹4,000 crore and NFIA is −₹200 crore. National income at factor cost equals:",
+              "options": [
+                "₹4,200 crore",
+                "₹3,800 crore",
+                "₹4,000 crore",
+                "₹200 crore"
+              ],
+              "correctAnswer": 1,
+              "explanation": "National income = 4,000 − 200 = 3,800.",
+              "source": {
+                "type": "mock"
+              }
+            }
+          ],
+          "answerVisibility": "hidden",
+          "scoring": null
+        },
+        {
+          "id": "macro-2.1-s07-b04",
+          "type": "markdown",
+          "content": "## 7.2 Expenditure method\nMeasures total final expenditure on domestically produced goods and services.\n$$\\boxed{Y=C+I+G+(X-M)}$$\n| Symbol | Meaning |\n|---|---|\n| Y | GDP at market prices |\n| C | Household final consumption expenditure |\n| I | Gross domestic investment |\n| G | Government purchases in textbook notation |\n| X | Exports |\n| M | Imports |\n| NX | Net exports, X−M |\n\n**A. Consumption expenditure:** durable goods (cars, refrigerators, televisions), non-durable goods (food, fuel), and services (medical treatment, education, haircuts). A household car for personal use is consumption.\n\n**B. Investment expenditure:** creation or acquisition of produced capital assets and inventory additions, not financial assets.\n$$I=\\text{Fixed investment}+\\Delta\\text{Inventories}$$\nFixed investment includes business equipment, structures and residential construction. More detailed accounts also include net acquisitions of valuables in gross capital formation.\n\n**C. Government purchases:** goods, services and infrastructure in common textbook notation; cash transfers excluded. Formal expenditure accounts classify government capital formation under gross capital formation and government final consumption separately. In textbook notation it may be grouped in G; never count it twice.\n\n**D. Net exports:** $NX=X-M$. Exports represent domestic production purchased by foreigners. Imports are deducted because they may already appear in C, I or G but are not domestic production.\n\n### Imported phone example\nHousehold buys an imported smartphone for ₹50,000, assuming no domestic distribution margin: $\\Delta C=50000$, $\\Delta M=50000$, $\\Delta GDP=0$. Import subtraction is an accounting adjustment, not a claim that imports necessarily damage the economy.\n\n### Solved numerical (₹ crore)\n| C | I | G | X | M |\n|---:|---:|---:|---:|---:|\n| 700 | 200 | 300 | 150 | 250 |\n$$GDP=700+200+300+150-250=\\boxed{1100}$$\n\n| Economy | Identity |\n|---|---|\n| Two-sector | $Y=C+I$ |\n| Three-sector | $Y=C+I+G$ |\n| Four-sector | $Y=C+I+G+X-M$ |"
+        },
+        {
+          "id": "macro-2.1-s07-b05",
+          "type": "quiz",
+          "title": "Topic test 6 — Expenditure method",
+          "mode": "reveal",
+          "questions": [
+            {
+              "id": "macro-2.1-q13",
+              "number": 13,
+              "format": "assertion_reason",
+              "question": "Assertion (A): Imports are subtracted when GDP is calculated using the expenditure method.\n\nReason (R): Imported goods may already be included in the other expenditure components.",
+              "options": [
+                "Both are true, and R explains A",
+                "Both are true, but R does not explain A",
+                "A is true, but R is false",
+                "A is false, but R is true"
+              ],
+              "correctAnswer": 0,
+              "explanation": "Subtract imports to remove foreign production already captured by expenditure.",
+              "source": {
+                "type": "pyq_paraphrased",
+                "exam": "CUET PG Economics",
+                "year": 2023,
+                "paper": "Shift 1",
+                "questionNumber": 24,
+                "verification": "user_supplied_compilation_not_independently_authenticated",
+                "referenceId": "pyq-compilation"
+              }
+            },
+            {
+              "id": "macro-2.1-q14",
+              "number": 14,
+              "format": "mcq",
+              "question": "If C = 500, I = 150, G = 200, X = 80 and M = 130, GDP is:",
+              "options": [
+                "800",
+                "930",
+                "1,060",
+                "850"
+              ],
+              "correctAnswer": 0,
+              "explanation": "$500+150+200+80-130=800$.",
+              "source": {
+                "type": "mock"
+              }
+            },
+            {
+              "id": "macro-2.1-q15",
+              "number": 15,
+              "format": "mcq",
+              "question": "Which is excluded from government purchases in the GDP identity?",
+              "options": [
+                "Salaries of government teachers",
+                "Government acquisition of office equipment",
+                "Cash unemployment benefits",
+                "Government purchases of medical services"
+              ],
+              "correctAnswer": 2,
+              "explanation": "Cash benefits redistribute purchasing power but are not purchases of current output.",
+              "source": {
+                "type": "mock"
+              }
+            }
+          ],
+          "answerVisibility": "hidden",
+          "scoring": null
+        },
+        {
+          "id": "macro-2.1-s07-b06",
+          "type": "markdown",
+          "content": "## 7.3 Value-added method (Product method)\nMeasures the value created at each stage of production.\n$$\\boxed{GVA=\\text{Value of output}-IC}$$\n$IC$ = intermediate consumption. If no other output adjustments apply:\n$$\\text{Value of output}=\\text{Sales}+\\Delta\\text{Inventories}$$\n$$NVA=GVA-D$$\n\n### Double counting example\n| Stage | Output | Intermediate input | Value added |\n|---|---:|---:|---:|\n| Farmer: wheat | ₹100 | ₹0 | ₹100 |\n| Miller: flour | ₹180 | ₹100 | ₹80 |\n| Baker: bread | ₹300 | ₹180 | ₹120 |\n| Total | ₹580 | ₹280 | ₹300 |\n\nAdding all sales (₹580) double-counts intermediate goods. Correct GDP = ₹100 + ₹80 + ₹120 = ₹300, equal to final bread value."
+        },
+        {
+          "id": "macro-2.1-s07-b07",
+          "type": "diagram",
+          "title": "Wheat–flour–bread production chain",
+          "asset": "assets/value-added.svg",
+          "alt": "Farmer adds ₹100, miller adds ₹80, baker adds ₹120; total value added ₹300.",
+          "mimeType": "image/svg+xml",
+          "dataUri": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3NjAgMjE1IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlByb2R1Y3Rpb24gY2hhaW4gYW5kIHZhbHVlIGFkZGVkIj48dGl0bGU+UHJvZHVjdGlvbiBjaGFpbiBhbmQgdmFsdWUgYWRkZWQ8L3RpdGxlPjxkZWZzPjxtYXJrZXIgaWQ9ImFyciIgbWFya2VyV2lkdGg9IjgiIG1hcmtlckhlaWdodD0iOCIgcmVmWD0iNyIgcmVmWT0iNCIgb3JpZW50PSJhdXRvIj48cGF0aCBkPSJNMCAwTDggNEwwIDhaIiBmaWxsPSIjMTU4MDNkIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYmx1ZSIgbWFya2VyV2lkdGg9IjgiIG1hcmtlckhlaWdodD0iOCIgcmVmWD0iNyIgcmVmWT0iNCIgb3JpZW50PSJhdXRvIj48cGF0aCBkPSJNMCAwTDggNEwwIDhaIiBmaWxsPSIjMjU2M2ViIi8+PC9tYXJrZXI+PC9kZWZzPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHJ4PSIxMiIgZmlsbD0iI2Y4ZmFmYyIvPjxnIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZmlsbD0iIzE3MmIyNSI+PHJlY3QgeD0iMjAiIHk9IjI0IiB3aWR0aD0iMjEwIiBoZWlnaHQ9Ijc1IiByeD0iOCIgZmlsbD0iI2VjZmRmNSIgc3Ryb2tlPSIjMTU4MDNkIiBzdHJva2Utd2lkdGg9IjEuNSIvPjx0ZXh0IHg9IjEyNS4wIiB5PSI1OC41IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMTcyYjI1Ij5GYXJtZXI8L3RleHQ+PHRleHQgeD0iMTI1LjAiIHk9Ijc5LjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMxNzJiMjUiPldoZWF0OiDigrkxMDAgYWRkZWQ8L3RleHQ+PHBhdGggZD0iTTIzMCA2MUgyNzEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE1ODAzZCIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz48cmVjdCB4PSIyNzUiIHk9IjI0IiB3aWR0aD0iMjEwIiBoZWlnaHQ9Ijc1IiByeD0iOCIgZmlsbD0iI2VjZmRmNSIgc3Ryb2tlPSIjMTU4MDNkIiBzdHJva2Utd2lkdGg9IjEuNSIvPjx0ZXh0IHg9IjM4MC4wIiB5PSI1OC41IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMTcyYjI1Ij5NaWxsZXI8L3RleHQ+PHRleHQgeD0iMzgwLjAiIHk9Ijc5LjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMxNzJiMjUiPkZsb3VyOiDigrk4MCBhZGRlZDwvdGV4dD48cGF0aCBkPSJNNDg1IDYxSDUyNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTU4MDNkIiBzdHJva2Utd2lkdGg9IjIiIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPjxyZWN0IHg9IjUzMCIgeT0iMjQiIHdpZHRoPSIyMTAiIGhlaWdodD0iNzUiIHJ4PSI4IiBmaWxsPSIjZWNmZGY1IiBzdHJva2U9IiMxNTgwM2QiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNjM1LjAiIHk9IjU4LjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMxNzJiMjUiPkJha2VyPC90ZXh0Pjx0ZXh0IHg9IjYzNS4wIiB5PSI3OS41IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMTcyYjI1Ij5CcmVhZDog4oK5MTIwIGFkZGVkPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSIxMjgiIHdpZHRoPSIyNDAiIGhlaWdodD0iMzQiIHJ4PSIzIiBmaWxsPSIjMTY2NTM0Ii8+PHJlY3QgeD0iMjYwIiB5PSIxMjgiIHdpZHRoPSIxOTIiIGhlaWdodD0iMzQiIGZpbGw9IiMxNTgwM2QiLz48cmVjdCB4PSI0NTIiIHk9IjEyOCIgd2lkdGg9IjI4OCIgaGVpZ2h0PSIzNCIgcng9IjMiIGZpbGw9IiMyMmEwNmIiLz48dGV4dCB4PSIxNDAiIHk9IjE1MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iI2ZmZiI+4oK5MTAwPC90ZXh0Pjx0ZXh0IHg9IjM1NiIgeT0iMTUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjZmZmIj7igrk4MDwvdGV4dD48dGV4dCB4PSI1OTYiIHk9IjE1MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iI2ZmZiI+4oK5MTIwPC90ZXh0Pjx0ZXh0IHg9IjM4MCIgeT0iMTkwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMTcyYjI1Ij5Ub3RhbCB2YWx1ZSBhZGRlZCA9IOKCuTMwMCA9IGZpbmFsIG91dHB1dDwvdGV4dD48L2c+PC9zdmc+"
+        },
+        {
+          "id": "macro-2.1-s07-b08",
+          "type": "markdown",
+          "content": "### Steps of the value-added method\n1. Identify producing units.\n2. Estimate value of output.\n3. Deduct intermediate consumption.\n4. Calculate GVA.\n5. Aggregate sectoral GVAs.\n6. Make appropriate valuation adjustment for GDP at market prices.\n\nThe first five steps were tested in CUET PG 2026 Set-2.\n\n### Advanced numerical (₹ lakh)\n| Item | Value |\n|---|---:|\n| Sales | 900 |\n| Opening inventory | 100 |\n| Closing inventory | 150 |\n| Intermediate consumption | 400 |\n| Depreciation | 50 |\n\nAssuming consistent valuation without holding gains:\n$$\\Delta Inventories=150-100=50$$\n$$Output=900+50=950$$\n$$GVA=950-400=550$$\n$$NVA=550-50=\\boxed{500}$$"
+        },
+        {
+          "id": "macro-2.1-s07-b09",
+          "type": "tip",
+          "content": "NVA = Sales + closing stock − opening stock − intermediate consumption − depreciation (consistent valuation)."
+        },
+        {
+          "id": "macro-2.1-s07-b10",
+          "type": "quiz",
+          "title": "Topic test 7 — Value-added method",
+          "mode": "reveal",
+          "questions": [
+            {
+              "id": "macro-2.1-q16",
+              "number": 16,
+              "format": "mcq",
+              "question": "A farmer sells cotton for ₹200, a textile producer sells cloth for ₹500 and a tailor sells garments for ₹800. Assuming no other intermediate inputs, GDP equals:",
+              "options": [
+                "₹1,500",
+                "₹800",
+                "₹700",
+                "₹1,000"
+              ],
+              "correctAnswer": 1,
+              "explanation": "Value added = 200 + (500−200) + (800−500) = 800.",
+              "source": {
+                "type": "mock"
+              }
+            },
+            {
+              "id": "macro-2.1-q17",
+              "number": 17,
+              "format": "sequence",
+              "question": "Arrange: A. Identification of producing units; B. Estimation of output; C. Deduction of intermediate consumption; D. Calculation of GVA; E. Summation of sectoral GVAs.",
+              "options": [
+                "A, B, D, C, E",
+                "B, A, D, C, E",
+                "A, B, E, C, D",
+                "A, B, C, D, E"
+              ],
+              "correctAnswer": 3,
+              "explanation": "Identify units, estimate output, remove intermediate consumption, calculate GVA and aggregate.",
+              "source": {
+                "type": "pyq_paraphrased",
+                "exam": "CUET PG Economics",
+                "year": 2026,
+                "paper": "Set 2",
+                "questionNumber": 44,
+                "verification": "user_supplied_compilation_not_independently_authenticated",
+                "referenceId": "pyq-compilation"
+              }
+            },
+            {
+              "id": "macro-2.1-q18",
+              "number": 18,
+              "format": "mcq",
+              "question": "Which method is not a standard method of national income estimation?",
+              "options": [
+                "Income approach",
+                "Product approach",
+                "Expenditure approach",
+                "Investment approach"
+              ],
+              "correctAnswer": 3,
+              "explanation": "Investment is a component of expenditure, not an independent method.",
+              "source": {
+                "type": "pyq_paraphrased",
+                "exam": "CUET PG Economics",
+                "year": 2026,
+                "paper": "Set 1",
+                "questionNumber": 65,
+                "verification": "user_supplied_compilation_not_independently_authenticated",
+                "referenceId": "pyq-compilation"
+              }
+            }
+          ],
+          "answerVisibility": "hidden",
+          "scoring": null
+        },
+        {
+          "id": "macro-2.1-s07-b11",
+          "type": "markdown",
+          "content": "### 7.4 Comparison of the three methods\n| Basis | Product | Income | Expenditure |\n|---|---|---|---|\n| Focus | Production | Income generation | Final demand |\n| Main variable | Value added | Factor income | Final expenditure |\n| Core operation | Output − inputs | Sum incomes | C + I + G + NX |\n| Major precaution | Avoid double counting | Exclude transfers | Subtract imports |\n| Basic question | What is produced? | Who earns income? | Who purchases output? |"
+        }
+      ]
+    },
+    {
+      "id": "macro-2.1-s08",
+      "number": 8,
+      "title": "Final goods versus intermediate goods",
+      "blocks": [
+        {
+          "id": "macro-2.1-s08-b01",
+          "type": "markdown",
+          "content": "### 8.1 Final goods\nGoods purchased for final consumption, capital formation or export rather than being used up as intermediate inputs in current domestic production.\n\n### 8.2 Intermediate goods\nGoods and services used up or transformed in production of other goods and services during the accounting period.\n\n| Product | Purchaser and purpose | Classification |\n|---|---|---|\n| Milk | Household consumption | Final |\n| Milk | Sweet shop | Intermediate |\n| Flour | Household cooking | Final |\n| Flour | Commercial bakery | Intermediate |\n| Petrol | Household personal vehicle | Final |\n| Petrol | Taxi business | Intermediate |\n| Computer | Household entertainment | Final consumption |\n| Computer | Firm using it for years | Fixed investment |\n| Wheat | Exported | Final demand in domestic GDP |\n\nA machine purchased by a firm is normally a final capital good because its value is not used up entirely in one production process."
+        },
+        {
+          "id": "macro-2.1-s08-b02",
+          "type": "warning",
+          "content": "A good is not inherently final or intermediate. Classification depends on end use, not simply the purchaser."
+        },
+        {
+          "id": "macro-2.1-s08-b03",
+          "type": "quiz",
+          "title": "Topic test 8 — Final and intermediate goods",
+          "mode": "reveal",
+          "questions": [
+            {
+              "id": "macro-2.1-q19",
+              "number": 19,
+              "format": "mcq",
+              "question": "Which is an intermediate good?",
+              "options": [
+                "A machine purchased for long-term production",
+                "Flour purchased by a commercial bakery",
+                "Milk purchased by a household",
+                "A newly constructed residential house"
+              ],
+              "correctAnswer": 1,
+              "explanation": "Flour is transformed during production. A machine is fixed capital.",
+              "source": {
+                "type": "mock"
+              }
+            },
+            {
+              "id": "macro-2.1-q20",
+              "number": 20,
+              "format": "statements",
+              "question": "I. Every good purchased by a producer is an intermediate good.\n\nII. The same commodity can be a final good or an intermediate good.",
+              "options": [
+                "Both are true",
+                "Both are false",
+                "Only I is true",
+                "Only II is true"
+              ],
+              "correctAnswer": 3,
+              "explanation": "Producers purchase fixed capital too. End use determines classification.",
+              "source": {
+                "type": "mock"
+              }
+            }
+          ],
+          "answerVisibility": "hidden",
+          "scoring": null
+        }
+      ]
+    },
+    {
+      "id": "macro-2.1-s09",
+      "number": 9,
+      "title": "Nominal GDP and Real GDP",
+      "blocks": [
+        {
+          "id": "macro-2.1-s09-b01",
+          "type": "markdown",
+          "content": "### 9.1 Nominal GDP\nNominal GDP measures current output at current-period prices.\n$$\\boxed{NGDP_t=\\sum_i P_{it}Q_{it}}$$\nIt can increase because of higher prices, greater output or both.\n\n### 9.2 Real GDP\nReal GDP measures current output at constant prices in a fixed-base framework.\n$$\\boxed{RGDP_t=\\sum_i P_{i0}Q_{it}}$$\n$P_{i0}$ = base-year price of commodity i.\n\n| Basis | Nominal GDP | Real GDP |\n|---|---|---|\n| Prices | Current year | Constant/base-year |\n| Quantities | Current year | Current year |\n| Affected by inflation | Yes | Price changes removed |\n| Measures output growth | Less suitable | Suitable |\n| Base year | Equals real GDP | Equals nominal GDP |\n\nModern systems may use chain-weighted volume measures instead of a permanently fixed base year.\n\n### 9.3 Numerical example\n| Commodity | Base price | Base quantity | Current price | Current quantity |\n|---|---:|---:|---:|---:|\n| Rice | ₹10 | 100 | ₹12 | 120 |\n| Cloth | ₹20 | 50 | ₹25 | 60 |\n\nBase GDP = $(10\\times100)+(20\\times50)=2000$.\nCurrent nominal GDP = $(12\\times120)+(25\\times60)=2940$.\nCurrent real GDP = $(10\\times120)+(20\\times60)=2400$.\nNominal growth = 47%; real growth = 20%."
+        },
+        {
+          "id": "macro-2.1-s09-b02",
+          "type": "tip",
+          "content": "Nominal = New prices; Real = Reference-year prices."
+        },
+        {
+          "id": "macro-2.1-s09-b03",
+          "type": "chart",
+          "title": "Nominal versus real GDP",
+          "chartType": "bar",
+          "xKey": "year",
+          "series": [
+            {
+              "key": "nominal",
+              "label": "Nominal GDP"
+            },
+            {
+              "key": "real",
+              "label": "Real GDP"
+            }
+          ],
+          "data": [
+            {
+              "year": "Base year",
+              "nominal": 2000,
+              "real": 2000
+            },
+            {
+              "year": "Current year",
+              "nominal": 2940,
+              "real": 2400
+            }
+          ]
+        },
+        {
+          "id": "macro-2.1-s09-b04",
+          "type": "markdown",
+          "content": "### 9.4 GDP deflator\nMeasures the price level of domestically produced final output relative to a reference period.\n$$\\boxed{GDP\\ Deflator=\\frac{NGDP}{RGDP}\\times100}$$\nExample: $2940/2400\\times100=122.5$; price index 22.5% above base year.\n$$RGDP=\\frac{NGDP\\times100}{Deflator}$$\n$$NGDP=\\frac{RGDP\\times Deflator}{100}$$\n| Deflator | Interpretation |\n|---|---|\n| 100 | Reference-year price level |\n| Above 100 | Higher price level than base year |\n| Below 100 | Lower price level than base year |\n\n### 9.5 Real and nominal growth rates\n$$g_R=\\frac{RGDP_t-RGDP_{t-1}}{RGDP_{t-1}}\\times100$$\nExact relationship (growth rates as decimals):\n$$\\boxed{1+g_N=(1+g_R)(1+\\pi)}$$\n$$g_R=\\frac{1+g_N}{1+\\pi}-1$$\n$\\pi$ is growth of GDP deflator. Approximation: $g_R\\approx g_N-\\pi$.\nExample: nominal growth 10%, deflator growth 5% gives $1.10/1.05-1=4.76\\%$, not exactly 5%."
+        },
+        {
+          "id": "macro-2.1-s09-b05",
+          "type": "warning",
+          "content": "A deflator above 100 does not prove inflation occurred in the latest year. Compare it with the previous year to find annual inflation."
+        },
+        {
+          "id": "macro-2.1-s09-b06",
+          "type": "calculator",
+          "title": "Nominal and real GDP growth calculator",
+          "component": "real-gdp-growth",
+          "inputs": [
+            {
+              "key": "baseGDP",
+              "label": "Previous nominal GDP (previous deflator = 100)",
+              "default": 2000
+            },
+            {
+              "key": "nomGrowth",
+              "label": "Nominal GDP growth (%)",
+              "default": 10,
+              "min": -20,
+              "max": 40,
+              "step": 1
+            },
+            {
+              "key": "infl",
+              "label": "GDP deflator growth (%)",
+              "default": 5,
+              "min": -10,
+              "max": 30,
+              "step": 1
+            }
+          ],
+          "outputs": [
+            {
+              "key": "realGrowth",
+              "label": "Exact real GDP growth (%)",
+              "formula": "100*(100+nomGrowth)/(100+infl)-100"
+            },
+            {
+              "key": "approx",
+              "label": "Approximate real growth (%)",
+              "formula": "nomGrowth-infl"
+            },
+            {
+              "key": "nominal",
+              "label": "Current nominal GDP",
+              "formula": "baseGDP*(1+nomGrowth/100)"
+            },
+            {
+              "key": "real",
+              "label": "Current real GDP",
+              "formula": "baseGDP*(100+nomGrowth)/(100+infl)"
+            }
+          ],
+          "executionPolicy": "Use registered application component; formulas are descriptive arithmetic metadata, never eval imported content.",
+          "defaultResults": {
+            "realGrowth": 4.761904761904759,
+            "approx": 5,
+            "nominal": 2200.0,
+            "real": 2095.2380952380954
+          }
+        },
+        {
+          "id": "macro-2.1-s09-b07",
+          "type": "quiz",
+          "title": "Topic test 9 — Nominal and real GDP",
+          "mode": "reveal",
+          "questions": [
+            {
+              "id": "macro-2.1-q21",
+              "number": 21,
+              "format": "mcq",
+              "question": "Which measure values output across different periods at the same prices?",
+              "options": [
+                "Real GDP",
+                "Nominal GDP",
+                "Current-price GDP",
+                "Nominal GNP"
+              ],
+              "correctAnswer": 0,
+              "explanation": "Real GDP isolates changes in physical output by removing the effect of changing prices.",
+              "source": {
+                "type": "pyq_paraphrased",
+                "exam": "CUET PG Economics",
+                "year": 2026,
+                "paper": "Set 2",
+                "questionNumber": 17,
+                "verification": "user_supplied_compilation_not_independently_authenticated",
+                "referenceId": "pyq-compilation"
+              }
+            },
+            {
+              "id": "macro-2.1-q22",
+              "number": 22,
+              "format": "mcq",
+              "question": "If nominal GDP is ₹6,000 crore and the GDP deflator is 120, real GDP is:",
+              "options": [
+                "₹7,200 crore",
+                "₹5,000 crore",
+                "₹4,800 crore",
+                "₹6,120 crore"
+              ],
+              "correctAnswer": 1,
+              "explanation": "$RGDP=6000\\times100/120=5000$.",
+              "source": {
+                "type": "mock"
+              }
+            },
+            {
+              "id": "macro-2.1-q23",
+              "number": 23,
+              "format": "mcq",
+              "question": "Nominal GDP increases by 21%, while the GDP deflator increases by 10%. Exact real GDP growth is:",
+              "options": [
+                "11%",
+                "10%",
+                "9%",
+                "21%"
+              ],
+              "correctAnswer": 1,
+              "explanation": "$1.21/1.10-1=0.10$ (10%). Subtraction gives only the approximate answer.",
+              "source": {
+                "type": "mock"
+              }
+            }
+          ],
+          "answerVisibility": "hidden",
+          "scoring": null
+        }
+      ]
+    },
+    {
+      "id": "macro-2.1-s10",
+      "number": 10,
+      "title": "Personal income and disposable income",
+      "blocks": [
+        {
+          "id": "macro-2.1-s10-b01",
+          "type": "markdown",
+          "content": "### 10.1 Personal income (PI)\nIncome actually accruing to persons or households before deduction of personal direct taxes. A simplified traditional textbook reconciliation:\n$$PI=NI-\\text{Undistributed profits}-\\text{Corporate income taxes}$$\n$$-\\text{Social security contributions}+\\text{Transfer receipts}$$\nOther adjustments, e.g. interest received by households, may be required depending on the definition of national income.\n\n### 10.2 Personal disposable income (PDI)\nIncome available to households for consumption and saving after personal direct taxes.\n$$\\boxed{PDI=PI-\\text{Personal direct taxes}}$$\nSimplified aggregate private-sector model:\n$$\\boxed{Y_D=Y-TA+TR}$$\nTA = taxes; TR = transfers.\n$$\\boxed{Y_D=C+S_P}$$\n$$S_P=Y_D-C$$"
+        },
+        {
+          "id": "macro-2.1-s10-b02",
+          "type": "diagram",
+          "title": "From national income to disposable income",
+          "asset": "assets/disposable-income.svg",
+          "alt": "Gross national income minus depreciation gives net national income; valuation adjustments and personal-income reconciliation give PI; deduct personal direct taxes for PDI, allocated to consumption and saving.",
+          "mimeType": "image/svg+xml",
+          "dataUri": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3NjAgNDcwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkZyb20gbmF0aW9uYWwgaW5jb21lIHRvIGRpc3Bvc2FibGUgaW5jb21lIj48dGl0bGU+RnJvbSBuYXRpb25hbCBpbmNvbWUgdG8gZGlzcG9zYWJsZSBpbmNvbWU8L3RpdGxlPjxkZWZzPjxtYXJrZXIgaWQ9ImFyciIgbWFya2VyV2lkdGg9IjgiIG1hcmtlckhlaWdodD0iOCIgcmVmWD0iNyIgcmVmWT0iNCIgb3JpZW50PSJhdXRvIj48cGF0aCBkPSJNMCAwTDggNEwwIDhaIiBmaWxsPSIjMTU4MDNkIi8+PC9tYXJrZXI+PG1hcmtlciBpZD0iYmx1ZSIgbWFya2VyV2lkdGg9IjgiIG1hcmtlckhlaWdodD0iOCIgcmVmWD0iNyIgcmVmWT0iNCIgb3JpZW50PSJhdXRvIj48cGF0aCBkPSJNMCAwTDggNEwwIDhaIiBmaWxsPSIjMjU2M2ViIi8+PC9tYXJrZXI+PC9kZWZzPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHJ4PSIxMiIgZmlsbD0iI2Y4ZmFmYyIvPjxnIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZmlsbD0iIzE3MmIyNSI+PHJlY3QgeD0iMTIwIiB5PSIxMiIgd2lkdGg9IjUyMCIgaGVpZ2h0PSI1MiIgcng9IjgiIGZpbGw9IiNlY2ZkZjUiIHN0cm9rZT0iIzE1ODAzZCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48dGV4dCB4PSIzODAuMCIgeT0iNDMuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzE3MmIyNSI+R3Jvc3MgbmF0aW9uYWwgaW5jb21lPC90ZXh0PjxwYXRoIGQ9Ik0zODAgNjRWODEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE1ODAzZCIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz48cmVjdCB4PSIxMjAiIHk9Ijg1IiB3aWR0aD0iNTIwIiBoZWlnaHQ9IjUyIiByeD0iOCIgZmlsbD0iI2VjZmRmNSIgc3Ryb2tlPSIjMTU4MDNkIiBzdHJva2Utd2lkdGg9IjEuNSIvPjx0ZXh0IHg9IjM4MC4wIiB5PSIxMDguMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzE3MmIyNSI+TmV0IG5hdGlvbmFsIGluY29tZTwvdGV4dD48dGV4dCB4PSIzODAuMCIgeT0iMTI5LjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMxNzJiMjUiPkRlZHVjdCBkZXByZWNpYXRpb248L3RleHQ+PHBhdGggZD0iTTM4MCAxMzdWMTU0IiBmaWxsPSJub25lIiBzdHJva2U9IiMxNTgwM2QiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+PHJlY3QgeD0iMTIwIiB5PSIxNTgiIHdpZHRoPSI1MjAiIGhlaWdodD0iNTIiIHJ4PSI4IiBmaWxsPSIjZWNmZGY1IiBzdHJva2U9IiMxNTgwM2QiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iMzgwLjAiIHk9IjE4MS4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMTcyYjI1Ij5OYXRpb25hbCBpbmNvbWUgKGZhY3RvciBjb3N0KTwvdGV4dD48dGV4dCB4PSIzODAuMCIgeT0iMjAyLjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMxNzJiMjUiPkFkanVzdCB2YWx1YXRpb248L3RleHQ+PHBhdGggZD0iTTM4MCAyMTBWMjI3IiBmaWxsPSJub25lIiBzdHJva2U9IiMxNTgwM2QiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+PHJlY3QgeD0iMTIwIiB5PSIyMzEiIHdpZHRoPSI1MjAiIGhlaWdodD0iNTIiIHJ4PSI4IiBmaWxsPSIjZWNmZGY1IiBzdHJva2U9IiMxNTgwM2QiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iMzgwLjAiIHk9IjI1NC4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMTcyYjI1Ij5QZXJzb25hbCBpbmNvbWU8L3RleHQ+PHRleHQgeD0iMzgwLjAiIHk9IjI3NS4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMTcyYjI1Ij5SZWNvbmNpbGUgcmV0YWluZWQgaW5jb21lLCB0YXhlcyBhbmQgdHJhbnNmZXJzPC90ZXh0PjxwYXRoIGQ9Ik0zODAgMjgzVjMwMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTU4MDNkIiBzdHJva2Utd2lkdGg9IjIiIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPjxyZWN0IHg9IjEyMCIgeT0iMzA0IiB3aWR0aD0iNTIwIiBoZWlnaHQ9IjUyIiByeD0iOCIgZmlsbD0iI2VjZmRmNSIgc3Ryb2tlPSIjMTU4MDNkIiBzdHJva2Utd2lkdGg9IjEuNSIvPjx0ZXh0IHg9IjM4MC4wIiB5PSIzMjcuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzE3MmIyNSI+UGVyc29uYWwgZGlzcG9zYWJsZSBpbmNvbWU8L3RleHQ+PHRleHQgeD0iMzgwLjAiIHk9IjM0OC4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMTcyYjI1Ij5EZWR1Y3QgcGVyc29uYWwgZGlyZWN0IHRheGVzPC90ZXh0PjxwYXRoIGQ9Ik0zODAgMzU2VjM3NUgxOTVWMzk3IiBmaWxsPSJub25lIiBzdHJva2U9IiMxNTgwM2QiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+PHBhdGggZD0iTTM4MCAzNTZWMzc1SDU2NVYzOTciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE1ODAzZCIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI2FycikiLz48cmVjdCB4PSI4NSIgeT0iNDAwIiB3aWR0aD0iMjIwIiBoZWlnaHQ9IjQ4IiByeD0iOCIgZmlsbD0iI2VjZmRmNSIgc3Ryb2tlPSIjMTU4MDNkIiBzdHJva2Utd2lkdGg9IjEuNSIvPjx0ZXh0IHg9IjE5NS4wIiB5PSI0MjkuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzE3MmIyNSI+Q29uc3VtcHRpb248L3RleHQ+PHJlY3QgeD0iNDU1IiB5PSI0MDAiIHdpZHRoPSIyMjAiIGhlaWdodD0iNDgiIHJ4PSI4IiBmaWxsPSIjZWNmZGY1IiBzdHJva2U9IiMxNTgwM2QiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iNTY1LjAiIHk9IjQyOS4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMTcyYjI1Ij5TYXZpbmc8L3RleHQ+PC9nPjwvc3ZnPg=="
+        },
+        {
+          "id": "macro-2.1-s10-b03",
+          "type": "markdown",
+          "content": "### Numerical example (₹ crore)\n| Item | Value |\n|---|---:|\n| Income | 1,000 |\n| Taxes | 200 |\n| Transfers | 50 |\n| Consumption | 700 |\n$$Y_D=1000-200+50=850$$\n$$S_P=850-700=\\boxed{150}$$\n\n### 10.3 National disposable income — advanced\nIncludes net current transfers from abroad.\n$$GNDI=GNI+NCT$$\n$$NNDI=NNI+NCT$$\nNCT = net current transfers from the rest of the world. Personal disposable income is not national disposable income. Personal remittances classified as transfers from non-resident relatives affect national disposable income but are not domestic production or primary factor income."
+        },
+        {
+          "id": "macro-2.1-s10-b04",
+          "type": "quiz",
+          "title": "Topic test 10 — Disposable income",
+          "mode": "reveal",
+          "questions": [
+            {
+              "id": "macro-2.1-q24",
+              "number": 24,
+              "format": "mcq",
+              "question": "Income is 2,000, taxes are 400 and government transfers are 150. Disposable income is:",
+              "options": [
+                "1,450",
+                "1,750",
+                "2,550",
+                "1,600"
+              ],
+              "correctAnswer": 1,
+              "explanation": "Disposable income = 2,000 − 400 + 150 = 1,750.",
+              "source": {
+                "type": "mock"
+              }
+            },
+            {
+              "id": "macro-2.1-q25",
+              "number": 25,
+              "format": "mcq",
+              "question": "Which may increase disposable income without directly increasing GDP?",
+              "options": [
+                "Construction of a factory",
+                "Production of consumer goods",
+                "Government cash transfer to households",
+                "Export of services"
+              ],
+              "correctAnswer": 2,
+              "explanation": "A cash transfer increases recipients’ disposable income but is not new production. Subsequent spending on new output may affect GDP.",
+              "source": {
+                "type": "mock"
+              }
+            }
+          ],
+          "answerVisibility": "hidden",
+          "scoring": null
+        }
+      ]
+    },
+    {
+      "id": "macro-2.1-s11",
+      "number": 11,
+      "title": "Transfer payments, resale and financial transactions",
+      "blocks": [
+        {
+          "id": "macro-2.1-s11-b01",
+          "type": "markdown",
+          "content": "### 11.1 Transfer payments\nTransfers redistribute income without receiving current goods or productive services in return, e.g. cash scholarships, unemployment allowances, gifts, social assistance and old-age social pensions. They do not themselves generate GDP.\n\n| Factor payment | Transfer payment |\n|---|---|\n| Compensation for productive activity | Redistribution of income |\n| Wages to workers | Cash unemployment allowance |\n| Operating surplus | Cash gifts |\n| Included in relevant factor income | Not included in factor income |\n\n### Traditional examination convention\nThe supplied CUET PG 2024 Q27 treats interest on unproductive national debt as a transfer rather than factor income. Modern national accounts distinguish property income and current transfers more precisely; do not generalize this to all interest payments.\n\n### 11.2 Resale of second-hand goods\nResale does not enter current GDP because production was accounted for earlier. Brokerage, dealer margins and commissions for current services are included.\n\n| Example: second-hand car | Contribution to current GDP |\n|---|---:|\n| Old car resale at ₹3,00,000 | ₹0 |\n| Separate brokerage fee | ₹10,000 |\n| Total | ₹10,000 |\n\n### 11.3 Financial transactions\nPurchasing shares, bonds and other financial assets does not constitute production; fees for newly supplied financial services can enter GDP.\n\n### 11.4 Capital gains\nAn increase in an existing asset's price is a holding gain, not current production income. Shares purchased at ₹10,000 and sold at ₹15,000 generate a ₹5,000 capital gain excluded from GDP.\n\n### Master inclusion-exclusion table\n| Economic transaction | GDP treatment |\n|---|---|\n| Salaries of teachers | Included |\n| Paid domestic help | Included |\n| Unpaid domestic household work | Generally excluded |\n| New factory construction | Included |\n| Sale of old machinery | Excluded as new output |\n| Commission on old machinery | Included |\n| Purchase of shares | Excluded |\n| Stockbroker's service fee | Included |\n| Lottery prize | Excluded |\n| Cash scholarship | Excluded |\n| Undistributed corporate profit | Included in income approach |\n| Imputed rent of owner-occupied house | Included |\n| Agricultural output for own consumption | Included, when measured |\n| Capital gain on property | Excluded |\n| Cash welfare benefit | Excluded |\n| Government-provided education | Included |\n\nInformal and unrecorded production can be difficult to estimate but is not automatically outside the production boundary."
+        },
+        {
+          "id": "macro-2.1-s11-b02",
+          "type": "quiz",
+          "title": "Topic test 11 — Transfers and resale",
+          "mode": "reveal",
+          "questions": [
+            {
+              "id": "macro-2.1-q26",
+              "number": 26,
+              "format": "mcq",
+              "question": "Which transaction is not considered in measuring GDP?",
+              "options": [
+                "Current additions to inventory",
+                "Wages",
+                "Brokerage on second-hand goods",
+                "Sale and purchase of second-hand goods"
+              ],
+              "correctAnswer": 3,
+              "explanation": "Resale is not current production. The supplied PYQ uses “inventory stock” loosely: strictly, changes in inventories enter GDP.",
+              "source": {
+                "type": "pyq_paraphrased",
+                "exam": "CUET PG Economics",
+                "year": 2025,
+                "paper": "Single paper",
+                "questionNumber": 13,
+                "verification": "user_supplied_compilation_not_independently_authenticated",
+                "referenceId": "pyq-compilation"
+              }
+            },
+            {
+              "id": "macro-2.1-q27",
+              "number": 27,
+              "format": "mcq",
+              "question": "A farmer purchases five newly produced domestic tractors at ₹2 lakh each and sells five old tractors at ₹50,000 each. What is the contribution to current GDP, ignoring service fees?",
+              "options": [
+                "₹12.5 lakh",
+                "₹7.5 lakh",
+                "₹10 lakh",
+                "₹2.5 lakh"
+              ],
+              "correctAnswer": 2,
+              "explanation": "Five new tractors contribute 5 × ₹2 lakh. Resale of old tractors is excluded.",
+              "source": {
+                "type": "pyq_adapted",
+                "exam": "CUET PG Economics",
+                "year": 2023,
+                "paper": "Shift 1",
+                "questionNumber": 28,
+                "verification": "user_supplied_compilation_not_independently_authenticated",
+                "referenceId": "pyq-compilation"
+              }
+            },
+            {
+              "id": "macro-2.1-q28",
+              "number": 28,
+              "format": "mcq",
+              "question": "Which item is excluded from national income under the traditional exam convention used in CUET PG 2024 Q27?",
+              "options": [
+                "Undistributed corporate profit",
+                "Interest on unproductive national debt",
+                "Wages earned from production",
+                "Mixed income"
+              ],
+              "correctAnswer": 1,
+              "explanation": "This is the traditional classification reflected in the supplied 2024 question and answer.",
+              "source": {
+                "type": "pyq_adapted",
+                "exam": "CUET PG Economics",
+                "year": 2024,
+                "paper": "Single paper",
+                "questionNumber": 27,
+                "verification": "user_supplied_compilation_not_independently_authenticated",
+                "referenceId": "pyq-compilation"
+              }
+            }
+          ],
+          "answerVisibility": "hidden",
+          "scoring": null
+        }
+      ]
+    },
+    {
+      "id": "macro-2.1-s12",
+      "number": 12,
+      "title": "Housing investment and inventories",
+      "blocks": [
+        {
+          "id": "macro-2.1-s12-b01",
+          "type": "markdown",
+          "content": "### 12.1 Types of investment\n| Type | Meaning |\n|---|---|\n| Business fixed investment | New factories, machinery, equipment and productive fixed assets |\n| Residential fixed investment | New houses and major improvements |\n| Inventory investment | Changes in stocks of finished goods, work-in-progress and materials |\n\n### 12.2 Housing accounting\nA newly constructed house is fixed investment even when purchased by a household. Housing provides services for many years.\n\n| Transaction | Classification |\n|---|---|\n| Newly constructed house | Residential fixed investment |\n| Existing house | Asset transfer |\n| Bare land | Non-produced asset transaction |\n| Property brokerage | Current service output |\n| Tenant rent | Consumption of housing services |\n| Imputed rent of own house | Included in GDP |\n| Major house extension | Fixed investment |\n| Ordinary painting/upkeep | Generally consumption or current input, depending on treatment |\n\nLand value is not newly produced output. Owner-occupiers receive housing services without explicit rent; national accounting imputes rental value. Otherwise switching from owning to renting identical homes could raise measured GDP without more housing services. See Mankiw Ch. 2 (imputations).\n\n### 12.3 Inventory investment\n$$\\boxed{I_{Inventory}=Closing\\ Stock-Opening\\ Stock}$$\nAssumes comparable valuation without holding gains or non-transaction changes.\n\n| Movement | Inventory investment |\n|---|---|\n| Closing > opening | Positive |\n| Closing = opening | Zero |\n| Closing < opening | Negative |\n\nExample: Firm produces ₹100 lakh, sells ₹80 lakh, stores ₹20 lakh. $GDP=C+I=80+20=100$. Next year, selling stored goods for ₹20 lakh at unchanged prices with no new production gives $C=20$, $I=-20$, $\\Delta GDP=0$. This prevents double counting."
+        },
+        {
+          "id": "macro-2.1-s12-b02",
+          "type": "warning",
+          "content": "Actual investment includes unintended inventory accumulation; planned investment may differ from actual investment."
+        },
+        {
+          "id": "macro-2.1-s12-b03",
+          "type": "quiz",
+          "title": "Topic test 12 — Housing and inventories",
+          "mode": "reveal",
+          "questions": [
+            {
+              "id": "macro-2.1-q29",
+              "number": 29,
+              "format": "mcq",
+              "question": "Construction of a new house by a household is classified as:",
+              "options": [
+                "Inventory investment",
+                "Fixed investment",
+                "Consumption of durable goods",
+                "Consumption of semi-durable goods"
+              ],
+              "correctAnswer": 1,
+              "explanation": "New residential construction is gross fixed capital formation.",
+              "source": {
+                "type": "pyq_paraphrased",
+                "exam": "CUET PG Economics",
+                "year": 2022,
+                "paper": "Single paper",
+                "questionNumber": 40,
+                "verification": "user_supplied_compilation_not_independently_authenticated",
+                "referenceId": "pyq-compilation"
+              }
+            },
+            {
+              "id": "macro-2.1-q30",
+              "number": 30,
+              "format": "mcq",
+              "question": "A firm produces goods worth ₹500 crore, but only ₹420 crore are sold to final consumers. Assuming unsold production is stored, inventory investment equals:",
+              "options": [
+                "₹500 crore",
+                "₹420 crore",
+                "−₹80 crore",
+                "₹80 crore"
+              ],
+              "correctAnswer": 3,
+              "explanation": "Unsold output of 500 − 420 = 80 is added to inventories.",
+              "source": {
+                "type": "mock"
+              }
+            },
+            {
+              "id": "macro-2.1-q31",
+              "number": 31,
+              "format": "mcq",
+              "question": "Which pair is correctly matched?",
+              "options": [
+                "New residential construction — Consumption",
+                "Existing share purchase — Fixed investment",
+                "Imputed rent — Housing service output",
+                "Sale of old house — Newly produced output"
+              ],
+              "correctAnswer": 2,
+              "explanation": "Owner-occupied dwellings generate housing services included through imputed rent.",
+              "source": {
+                "type": "mock"
+              }
+            }
+          ],
+          "answerVisibility": "hidden",
+          "scoring": null
+        }
+      ]
+    },
+    {
+      "id": "macro-2.1-s13",
+      "number": 13,
+      "title": "Open-economy saving identities",
+      "blocks": [
+        {
+          "id": "macro-2.1-s13-b01",
+          "type": "markdown",
+          "content": "Assumptions: simplified introductory model, income and output treated as equal; gross/net valuation adjustments and cross-border primary income and transfers omitted unless introduced.\n\n### 13.1 Closed economy without government\n$$Y=C+I$$\n$$Y=C+S$$\n$$C+I=C+S\\Rightarrow\\boxed{S\\equiv I}$$\nActual saving equals actual investment.\n\n### 13.2 Closed economy with government\n$$Y=C+I+G$$\n$$Y-C-G=I$$\nDefine national saving $S_N=Y-C-G$. Thus $\\boxed{S_N=I}$.\n\n### 13.3 Private saving\nLet T be net taxes (taxes minus transfers).\n$$Y_D=Y-T$$\n$$\\boxed{S_P=Y-T-C}$$\n\n### 13.4 Government saving\n$$\\boxed{S_G=T-G}$$\n| Condition | Interpretation |\n|---|---|\n| T > G | Budget surplus |\n| T = G | Balanced budget |\n| T < G | Budget deficit |\nThis uses the simplified textbook budget convention, not full public-sector accounts.\n\n### 13.5 National saving\n$$S_N=S_P+S_G=(Y-T-C)+(T-G)$$\n$$\\boxed{S_N=Y-C-G}$$\nTaxes cancel out in aggregate saving.\n\n### 13.6 Open-economy saving identity\n$$Y=C+I+G+NX$$\n$$Y-C-G=I+NX$$\n$$\\boxed{S_N=I+NX}$$\n$$\\boxed{S_N-I=NX}$$\n$$I=S_N-NX=S_P+S_G+(M-X)$$\n$$\\boxed{I=S_P+S_G+S_F}$$\nForeign saving $S_F=M-X$ in this simplified trade-only model."
+        },
+        {
+          "id": "macro-2.1-s13-b02",
+          "type": "diagram",
+          "title": "Three sources of domestic investment financing",
+          "asset": "assets/saving-identity.svg",
+          "alt": "Private saving, public saving and foreign saving combine to equal domestic investment.",
+          "mimeType": "image/svg+xml",
+          "dataUri": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3NjAgMjQwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlRocmVlIHNvdXJjZXMgb2YgaW52ZXN0bWVudCBmaW5hbmNpbmciPjx0aXRsZT5UaHJlZSBzb3VyY2VzIG9mIGludmVzdG1lbnQgZmluYW5jaW5nPC90aXRsZT48ZGVmcz48bWFya2VyIGlkPSJhcnIiIG1hcmtlcldpZHRoPSI4IiBtYXJrZXJIZWlnaHQ9IjgiIHJlZlg9IjciIHJlZlk9IjQiIG9yaWVudD0iYXV0byI+PHBhdGggZD0iTTAgMEw4IDRMMCA4WiIgZmlsbD0iIzE1ODAzZCIvPjwvbWFya2VyPjxtYXJrZXIgaWQ9ImJsdWUiIG1hcmtlcldpZHRoPSI4IiBtYXJrZXJIZWlnaHQ9IjgiIHJlZlg9IjciIHJlZlk9IjQiIG9yaWVudD0iYXV0byI+PHBhdGggZD0iTTAgMEw4IDRMMCA4WiIgZmlsbD0iIzI1NjNlYiIvPjwvbWFya2VyPjwvZGVmcz48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiByeD0iMTIiIGZpbGw9IiNmOGZhZmMiLz48ZyBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiIGZpbGw9IiMxNzJiMjUiPjxyZWN0IHg9IjIwIiB5PSIyMCIgd2lkdGg9IjIxMCIgaGVpZ2h0PSI2NCIgcng9IjgiIGZpbGw9IiNlY2ZkZjUiIHN0cm9rZT0iIzE1ODAzZCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48dGV4dCB4PSIxMjUuMCIgeT0iNDkuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzE3MmIyNSI+UHJpdmF0ZSBzYXZpbmc8L3RleHQ+PHRleHQgeD0iMTI1LjAiIHk9IjcwLjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMxNzJiMjUiPlPigpo8L3RleHQ+PHJlY3QgeD0iMjc1IiB5PSIyMCIgd2lkdGg9IjIxMCIgaGVpZ2h0PSI2NCIgcng9IjgiIGZpbGw9IiNlY2ZkZjUiIHN0cm9rZT0iIzE1ODAzZCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48dGV4dCB4PSIzODAuMCIgeT0iNDkuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9IjYwMCIgZmlsbD0iIzE3MmIyNSI+R292ZXJubWVudCBzYXZpbmc8L3RleHQ+PHRleHQgeD0iMzgwLjAiIHk9IjcwLjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMxNzJiMjUiPlPJojwvdGV4dD48cmVjdCB4PSI1MzAiIHk9IjIwIiB3aWR0aD0iMjEwIiBoZWlnaHQ9IjY0IiByeD0iOCIgZmlsbD0iI2VjZmRmNSIgc3Ryb2tlPSIjMTU4MDNkIiBzdHJva2Utd2lkdGg9IjEuNSIvPjx0ZXh0IHg9IjYzNS4wIiB5PSI0OS4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMTcyYjI1Ij5Gb3JlaWduIHNhdmluZzwvdGV4dD48dGV4dCB4PSI2MzUuMCIgeT0iNzAuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzE3MmIyNSI+U+qcsDwvdGV4dD48cGF0aCBkPSJNMTI1IDg0VjExMEgzODBWMTQzIiBmaWxsPSJub25lIiBzdHJva2U9IiMxNTgwM2QiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+PHBhdGggZD0iTTYzNSA4NFYxMTBIMzgwVjE0MyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTU4MDNkIiBzdHJva2Utd2lkdGg9IjIiIG1hcmtlci1lbmQ9InVybCgjYXJyKSIvPjxwYXRoIGQ9Ik0zODAgODRWMTQzIiBmaWxsPSJub25lIiBzdHJva2U9IiMxNTgwM2QiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNhcnIpIi8+PHJlY3QgeD0iMTcwIiB5PSIxNDYiIHdpZHRoPSI0MjAiIGhlaWdodD0iNzAiIHJ4PSI4IiBmaWxsPSIjZWNmZGY1IiBzdHJva2U9IiMxNTgwM2QiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iMzgwLjAiIHk9IjE3OC4wIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iNjAwIiBmaWxsPSIjMTcyYjI1Ij5Eb21lc3RpYyBpbnZlc3RtZW50PC90ZXh0Pjx0ZXh0IHg9IjM4MC4wIiB5PSIxOTkuMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzE3MmIyNSI+SSA9IHByaXZhdGUgKyBnb3Zlcm5tZW50ICsgZm9yZWlnbiBzYXZpbmc8L3RleHQ+PC9nPjwvc3ZnPg=="
+        },
+        {
+          "id": "macro-2.1-s13-b03",
+          "type": "markdown",
+          "content": "### 13.7 Trade balance and saving-investment gap\n| Condition | Trade balance | Interpretation |\n|---|---|---|\n| National saving > investment | NX > 0 | Trade surplus |\n| National saving = investment | NX = 0 | Balanced trade |\n| National saving < investment | NX < 0 | Trade deficit |\n\nSaving surplus means trade surplus in the simplified model. A shortage of domestic saving relative to investment is matched by positive foreign saving.\n\n**Advanced distinction:** Current account versus net exports\n$$\\boxed{CA=S_N-I}$$\nNational saving is based on gross national disposable income; investment is gross capital formation.\n$$CA=NX+NPI+NCT$$\nNPI = net primary income; NCT = net current transfers from abroad. $S-I=NX$ assumes these additional flows are zero.\n\n### 13.8 Government budget deficit and sectoral balances\nDornbusch, Fischer and Startz Ch. 2 introduces taxes and transfers in saving identities.\n$$BD=G+TR-TA=G-T$$\n$$\\boxed{S_P-I=BD+NX}$$\n$$\\boxed{(S_P-I)+(T-G)=NX}$$\nTwin deficits are not automatic causation: a larger budget deficit may be accompanied by changed private saving or investment rather than an equal change in trade deficit.\n\n### Solved numerical (₹ crore)\n| Variable | Value |\n|---|---:|\n| GDP (Y) | 1,000 |\n| Consumption (C) | 600 |\n| Investment (I) | 300 |\n| Government purchases (G) | 200 |\n| Taxes (TA) | 150 |\n| Transfers (TR) | 50 |\n\n1. $T=150-50=100$\n2. $S_P=1000-100-600=300$\n3. $S_G=100-200=-100$\n4. $S_N=300-100=200$\n5. $NX=S_N-I=200-300=-100$\n6. $S_F=-NX=100$\n7. Verify $I=300-100+100=\\boxed{300}$."
+        },
+        {
+          "id": "macro-2.1-s13-b04",
+          "type": "calculator",
+          "title": "Open-economy saving calculator",
+          "component": "open-economy-saving",
+          "inputs": [
+            {
+              "key": "Y",
+              "label": "Income",
+              "default": 1000
+            },
+            {
+              "key": "C",
+              "label": "Consumption",
+              "default": 600
+            },
+            {
+              "key": "I",
+              "label": "Investment",
+              "default": 300
+            },
+            {
+              "key": "G",
+              "label": "Government purchases",
+              "default": 200
+            },
+            {
+              "key": "TA",
+              "label": "Taxes",
+              "default": 150
+            },
+            {
+              "key": "TR",
+              "label": "Transfers",
+              "default": 50
+            }
+          ],
+          "outputs": [
+            {
+              "key": "sp",
+              "label": "Private saving",
+              "formula": "Y-TA+TR-C"
+            },
+            {
+              "key": "sg",
+              "label": "Government saving",
+              "formula": "TA-TR-G"
+            },
+            {
+              "key": "sn",
+              "label": "National saving",
+              "formula": "sp+sg"
+            },
+            {
+              "key": "nx",
+              "label": "Net exports",
+              "formula": "sn-I"
+            },
+            {
+              "key": "sf",
+              "label": "Foreign saving",
+              "formula": "-nx"
+            }
+          ],
+          "executionPolicy": "Use registered application component; formulas are descriptive arithmetic metadata, never eval imported content.",
+          "defaultResults": {
+            "sp": 300,
+            "sg": -100,
+            "sn": 200,
+            "nx": -100,
+            "sf": 100
+          }
+        },
+        {
+          "id": "macro-2.1-s13-b05",
+          "type": "quiz",
+          "title": "Topic test 13 — Saving and investment identities",
+          "mode": "reveal",
+          "questions": [
+            {
+              "id": "macro-2.1-q32",
+              "number": 32,
+              "format": "statements",
+              "question": "Investment expenditure is financed through which of the following? I. Private saving; II. Government saving; III. Foreign saving; IV. Capital saving; V. Borrowed saving.",
+              "options": [
+                "I, II and III only",
+                "I and III only",
+                "II, III and IV only",
+                "I, III, IV and V only"
+              ],
+              "correctAnswer": 0,
+              "explanation": "Investment is financed by private, government and foreign saving in the simplified open-economy identity.",
+              "source": {
+                "type": "pyq_paraphrased",
+                "exam": "CUET PG Economics",
+                "year": 2026,
+                "paper": "Set 2",
+                "questionNumber": 55,
+                "verification": "user_supplied_compilation_not_independently_authenticated",
+                "referenceId": "pyq-compilation"
+              }
+            },
+            {
+              "id": "macro-2.1-q33",
+              "number": 33,
+              "format": "mcq",
+              "question": "National saving is 700 and domestic investment is 900. Assuming no net primary income or current transfers from abroad, net exports equal:",
+              "options": [
+                "200",
+                "−200",
+                "1,600",
+                "Zero"
+              ],
+              "correctAnswer": 1,
+              "explanation": "$NX=S_N-I=700-900=-200$.",
+              "source": {
+                "type": "mock"
+              }
+            },
+            {
+              "id": "macro-2.1-q34",
+              "number": 34,
+              "format": "mcq",
+              "question": "Private saving exceeds investment by 100 and the government budget deficit is 150. Net exports equal:",
+              "options": [
+                "250",
+                "50",
+                "−50",
+                "−250"
+              ],
+              "correctAnswer": 2,
+              "explanation": "$NX=(S_P-I)-BD=100-150=-50$.",
+              "source": {
+                "type": "mock"
+              }
+            },
+            {
+              "id": "macro-2.1-q35",
+              "number": 35,
+              "format": "assertion_reason",
+              "question": "Assertion: Actual saving equals actual investment in a closed economy without government.\n\nReason: Unsold current production added to stock is counted as actual inventory investment.",
+              "options": [
+                "Both are true, and R explains A",
+                "Both are true, but R does not explain A",
+                "A is true, but R is false",
+                "A is false, but R is true"
+              ],
+              "correctAnswer": 0,
+              "explanation": "Counting unsold output as actual inventory investment ensures production equals consumption plus investment. Planned saving and investment need not always be equal.",
+              "source": {
+                "type": "mock"
+              }
+            }
+          ],
+          "answerVisibility": "hidden",
+          "scoring": null
+        }
+      ]
+    },
+    {
+      "id": "macro-2.1-s14",
+      "number": 14,
+      "title": "GDP and economic welfare",
+      "blocks": [
+        {
+          "id": "macro-2.1-s14-b01",
+          "type": "markdown",
+          "content": "GDP measures economic activity but is not a comprehensive welfare measure.\n| Limitation | Explanation |\n|---|---|\n| Income inequality | Gains may accrue to a small group |\n| Unpaid work | Many household services excluded |\n| Environmental damage | Resource depletion and pollution not fully deducted |\n| Informal economy | Some activity difficult to measure |\n| Leisure | Reduced leisure may accompany rising GDP |\n| Population growth | Total GDP may rise as per-capita GDP falls |\n| Composition of output | Does not directly assess welfare effects of output |\n| Quality of life | Health, freedom and security not completely captured |\n\n$$Per\\ Capita\\ GDP=\\frac{GDP}{Population}$$\nReal per-capita GDP is generally more useful for comparing changes in average material living standards over time than total nominal GDP.\n\n**Green GDP:** Broad concept adjusting conventional output for environmental degradation and natural resource depletion. Frameworks vary.\n\n### Important economists\n| Economist | Contribution |\n|---|---|\n| Simon Kuznets | Systematic national income measurement |\n| Richard Stone | Integrated national accounting systems |\n| James Meade | Social and national income accounting |\n| John Maynard Keynes | Framework linking income, consumption, saving and investment |"
+        },
+        {
+          "id": "macro-2.1-s14-b02",
+          "type": "quiz",
+          "title": "Topic test 14 — GDP and welfare",
+          "mode": "reveal",
+          "questions": [
+            {
+              "id": "macro-2.1-q36",
+              "number": 36,
+              "format": "mcq",
+              "question": "Which is not adequately measured by conventional GDP?",
+              "options": [
+                "Market production",
+                "Business fixed investment",
+                "Income distribution",
+                "Exports"
+              ],
+              "correctAnswer": 2,
+              "explanation": "GDP measures aggregate output, not its distribution.",
+              "source": {
+                "type": "mock"
+              }
+            },
+            {
+              "id": "macro-2.1-q37",
+              "number": 37,
+              "format": "mcq",
+              "question": "Real GDP rises by 5%, while population increases by 10%. Real per-capita GDP:",
+              "options": [
+                "Increases",
+                "Decreases",
+                "Remains unchanged",
+                "Necessarily doubles"
+              ],
+              "correctAnswer": 1,
+              "explanation": "$1.05/1.10-1=-4.55\\%$. Population grows faster than output.",
+              "source": {
+                "type": "mock"
+              }
+            }
+          ],
+          "answerVisibility": "hidden",
+          "scoring": null
+        }
+      ]
+    },
+    {
+      "id": "macro-2.1-s15",
+      "number": 15,
+      "title": "Previous-year questions: Complete topic mapping",
+      "blocks": [
+        {
+          "id": "macro-2.1-s15-b01",
+          "type": "markdown",
+          "content": "The uploaded compilation classifies 12 questions under this topic: nine directly related to national income accounting, and three general macroeconomic fundamentals.\n| Exam | Question reference in compilation | Concept |\n|---|---|---|\n| 2022 | Q14 | Endogenous and exogenous variables |\n| 2022 | Q40 | Housing as fixed investment |\n| 2023 Shift 1 | Q24 | Deduction of imports |\n| 2023 Shift 1 | Q28 | Resale of tractors |\n| 2024 | Q27 | Factor income and transfers |\n| 2025 | Q13 | Second-hand goods |\n| 2026 Set 1 | Q38 | Macroeconomic objectives |\n| 2026 Set 1 | Q65 | National income methods |\n| 2026 Set 2 | Q10 | Scope of macroeconomics |\n| 2026 Set 2 | Q17 | Real GDP |\n| 2026 Set 2 | Q44 | Value-added sequence |\n| 2026 Set 2 | Q55 | Investment financing |\n\n### Additional PYQ-based fundamentals\nThe remaining three questions complete the compilation's coverage."
+        },
+        {
+          "id": "macro-2.1-s15-b02",
+          "type": "quiz",
+          "title": "Additional PYQ-based fundamentals",
+          "mode": "reveal",
+          "questions": [
+            {
+              "id": "macro-2.1-q38",
+              "number": 38,
+              "format": "mcq",
+              "question": "A change in an exogenous variable is called:",
+              "options": [
+                "Endogenous change",
+                "Autonomous change",
+                "Induced change",
+                "Equilibrium change"
+              ],
+              "correctAnswer": 1,
+              "explanation": "Exogenous variables are determined outside the specified model; endogenous variables are determined within it.",
+              "source": {
+                "type": "pyq_paraphrased",
+                "exam": "CUET PG Economics",
+                "year": 2022,
+                "paper": "Single paper",
+                "questionNumber": 14,
+                "verification": "user_supplied_compilation_not_independently_authenticated",
+                "referenceId": "pyq-compilation"
+              }
+            },
+            {
+              "id": "macro-2.1-q39",
+              "number": 39,
+              "format": "mcq",
+              "question": "Which is not a principal macroeconomic objective?",
+              "options": [
+                "Full employment",
+                "Price stability",
+                "Rising standards of living",
+                "Maximization of an individual firm's profit"
+              ],
+              "correctAnswer": 3,
+              "explanation": "Firm profit maximization is microeconomic. Macroeconomics focuses on aggregate employment, stability and output.",
+              "source": {
+                "type": "pyq_paraphrased",
+                "exam": "CUET PG Economics",
+                "year": 2026,
+                "paper": "Set 1",
+                "questionNumber": 38,
+                "verification": "user_supplied_compilation_not_independently_authenticated",
+                "referenceId": "pyq-compilation"
+              }
+            },
+            {
+              "id": "macro-2.1-q40",
+              "number": 40,
+              "format": "mcq",
+              "question": "Macroeconomics primarily studies:",
+              "options": [
+                "Individual firm behaviour",
+                "Aggregate economic relationships",
+                "Pricing of one commodity",
+                "Government spending alone"
+              ],
+              "correctAnswer": 1,
+              "explanation": "Macroeconomics studies the economy as a whole.",
+              "source": {
+                "type": "pyq_paraphrased",
+                "exam": "CUET PG Economics",
+                "year": 2026,
+                "paper": "Set 2",
+                "questionNumber": 10,
+                "verification": "user_supplied_compilation_not_independently_authenticated",
+                "referenceId": "pyq-compilation"
+              }
+            }
+          ],
+          "answerVisibility": "hidden",
+          "scoring": null
+        }
+      ]
+    },
+    {
+      "id": "macro-2.1-s16",
+      "number": 16,
+      "title": "Exam-ready descriptive answers",
+      "blocks": [
+        {
+          "id": "macro-2.1-s16-b01",
+          "type": "markdown",
+          "content": "Although CUET PG and UGC NET are objective examinations, compact descriptive answers establish conceptual clarity.\n\n### Explain the three methods of measuring national income.\nNational income can be measured through the product, income and expenditure approaches. The product method measures value added at different stages of production to avoid double counting. The income method adds income generated through production, such as compensation of employees, operating surplus and mixed income. The expenditure method measures total final expenditure through consumption, investment, government purchases and net exports. These three approaches are conceptually equivalent when measured using the same accounting and valuation conventions.\n\n### Why are intermediate and second-hand goods excluded from GDP?\nIntermediate goods are not separately added because their value is incorporated into final output. Second-hand goods are excluded because their production belongs to an earlier accounting period. Newly generated value added and current services associated with resale, such as brokerage commissions, are included.\n\n### Explain the saving-investment identity in an open economy.\nAggregate output is $Y=C+I+G+NX$. National saving is $S=Y-C-G$. Rearranging gives $S-I=NX$ in the simplified model. Excess domestic saving over investment corresponds to a trade surplus; excess investment over saving corresponds to a trade deficit. In the more general framework the corresponding external balance is the current account."
+        }
+      ]
+    },
+    {
+      "id": "macro-2.1-s17",
+      "number": 17,
+      "title": "Master formula sheet",
+      "blocks": [
+        {
+          "id": "macro-2.1-s17-b01",
+          "type": "markdown",
+          "content": "| Concept | Formula |\n|---|---|\n| Gross National Product | $GNP=GDP+NFIA$ |\n| Net Domestic Product | $NDP=GDP-D$ |\n| Net National Product | $NNP=GNP-D$ |\n| NFIA | $Income_{received}-Income_{paid}$ |\n| Net indirect taxes | $NIT=IT-Subsidies$ |\n| Factor-cost GDP | $GDP_{FC}=GDP_{MP}-NIT$ |\n| Traditional national income | $NI=NNP_{FC}$ |\n| National income conversion | $NI=GDP_{MP}+NFIA-D-NIT$ |\n| Value added | $GVA=Output-IC$ |\n| Net value added | $NVA=GVA-D$ |\n| Expenditure method | $GDP=C+I+G+X-M$ |\n| Nominal GDP | $\\sum P_tQ_t$ |\n| Real GDP | $\\sum P_0Q_t$ |\n| GDP deflator | $\\frac{NGDP}{RGDP}\\times100$ |\n| Real GDP | $\\frac{NGDP\\times100}{Deflator}$ |\n| Net investment | $I_N=I_G-D$ |\n| Inventory investment* | $Closing-Opening$ |\n| Disposable income | $Y_D=Y-TA+TR$ |\n| Net taxes | $T=TA-TR$ |\n| Private saving | $S_P=Y-T-C$ |\n| Public saving | $S_G=T-G$ |\n| National saving | $S_N=Y-C-G$ |\n| Open-economy identity* | $S_N-I=NX$ |\n| General external identity | $S_N-I=CA$ |\n| Investment financing* | $I=S_P+S_G+M-X$ |\n| Private sector balance* | $S_P-I=BD+NX$ |\n| Per-capita GDP | $GDP/Population$ |\n\n*Subject to the simplified accounting and valuation assumptions explained in the corresponding sections."
+        }
+      ]
+    },
+    {
+      "id": "macro-2.1-s18",
+      "number": 18,
+      "title": "Final revision: High-yield tips and tricks",
+      "blocks": [
+        {
+          "id": "macro-2.1-s18-b01",
+          "type": "markdown",
+          "content": "| Keyword | Immediate recall |\n|---|---|\n| Gross to Net | Subtract depreciation |\n| Net to Gross | Add depreciation |\n| Domestic to National | Add NFIA |\n| National to Domestic | Subtract NFIA |\n| Market price to Factor cost | Subtract net indirect taxes |\n| Factor cost to Market price | Add net indirect taxes |\n| Constant prices | Real GDP |\n| Current prices | Nominal GDP |\n| New house | Fixed investment |\n| Old house | Existing asset transaction |\n| Old goods brokerage | Included service |\n| Unsold production stored | Inventory investment |\n| Cash transfer | Not current output |\n| Purchased shares | Financial transaction |\n| Undistributed profit | Included in factor income |\n| Household-owned dwelling | Imputed rent |\n| Export | Add to GDP |\n| Import | Subtract from expenditure |\n| Budget deficit | Negative government saving in simplified model |\n| Investment exceeds saving | Current account deficit |\n| Saving equals investment | Closed-economy accounting identity |\n\n### Common examination mistakes\n1. Treating national income and GDP as universally identical.\n2. Using nationality instead of economic residence.\n3. Adding sales of intermediate goods to final output.\n4. Classifying all firm purchases as intermediate consumption.\n5. Treating shares as macroeconomic investment.\n6. Including cash transfers in government purchases.\n7. Subtracting depreciation from an already net aggregate.\n8. Confusing inventory stock and inventory investment.\n9. Confusing deflator level and inflation rate.\n10. Treating planned saving-investment equality as an accounting identity."
+        }
+      ]
+    },
+    {
+      "id": "macro-2.1-s19",
+      "number": 19,
+      "title": "Final mixed mock test",
+      "blocks": [
+        {
+          "id": "macro-2.1-s19-b01",
+          "type": "markdown",
+          "content": "Attempt without referring to the formula sheet. Includes numerical, assertion–reason, multiple-statement and matching questions. Suggested time: 10 minutes. CUET-style scoring: +4 correct, −1 incorrect, 0 unattempted."
+        },
+        {
+          "id": "macro-2.1-s19-b02",
+          "type": "quiz",
+          "title": "National Income Accounting — Mock test",
+          "mode": "scored",
+          "questions": [
+            {
+              "id": "macro-2.1-q41",
+              "number": 41,
+              "format": "mcq",
+              "question": "GDP at market price = 8,000, depreciation = 500, NFIA = −100 and net indirect taxes = 400. Find NNP at factor cost.",
+              "options": [
+                "7,000",
+                "7,200",
+                "7,800",
+                "7,400"
+              ],
+              "correctAnswer": 0,
+              "explanation": "NNP at factor cost = 8,000 − 500 − 100 − 400 = 7,000.",
+              "source": {
+                "type": "mock"
+              }
+            },
+            {
+              "id": "macro-2.1-q42",
+              "number": 42,
+              "format": "mcq",
+              "question": "Which transaction contributes to current GDP?",
+              "options": [
+                "Sale of an existing house",
+                "Capital gain on land",
+                "Commission paid to a property broker",
+                "Purchase of existing shares"
+              ],
+              "correctAnswer": 2,
+              "explanation": "The broker supplies a current service; the others concern existing assets or holding gains.",
+              "source": {
+                "type": "mock"
+              }
+            },
+            {
+              "id": "macro-2.1-q43",
+              "number": 43,
+              "format": "mcq",
+              "question": "Nominal GDP grows by 32% and the GDP deflator rises by 20%. Exact real GDP growth is:",
+              "options": [
+                "12%",
+                "10%",
+                "11%",
+                "6%"
+              ],
+              "correctAnswer": 1,
+              "explanation": "Exact real growth = 1.32/1.20 − 1 = 10%.",
+              "source": {
+                "type": "mock"
+              }
+            },
+            {
+              "id": "macro-2.1-q44",
+              "number": 44,
+              "format": "mcq",
+              "question": "Output worth 900 is produced and 800 is sold to consumers. Unsold goods are stored. What is GDP?",
+              "options": [
+                "800",
+                "100",
+                "1,700",
+                "900"
+              ],
+              "correctAnswer": 3,
+              "explanation": "Consumption is 800 and inventory investment 100; GDP = 900.",
+              "source": {
+                "type": "mock"
+              }
+            },
+            {
+              "id": "macro-2.1-q45",
+              "number": 45,
+              "format": "mcq",
+              "question": "Private saving = 500, government saving = −100, and foreign saving = 200. Investment equals:",
+              "options": [
+                "400",
+                "800",
+                "600",
+                "200"
+              ],
+              "correctAnswer": 2,
+              "explanation": "Investment = 500 − 100 + 200 = 600.",
+              "source": {
+                "type": "mock"
+              }
+            },
+            {
+              "id": "macro-2.1-q46",
+              "number": 46,
+              "format": "statements",
+              "question": "Statement I: GNI can exceed GDP. Statement II: NDP can exceed GDP if depreciation is positive.",
+              "options": [
+                "Both are true",
+                "Both are false",
+                "Only I is true",
+                "Only II is true"
+              ],
+              "correctAnswer": 2,
+              "explanation": "Positive NFIA can make GNI exceed GDP. Positive depreciation makes NDP smaller.",
+              "source": {
+                "type": "mock"
+              }
+            },
+            {
+              "id": "macro-2.1-q47",
+              "number": 47,
+              "format": "assertion_reason",
+              "question": "Assertion: Imports are subtracted in the GDP expenditure identity. Reason: Imported goods may already be included in other expenditure components.",
+              "options": [
+                "Both true; reason explains assertion",
+                "Both true; reason does not explain assertion",
+                "Assertion true; reason false",
+                "Assertion false; reason true"
+              ],
+              "correctAnswer": 0,
+              "explanation": "Subtracting imports removes foreign production from expenditure totals.",
+              "source": {
+                "type": "mock"
+              }
+            },
+            {
+              "id": "macro-2.1-q48",
+              "number": 48,
+              "format": "mcq",
+              "question": "A firm has sales of 600, opening stock of 40, closing stock of 70, and intermediate consumption of 200. Gross value added is:",
+              "options": [
+                "400",
+                "370",
+                "430",
+                "470"
+              ],
+              "correctAnswer": 2,
+              "explanation": "Output = 600 + 70 − 40 = 630; GVA = 630 − 200 = 430.",
+              "source": {
+                "type": "mock"
+              }
+            },
+            {
+              "id": "macro-2.1-q49",
+              "number": 49,
+              "format": "match_list",
+              "question": "Match correctly: A. Gross to net; B. Domestic to national; C. Nominal to real; D. Market price to factor cost. I. Remove price effects; II. Add NFIA; III. Deduct NIT; IV. Deduct depreciation.",
+              "options": [
+                "A-II, B-IV, C-III, D-I",
+                "A-IV, B-II, C-I, D-III",
+                "A-I, B-III, C-II, D-IV",
+                "A-III, B-I, C-IV, D-II"
+              ],
+              "correctAnswer": 1,
+              "explanation": "Gross to net deducts depreciation; domestic to national adds NFIA; nominal to real removes price effects; market price to factor cost deducts NIT.",
+              "source": {
+                "type": "mock"
+              }
+            },
+            {
+              "id": "macro-2.1-q50",
+              "number": 50,
+              "format": "mcq",
+              "question": "If private saving equals investment and the government budget deficit is 250, what are net exports in the simplified model?",
+              "options": [
+                "250",
+                "0",
+                "500",
+                "−250"
+              ],
+              "correctAnswer": 3,
+              "explanation": "$S_P-I=BD+NX$; hence $0=250+NX$, so $NX=-250$.",
+              "source": {
+                "type": "mock"
+              }
+            }
+          ],
+          "answerVisibility": "hidden",
+          "scoring": {
+            "correct": 4,
+            "incorrect": -1,
+            "unattempted": 0
+          },
+          "suggestedMinutes": 10,
+          "maxScore": 40,
+          "allowRetake": true
+        }
+      ]
+    },
+    {
+      "id": "macro-2.1-s20",
+      "number": 20,
+      "title": "Chapter completion checklist and revision schedule",
+      "blocks": [
+        {
+          "id": "macro-2.1-s20-b01",
+          "type": "markdown",
+          "content": "Complete the checklist before moving to Unit 2.2."
+        },
+        {
+          "id": "macro-2.1-s20-b02",
+          "type": "checklist",
+          "title": "Unit 2.1 mastery tracker",
+          "items": [
+            {
+              "id": "macro-2.1-check-01",
+              "label": "Understand GDP, GNP/GNI, NDP and NNP",
+              "checked": false
+            },
+            {
+              "id": "macro-2.1-check-02",
+              "label": "Convert between market price, basic price and factor cost",
+              "checked": false
+            },
+            {
+              "id": "macro-2.1-check-03",
+              "label": "Solve national income numericals without notes",
+              "checked": false
+            },
+            {
+              "id": "macro-2.1-check-04",
+              "label": "Understand depreciation and gross versus net investment",
+              "checked": false
+            },
+            {
+              "id": "macro-2.1-check-05",
+              "label": "Master all three accounting methods",
+              "checked": false
+            },
+            {
+              "id": "macro-2.1-check-06",
+              "label": "Classify final and intermediate goods",
+              "checked": false
+            },
+            {
+              "id": "macro-2.1-check-07",
+              "label": "Calculate nominal GDP, real GDP and the deflator",
+              "checked": false
+            },
+            {
+              "id": "macro-2.1-check-08",
+              "label": "Calculate personal and disposable income",
+              "checked": false
+            },
+            {
+              "id": "macro-2.1-check-09",
+              "label": "Classify transfers, second-hand goods and financial transactions",
+              "checked": false
+            },
+            {
+              "id": "macro-2.1-check-10",
+              "label": "Understand housing and inventory investment",
+              "checked": false
+            },
+            {
+              "id": "macro-2.1-check-11",
+              "label": "Derive closed and open-economy saving identities",
+              "checked": false
+            },
+            {
+              "id": "macro-2.1-check-12",
+              "label": "Understand GDP limitations and welfare",
+              "checked": false
+            },
+            {
+              "id": "macro-2.1-check-13",
+              "label": "Complete all PYQ-based questions",
+              "checked": false
+            },
+            {
+              "id": "macro-2.1-check-14",
+              "label": "Score at least 35/40 in the final mock",
+              "checked": false
+            }
+          ]
+        },
+        {
+          "id": "macro-2.1-s20-b03",
+          "type": "markdown",
+          "content": "### Recommended revision schedule\n| Revision | Task |\n|---|---|\n| Day 1 | Study concepts and attempt topic-wise questions |\n| Day 2 | Recall formulas without notes |\n| Day 4 | Reattempt incorrect numerical questions |\n| Day 7 | Complete final mixed mock test |\n| Day 15 | Revise formula and inclusion-exclusion tables |\n| Day 30 | Attempt entire chapter test again |\n\n### Reference reading\n| Uploaded source | Relevant chapter |\n|---|---|\n| N. Gregory Mankiw, 11th ed. | Chapter 2: The Data of Macroeconomics |\n| N. Gregory Mankiw, 11th ed. | Chapter 6, Section 6-1: International Flows of Capital and Goods |\n| Dornbusch, Fischer and Startz, 11th ed. | Chapter 2, Sections 2-1 to 2-5, especially printed pp. 23–38 |\n| COQP10 Advanced Syllabus, 3rd ed. | Unit 2.1 |\n| CUET PG PYQ compilation, 2022–2026 | Section 3, Subtopic 2.1 |\n\nAll explicitly listed syllabus topics are covered. Twelve PYQ-based questions are drawn from the supplied compilation, paraphrased or adapted for revision; original NTA papers and answer keys were not independently authenticated. The remaining 38 questions are original practice, not actual PYQs. Traditional and modern accounting conventions are distinguished. This package preserves the substantive chapter content, with minor wording and layout changes for portability."
+        }
+      ]
+    }
+  ]
+}
