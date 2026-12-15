@@ -531,7 +531,7 @@ export function JsonNotesWorkspaceView() {
             Paste JSON
           </button>
 
-          <a className="ap-btn" href="/chapters">Chapter library</a>
+          <a className="ap-btn" href={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/chapters`}>Chapter library</a>
           <button
             type="button"
             onClick={handleLoadSamplePack}

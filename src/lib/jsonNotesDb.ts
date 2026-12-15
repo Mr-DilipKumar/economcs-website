@@ -10,6 +10,7 @@ import type {
 } from "@/types/jsonNote";
 import type { SimulatorId } from "@/types/syllabus";
 
+const STATIC_HOST = process.env.NEXT_PUBLIC_STATIC_HOST === "1";
 const DB_NAME = "arthaprep_json_notes_db_v1";
 const DB_VERSION = 1;
 const STORE_NOTES = "json_notes";
@@ -916,7 +917,7 @@ async function deleteLocalJsonNote(id: string): Promise<boolean> {
 
 export async function loadAllJsonNotes(): Promise<JsonNoteRecord[]> {
   const localNotes = await loadLocalJsonNotes();
-  if (typeof window === "undefined" || typeof fetch !== "function") {
+  if (STATIC_HOST || typeof window === "undefined" || typeof fetch !== "function") {
     return localNotes;
   }
 
@@ -959,7 +960,7 @@ export async function loadAllJsonNotes(): Promise<JsonNoteRecord[]> {
 export async function upsertManyJsonNotes(notes: JsonNoteRecord[]): Promise<boolean> {
   if (notes.length === 0) return true;
   const localOk = await upsertLocalManyJsonNotes(notes);
-  if (typeof window === "undefined" || typeof fetch !== "function") {
+  if (STATIC_HOST || typeof window === "undefined" || typeof fetch !== "function") {
     return localOk;
   }
   try {
@@ -980,7 +981,7 @@ export async function upsertJsonNote(note: JsonNoteRecord): Promise<boolean> {
 
 export async function deleteJsonNote(id: string): Promise<boolean> {
   const localOk = await deleteLocalJsonNote(id);
-  if (typeof window === "undefined" || typeof fetch !== "function") {
+  if (STATIC_HOST || typeof window === "undefined" || typeof fetch !== "function") {
     return localOk;
   }
   try {

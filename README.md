@@ -4,6 +4,8 @@ Economics study app for CUET PG, UGC NET, and CUET UG. The CUET PG flashcards fo
 
 Public website: [EconPrep](https://econprep.mr-shailender-mehto.chatgpt.site)
 
+GitHub Pages: [EconPrep static edition](https://mr-dilipkumar.github.io/economcs-website/). The Pages workflow builds on each push to `main`. PDF and JSON notes use browser storage there; GitHub Pages does not run the server upload API.
+
 ## Run locally
 
 Requires Node.js 22 or newer.

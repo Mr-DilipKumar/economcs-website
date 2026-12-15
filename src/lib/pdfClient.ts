@@ -12,7 +12,7 @@ export async function getPdfJs(): Promise<PdfJsModule> {
   if (cachedPdfJs) return cachedPdfJs;
 
   const pdfjs = await import("pdfjs-dist");
-  pdfjs.GlobalWorkerOptions.workerSrc = "/pdf.worker.min.mjs";
+  pdfjs.GlobalWorkerOptions.workerSrc = `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/pdf.worker.min.mjs`;
   cachedPdfJs = pdfjs;
   return pdfjs;
 }
@@ -25,10 +25,10 @@ export async function openPdfDocument(
   const data = new Uint8Array(buffer.slice(0));
   const loadingTask = pdfjs.getDocument({
     data,
-    cMapUrl: "/pdfjs/cmaps/",
+    cMapUrl: `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/pdfjs/cmaps/`,
     cMapPacked: true,
-    standardFontDataUrl: "/pdfjs/standard_fonts/",
-    wasmUrl: "/pdfjs/wasm/",
+    standardFontDataUrl: `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/pdfjs/standard_fonts/`,
+    wasmUrl: `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/pdfjs/wasm/`,
     disableWorkerRendering: true,
   });
   return loadingTask.promise;

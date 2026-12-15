@@ -10,6 +10,7 @@ import type {
   PdfUnitId,
 } from "@/types/pdfNote";
 
+const STATIC_HOST = process.env.NEXT_PUBLIC_STATIC_HOST === "1";
 const DB_NAME = "arthaprep_pdf_notes_db_v1";
 const DB_VERSION = 1;
 const STORE_META = "meta";
@@ -510,7 +511,7 @@ async function uploadPdfToServer(
 
 export async function loadAllPdfNoteMetas(): Promise<PdfNoteMeta[]> {
   const localMetas = await loadLocalPdfNoteMetas();
-  if (typeof window === "undefined" || typeof fetch !== "function") {
+  if (STATIC_HOST || typeof window === "undefined" || typeof fetch !== "function") {
     return localMetas;
   }
 
@@ -554,7 +555,7 @@ export async function loadPdfBinary(id: string): Promise<ArrayBuffer | null> {
   if (local && local.byteLength > 0) {
     return local;
   }
-  if (typeof window === "undefined" || typeof fetch !== "function") {
+  if (STATIC_HOST || typeof window === "undefined" || typeof fetch !== "function") {
     return null;
   }
   try {
@@ -579,7 +580,7 @@ export async function saveUploadedPdfNote(
   buffer: ArrayBuffer
 ): Promise<boolean> {
   const localOk = await saveLocalUploadedPdfNote(meta, buffer);
-  if (typeof window === "undefined" || typeof fetch !== "function") {
+  if (STATIC_HOST || typeof window === "undefined" || typeof fetch !== "function") {
     return localOk;
   }
   try {
@@ -592,7 +593,7 @@ export async function saveUploadedPdfNote(
 
 export async function upsertPdfNoteMeta(meta: PdfNoteMeta): Promise<boolean> {
   const localOk = await upsertLocalPdfNoteMeta(meta);
-  if (typeof window === "undefined" || typeof fetch !== "function") {
+  if (STATIC_HOST || typeof window === "undefined" || typeof fetch !== "function") {
     return localOk;
   }
   try {
@@ -617,7 +618,7 @@ export async function upsertPdfNoteMeta(meta: PdfNoteMeta): Promise<boolean> {
 
 export async function deletePdfNote(id: string): Promise<boolean> {
   const localOk = await deleteLocalPdfNote(id);
-  if (typeof window === "undefined" || typeof fetch !== "function") {
+  if (STATIC_HOST || typeof window === "undefined" || typeof fetch !== "function") {
     return localOk;
   }
   try {
