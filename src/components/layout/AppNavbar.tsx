@@ -5,8 +5,8 @@ import dynamic from "next/dynamic";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import {
-  Bookmark, BookOpen, ChartNoAxesCombined, Check, ChevronDown, FileText, Flame,
-  GraduationCap, Images, Landmark, Layers, Menu, Moon, Network, PanelLeft, Pencil,
+  Bookmark, BookOpen, ChartNoAxesCombined, Check, ChevronDown, Flame,
+  GraduationCap, Landmark, Layers, Menu, Moon, Network, PanelLeft, Pencil,
   Search, Settings2, Sun, Target, X,
 } from "lucide-react";
 import { useStudyStore } from "@/components/providers/StudyStoreProvider";
@@ -25,8 +25,6 @@ const sections = [
   { title: "Study tools", items: [
     { label: "Flashcards", href: "/flashcards", icon: Layers },
     { label: "Mind maps", href: "/mind-map", icon: Network },
-    { label: "Infographics", href: "/infographics", icon: Images },
-    { label: "Study Notes", href: "/study-notes", icon: FileText },
   ] },
   { title: "My space", items: [
     { label: "Bookmarks", href: "/bookmarks", icon: Bookmark },

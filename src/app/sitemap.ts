@@ -11,7 +11,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/cuet-ug`, lastModified: now, changeFrequency: "weekly", priority: 0.9 },
     { url: `${baseUrl}/mind-map`, lastModified: now, changeFrequency: "weekly", priority: 0.9 },
     { url: `${baseUrl}/flashcards`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
-    { url: `${baseUrl}/infographics`, lastModified: now, changeFrequency: "weekly", priority: 0.8 },
     { url: `${baseUrl}/notes`, lastModified: now, changeFrequency: "weekly", priority: 0.8 },
     { url: `${baseUrl}/json-notes`, lastModified: now, changeFrequency: "weekly", priority: 0.8 },
   ];

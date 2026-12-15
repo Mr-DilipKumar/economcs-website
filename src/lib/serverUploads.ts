@@ -1,7 +1,7 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 
-export type UploadBucket = "pdfs" | "json-notes" | "infographics";
+export type UploadBucket = "pdfs" | "json-notes";
 
 const USER_DATA_ROOT = path.resolve(process.cwd(), "user-data");
 
@@ -37,52 +37,3 @@ export async function removeFileIfExists(filePath: string): Promise<void> {
   }
 }
 
-export function decodeImageDataUrl(
-  dataUrl: string
-): { ext: string; mime: string; bytes: Buffer } | null {
-  const match = /^data:(image\/[a-zA-Z0-9.+-]+);base64,(.+)$/i.exec(dataUrl);
-  if (match) {
-    const mime = match[1].toLowerCase();
-    const ext =
-      mime === "image/png"
-        ? "png"
-        : mime === "image/jpeg" || mime === "image/jpg"
-          ? "jpg"
-          : mime === "image/webp"
-            ? "webp"
-            : mime === "image/gif"
-              ? "gif"
-              : mime === "image/svg+xml"
-                ? "svg"
-                : "png";
-    return {
-      ext,
-      mime,
-      bytes: Buffer.from(match[2], "base64"),
-    };
-  }
-
-  // Handle plain/URL-encoded data:image/svg+xml,<svg...
-  const svgUtf8 = /^data:(image\/svg\+xml)(?:;charset=[^;,]+)?,(.+)$/i.exec(
-    dataUrl
-  );
-  if (svgUtf8) {
-    const decoded = decodeURIComponent(svgUtf8[2]);
-    return {
-      ext: "svg",
-      mime: "image/svg+xml",
-      bytes: Buffer.from(decoded, "utf8"),
-    };
-  }
-
-  return null;
-}
-
-export function mimeFromImageExt(ext: string): string {
-  const low = ext.toLowerCase();
-  if (low === "jpg" || low === "jpeg") return "image/jpeg";
-  if (low === "webp") return "image/webp";
-  if (low === "gif") return "image/gif";
-  if (low === "svg") return "image/svg+xml";
-  return "image/png";
-}

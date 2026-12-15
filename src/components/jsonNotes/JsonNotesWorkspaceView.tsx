@@ -472,7 +472,7 @@ export function JsonNotesWorkspaceView() {
               Drop JSON or Markdown notes here
             </p>
             <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">
-              Supports EconPrep Study Notes, Q&amp;A Flashcard Decks, Markdown JSON, or
+              Supports structured economics notes, Q&amp;A Flashcard Decks, Markdown JSON, or
               custom structured JSON
             </p>
           </div>
