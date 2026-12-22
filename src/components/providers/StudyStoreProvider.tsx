@@ -56,6 +56,10 @@ interface StudyStoreContextValue {
     selectedIndex: number,
     isCorrect: boolean
   ) => void;
+  bulkSavePyqPracticeAnswers: (
+    entries: Array<{ questionId: string; selectedIndex: number; isCorrect: boolean }>
+  ) => void;
+  clearBankPracticeAnswers: (bank: "pyq" | "ugc" | "cuetUg") => void;
   saveUgcPracticeAnswer: (
     questionId: string,
     selectedIndex: number,
@@ -388,6 +392,60 @@ export function StudyStoreProvider({
     [updateState]
   );
 
+  const bulkSavePyqPracticeAnswers = useCallback(
+    (
+      entries: Array<{
+        questionId: string;
+        selectedIndex: number;
+        isCorrect: boolean;
+      }>
+    ) => {
+      if (entries.length === 0) return;
+      updateState((prev) => {
+        const now = new Date().toISOString();
+        let changed = false;
+        const nextAnswers = { ...prev.pyqPracticeAnswers };
+        for (const entry of entries) {
+          const existing = nextAnswers[entry.questionId];
+          if (
+            !existing ||
+            existing.selectedIndex !== entry.selectedIndex ||
+            existing.isCorrect !== entry.isCorrect
+          ) {
+            nextAnswers[entry.questionId] = {
+              selectedIndex: entry.selectedIndex,
+              isCorrect: entry.isCorrect,
+              updatedAt: now,
+            };
+            changed = true;
+          }
+        }
+        if (!changed) return prev;
+        return {
+          ...prev,
+          pyqPracticeAnswers: nextAnswers,
+          studyActivityDates: touchActivityDate(prev.studyActivityDates),
+        };
+      });
+    },
+    [updateState]
+  );
+
+  const clearBankPracticeAnswers = useCallback(
+    (bank: "pyq" | "ugc" | "cuetUg") => {
+      updateState((prev) => {
+        if (bank === "pyq") {
+          return { ...prev, pyqPracticeAnswers: {} };
+        }
+        if (bank === "ugc") {
+          return { ...prev, ugcPracticeAnswers: {} };
+        }
+        return { ...prev, cuetUgPracticeAnswers: {} };
+      });
+    },
+    [updateState]
+  );
+
   const saveUgcPracticeAnswer = useCallback(
     (questionId: string, selectedIndex: number, isCorrect: boolean) => {
       updateState((prev) => ({
@@ -619,6 +677,8 @@ export function StudyStoreProvider({
       setFlashcardStatus,
       resetFlashcards,
       savePyqPracticeAnswer,
+      bulkSavePyqPracticeAnswers,
+      clearBankPracticeAnswers,
       saveUgcPracticeAnswer,
       toggleUgcBookmark,
       saveCuetUgPracticeAnswer,
@@ -656,6 +716,8 @@ export function StudyStoreProvider({
       setFlashcardStatus,
       resetFlashcards,
       savePyqPracticeAnswer,
+      bulkSavePyqPracticeAnswers,
+      clearBankPracticeAnswers,
       saveUgcPracticeAnswer,
       toggleUgcBookmark,
       saveCuetUgPracticeAnswer,

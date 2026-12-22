@@ -1,7 +1,7 @@
 "use client";
 
 import { QuestionFilters } from "@/components/layout/QuestionFilters";
-import { sampleQuestions } from "@/lib/sprint";
+import { excludeAnsweredQuestions, sampleQuestions, shouldShowInDrillList } from "@/lib/sprint";
 
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import { useSearchParams } from "next/navigation";
@@ -55,7 +55,7 @@ const PAGE_SIZE = 20;
 
 export function CUETUGView() {
   const searchParams = useSearchParams();
-  const { state, saveCuetUgPracticeAnswer } = useStudyStore();
+  const { state, saveCuetUgPracticeAnswer, clearBankPracticeAnswers } = useStudyStore();
 
   const [mode, setMode] = useState<CuetUgTabMode>("drill");
 
@@ -66,11 +66,12 @@ export function CUETUGView() {
   const [subtopicFilter, setSubtopicFilter] = useState<string>("all");
   const [paperFilter, setPaperFilter] = useState<string>("all");
   const [formatFilter, setFormatFilter] = useState<"all" | CUETUGFormat>("all");
-  const [statusFilter, setStatusFilter] = useState<DrillStatusFilter>("all");
+  const [statusFilter, setStatusFilter] = useState<DrillStatusFilter>("unattempted");
   const [focusedQuestionId, setFocusedQuestionId] = useState<string | null>(
     null
   );
   const [showAllAnswers, setShowAllAnswers] = useState(false);
+  const [sessionAnsweredIds, setSessionAnsweredIds] = useState<Set<string>>(() => new Set());
   const [page, setPage] = useState(1);
 
   // Quick Timed Sprint state
@@ -80,6 +81,7 @@ export function CUETUGView() {
   >("all");
   const [sprintPaper, setSprintPaper] = useState<string>("all");
   const [sprintCount, setSprintCount] = useState<10 | 20 | 30>(20);
+  const [sprintSkipAnswered, setSprintSkipAnswered] = useState<boolean>(true);
   const [sprintTimed, setSprintTimed] = useState<boolean>(true);
   const [sprintQuestions, setSprintQuestions] = useState<
     CUETUGQuestion[] | null
@@ -95,7 +97,7 @@ export function CUETUGView() {
 
   // Sync URL query params (?qId=..., ?year=..., ?unit=..., ?paper=..., ?subtopic=...)
   useEffect(() => {
-    clearFilters();
+    clearFilters("unattempted");
     setMode("drill");
     const qIdParam = searchParams.get("qId");
     const yearParam = searchParams.get("year");
@@ -240,20 +242,18 @@ export function CUETUGView() {
     return CUET_UG_PAPERS.filter((p) => p.year === sprintYear);
   }, [sprintYear]);
 
-  const sprintPool = useMemo(() => {
+  const { sprintPool, sprintSkippedCount } = useMemo(() => {
     let pool = [...CUET_UG_PYQS];
     if (sprintYear !== "all") {
       pool = pool.filter((q) => q.year === sprintYear);
     }
     if (sprintPaper !== "all") {
-      const byPaper = pool.filter((q) => q.paperId === sprintPaper);
-      pool = byPaper;
+      pool = pool.filter((q) => q.paperId === sprintPaper);
     }
     if (sprintScope === "unattempted") {
-      const un = pool.filter((q) => !state.cuetUgPracticeAnswers[q.id]);
-      pool = un;
+      pool = pool.filter((q) => !state.cuetUgPracticeAnswers[q.id]);
     } else if (sprintScope === "wrong") {
-      const wr = pool.filter((q) => {
+      pool = pool.filter((q) => {
         const a = state.cuetUgPracticeAnswers[q.id];
         return (
           Boolean(a) &&
@@ -261,13 +261,19 @@ export function CUETUGView() {
           a.selectedIndex !== q.correctIndex
         );
       });
-      pool = wr;
     } else if (sprintScope !== "all") {
       pool = pool.filter((q) => q.unitId === sprintScope);
     }
 
-    return pool;
-  }, [sprintYear, sprintScope, sprintPaper, state.cuetUgPracticeAnswers]);
+    const effectiveSkip =
+      sprintSkipAnswered && sprintScope !== "wrong" && sprintScope !== "unattempted";
+    const { eligible, skippedCount } = excludeAnsweredQuestions(
+      pool,
+      state.cuetUgPracticeAnswers,
+      effectiveSkip
+    );
+    return { sprintPool: eligible, sprintSkippedCount: skippedCount };
+  }, [sprintYear, sprintScope, sprintPaper, sprintSkipAnswered, state.cuetUgPracticeAnswers]);
   const sprintSize = Math.min(sprintCount, sprintPool.length);
 
   const startSprint = () => {
@@ -299,7 +305,9 @@ export function CUETUGView() {
 
       const practice = state.cuetUgPracticeAnswers[item.id];
       const hasKey = typeof item.correctIndex === "number";
-      if (statusFilter === "unattempted" && practice) return false;
+      if (!shouldShowInDrillList(item.id, statusFilter, state.cuetUgPracticeAnswers, sessionAnsweredIds)) {
+        return false;
+      }
       if (statusFilter === "practiced" && !practice) return false;
       if (
         statusFilter === "wrong" &&
@@ -337,6 +345,7 @@ export function CUETUGView() {
     formatFilter,
     statusFilter,
     state.cuetUgPracticeAnswers,
+    sessionAnsweredIds,
     state.bookmarkedCuetUgIds,
   ]);
 
@@ -350,15 +359,16 @@ export function CUETUGView() {
     safePage * PAGE_SIZE
   );
 
-  const clearFilters = () => {
+  const clearFilters = (nextStatus: DrillStatusFilter = "all") => {
     setSearchQuery("");
     setYearFilter("all");
     setUnitFilter("all");
     setSubtopicFilter("all");
     setPaperFilter("all");
     setFormatFilter("all");
-    setStatusFilter("all");
+    setStatusFilter(nextStatus);
     setFocusedQuestionId(null);
+    setSessionAnsweredIds(new Set());
     setPage(1);
   };
 
@@ -374,6 +384,7 @@ export function CUETUGView() {
         <p>{CUET_UG_PYQS.length.toLocaleString("en-IN")} questions across {CUET_UG_PAPERS.length} papers · {yearRangeLabel} · COQP10 syllabus</p>
         <div className="bank-stats">
           <span>{overallStats.attempted} practiced</span>
+          <span>{Math.max(0, CUET_UG_PYQS.length - overallStats.attempted)} left</span>
           <span>{overallStats.keyedAttempted ? overallStats.accuracyPct + "%" : "—"} accuracy</span>
           <span>{overallStats.bookmarkedCount} saved</span>
         </div>
@@ -645,7 +656,7 @@ export function CUETUGView() {
 
                 <button
                   type="button"
-                  onClick={clearFilters}
+                  onClick={() => clearFilters("all")}
                   className="inline-flex items-center gap-1 rounded-lg px-2.5 py-1 text-xs font-medium text-slate-500 hover:text-orange-600 dark:text-slate-400"
                 >
                   <Filter className="h-3 w-3" />
@@ -660,14 +671,63 @@ export function CUETUGView() {
           </div>
 
           </QuestionFilters>
+          <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-zinc-200/80 bg-zinc-50/80 px-3.5 py-2 text-xs text-slate-600 dark:border-slate-800 dark:bg-slate-900/60 dark:text-slate-300">
+            <span>
+              {statusFilter === "unattempted"
+                ? `Hiding ${Math.max(0, overallStats.attempted - sessionAnsweredIds.size)} already answered · ${Math.max(0, CUET_UG_PYQS.length - overallStats.attempted)} unanswered left`
+                : `Showing ${filteredQuestions.length} questions (${overallStats.attempted} answered total)`}
+            </span>
+            <div className="flex flex-wrap items-center gap-2">
+              {statusFilter === "unattempted" && sessionAnsweredIds.size > 0 && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    setSessionAnsweredIds(new Set());
+                    setPage(1);
+                  }}
+                  className="rounded-md bg-orange-600 px-2 py-0.5 font-semibold text-white hover:bg-orange-700"
+                >
+                  Hide {sessionAnsweredIds.size} answered
+                </button>
+              )}
+              <button
+                type="button"
+                onClick={() => {
+                  setStatusFilter((cur) => (cur === "unattempted" ? "all" : "unattempted"));
+                  setSessionAnsweredIds(new Set());
+                  setPage(1);
+                }}
+                className="font-semibold text-orange-600 hover:underline dark:text-orange-400"
+              >
+                {statusFilter === "unattempted" ? "Show answered" : "Hide answered"}
+              </button>
+              {overallStats.attempted > 0 && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    if (window.confirm("Reset all practiced answers for CUET UG PYQs so every question shows up as new?")) {
+                      clearBankPracticeAnswers("cuetUg");
+                      setSessionAnsweredIds(new Set());
+                      setPage(1);
+                    }
+                  }}
+                  className="font-medium text-slate-500 hover:text-rose-600 dark:text-slate-400 dark:hover:text-rose-400"
+                >
+                  Reset progress
+                </button>
+              )}
+            </div>
+          </div>
           {paginatedQuestions.length === 0 ? (
             <div className="rounded-2xl border border-dashed border-zinc-300 bg-white p-10 text-center dark:border-slate-700 dark:bg-slate-900/50">
               <p className="text-sm font-semibold text-slate-800 dark:text-slate-200">
-                No CUET UG questions match your selected filters.
+                {statusFilter === "unattempted"
+                  ? "You have answered every matching CUET UG question in this view."
+                  : "No CUET UG questions match your selected filters."}
               </p>
               <button
                 type="button"
-                onClick={clearFilters}
+                onClick={() => clearFilters("all")}
                 className="mt-3 rounded-xl bg-orange-600 px-4 py-2 text-xs font-semibold text-white hover:bg-orange-700"
               >
                 Show All {CUET_UG_PYQS.length} Questions
@@ -690,6 +750,12 @@ export function CUETUGView() {
                         typeof q.correctIndex === "number"
                           ? optIdx === q.correctIndex
                           : false;
+                      setSessionAnsweredIds((prev) => {
+                        if (prev.has(q.id)) return prev;
+                        const next = new Set(prev);
+                        next.add(q.id);
+                        return next;
+                      });
                       saveCuetUgPracticeAnswer(q.id, optIdx, isCorrect);
                     }}
                     revealAnswer={isRevealed || showAllAnswers}
@@ -719,6 +785,7 @@ export function CUETUGView() {
                     value={safePage}
                     onChange={(e) => {
                       setPage(Number(e.target.value));
+                      setSessionAnsweredIds(new Set());
                       window.scrollTo({ top: 0, behavior: "smooth" });
                     }}
                     aria-label="Jump to page"
@@ -740,6 +807,7 @@ export function CUETUGView() {
                   disabled={safePage <= 1}
                   onClick={() => {
                     setPage((p) => Math.max(1, p - 1));
+                    setSessionAnsweredIds(new Set());
                     window.scrollTo({ top: 0, behavior: "smooth" });
                   }}
                   className="rounded-lg border border-zinc-200 px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-zinc-50 disabled:opacity-40 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
@@ -751,6 +819,7 @@ export function CUETUGView() {
                   disabled={safePage >= totalPages}
                   onClick={() => {
                     setPage((p) => Math.min(totalPages, p + 1));
+                    setSessionAnsweredIds(new Set());
                     window.scrollTo({ top: 0, behavior: "smooth" });
                   }}
                   className="rounded-lg border border-zinc-200 px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-zinc-50 disabled:opacity-40 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
@@ -908,10 +977,45 @@ export function CUETUGView() {
                 </div>
               </div>
 
-              {sprintSize < sprintCount && <p className="mt-3 text-sm text-[var(--copy)]" role="status">
-                {sprintSize ? "Only " + sprintSize + " matching questions available. The sprint will use all of them." : "No matching questions. Try a different subject or filter."}
-              </p>}
-              <div className="mt-5 flex justify-end">
+              {(sprintSize < sprintCount || sprintSkippedCount > 0) && (
+                <p className="mt-3 text-sm text-[var(--copy)]" role="status">
+                  {sprintSize === 0 && sprintSkippedCount > 0 ? (
+                    <>
+                      All {sprintSkippedCount} matching questions are already answered.{" "}
+                      <button
+                        type="button"
+                        onClick={() => setSprintSkipAnswered(false)}
+                        className="font-semibold text-orange-600 underline dark:text-orange-400"
+                      >
+                        Include answered to review
+                      </button>
+                    </>
+                  ) : sprintSize ? (
+                    <>
+                      {sprintSkippedCount > 0 ? `Skipping ${sprintSkippedCount} already-answered. ` : ""}
+                      {sprintSize < sprintCount ? `Only ${sprintSize} fresh questions available; sprint will use all of them.` : ""}
+                    </>
+                  ) : (
+                    "No matching questions. Try a different subject or filter."
+                  )}
+                </p>
+              )}
+              <div className="mt-5 flex flex-wrap items-center justify-between gap-3">
+                {sprintScope !== "wrong" && sprintScope !== "unattempted" ? (
+                  <button
+                    type="button"
+                    onClick={() => setSprintSkipAnswered((v) => !v)}
+                    className={`rounded-xl border px-3 py-2 text-xs font-semibold transition ${
+                      sprintSkipAnswered
+                        ? "border-emerald-300 bg-emerald-50 text-emerald-800 dark:border-emerald-800 dark:bg-emerald-950/50 dark:text-emerald-300"
+                        : "border-zinc-200 bg-white text-slate-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300"
+                    }`}
+                  >
+                    {sprintSkipAnswered ? "Skip answered: ON" : "Skip answered: OFF"}
+                  </button>
+                ) : (
+                  <span />
+                )}
                 <button
                   type="button"
                   onClick={startSprint}
@@ -1151,7 +1255,7 @@ export function CUETUGView() {
                       <button
                         type="button"
                         onClick={() => {
-                          clearFilters();
+                          clearFilters("unattempted");
                           setYearFilter(yr);
                           setMode("drill");
                         }}
@@ -1202,7 +1306,7 @@ export function CUETUGView() {
                       <button
                         type="button"
                         onClick={() => {
-                          clearFilters();
+                          clearFilters("unattempted");
                           setYearFilter(paper.year);
                           setPaperFilter(paper.id);
                           setMode("drill");
@@ -1288,7 +1392,7 @@ export function CUETUGView() {
                           <button
                             type="button"
                             onClick={() => {
-                              clearFilters();
+                              clearFilters("unattempted");
                               setUnitFilter(unit.id);
                               setMode("drill");
                             }}
@@ -1309,7 +1413,7 @@ export function CUETUGView() {
                               key={st.code}
                               type="button"
                               onClick={() => {
-                                clearFilters();
+                                clearFilters("unattempted");
                                 setUnitFilter(unit.id);
                                 setSubtopicFilter(st.code);
                                 setMode("drill");

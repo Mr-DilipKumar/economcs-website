@@ -4,7 +4,7 @@ import {
   DEFAULT_STUDY_STATE, computeStudyStreaks, exportProgressJson,
   parseImportedProgressJson, sanitizeStudyState, touchActivityDate,
 } from "../src/lib/storage.ts";
-import { sampleQuestions } from "../src/lib/sprint.ts";
+import { excludeAnsweredQuestions, sampleQuestions, shouldShowInDrillList } from "../src/lib/sprint.ts";
 
 test("a backup preserves settings, practice and a partially completed mock", () => {
   const state = structuredClone(DEFAULT_STUDY_STATE);
@@ -51,4 +51,28 @@ test("a sprint draws distinct questions only from its matching pool", () => {
   const pair = sampleQuestions(pool, 2);
   assert.equal(new Set(pair).size, 2);
   assert.ok(pair.every(item => pool.includes(item)));
+});
+
+test("excludeAnsweredQuestions skips already-answered items only when enabled", () => {
+  const pool = [{ id: "q1" }, { id: "q2" }, { id: "q3" }];
+  const answered = { q2: { selectedIndex: 1, isCorrect: true } };
+
+  const skipped = excludeAnsweredQuestions(pool, answered, true);
+  assert.deepEqual(skipped.eligible.map((q) => q.id), ["q1", "q3"]);
+  assert.equal(skipped.skippedCount, 1);
+
+  const included = excludeAnsweredQuestions(pool, answered, false);
+  assert.deepEqual(included.eligible.map((q) => q.id), ["q1", "q2", "q3"]);
+  assert.equal(included.skippedCount, 0);
+});
+
+test("shouldShowInDrillList hides previously answered questions while keeping current session answers readable", () => {
+  const answered = { q1: true, q2: true };
+  const sessionIds = new Set(["q2"]);
+
+  assert.equal(shouldShowInDrillList("q1", "unattempted", answered, sessionIds), false);
+  assert.equal(shouldShowInDrillList("q2", "unattempted", answered, sessionIds), true);
+  assert.equal(shouldShowInDrillList("q3", "unattempted", answered, sessionIds), true);
+  assert.equal(shouldShowInDrillList("q1", "all", answered, sessionIds), true);
+  assert.equal(shouldShowInDrillList("q1", "wrong", answered, sessionIds), true);
 });

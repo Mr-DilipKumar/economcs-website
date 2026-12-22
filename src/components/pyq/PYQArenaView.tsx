@@ -1,7 +1,7 @@
 "use client";
 
 import { QuestionFilters } from "@/components/layout/QuestionFilters";
-import { sampleQuestions } from "@/lib/sprint";
+import { excludeAnsweredQuestions, sampleQuestions, shouldShowInDrillList } from "@/lib/sprint";
 
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import { useSearchParams } from "next/navigation";
@@ -54,6 +54,8 @@ export function PYQArenaView() {
     state,
     hydrated,
     savePyqPracticeAnswer,
+    bulkSavePyqPracticeAnswers,
+    clearBankPracticeAnswers,
     upsertMistakeEntry,
     bulkAddMistakes,
     removeMistakeEntry,
@@ -70,17 +72,19 @@ export function PYQArenaView() {
   const [topicFilter, setTopicFilter] = useState<string>("all");
   const [paperFilter, setPaperFilter] = useState<"all" | PYQPaperId>("all");
   const [formatFilter, setFormatFilter] = useState<"all" | PYQFormat>("all");
-  const [statusFilter, setStatusFilter] = useState<DrillStatusFilter>("all");
+  const [statusFilter, setStatusFilter] = useState<DrillStatusFilter>("unattempted");
   const [highYieldOnly, setHighYieldOnly] = useState(false);
   const [clusterIdFilter, setClusterIdFilter] = useState<string | null>(null);
   const [focusedPyqId, setFocusedPyqId] = useState<string | null>(null);
   const [showAllDrillAnswers, setShowAllDrillAnswers] = useState(false);
+  const [sessionAnsweredIds, setSessionAnsweredIds] = useState<Set<string>>(() => new Set());
   const [page, setPage] = useState(1);
 
   // Quick Custom Sprint / Mini-Mock state
   const [sprintScope, setSprintScope] = useState<"all" | "high-yield" | "unattempted" | "wrong" | UnitId>("all");
   const [sprintCount, setSprintCount] = useState<10 | 15 | 25>(15);
   const [sprintFormat, setSprintFormat] = useState<"all" | PYQFormat>("all");
+  const [sprintSkipAnswered, setSprintSkipAnswered] = useState<boolean>(true);
   const [sprintTimed, setSprintTimed] = useState<boolean>(true);
   const [sprintQuestions, setSprintQuestions] = useState<PYQQuestion[] | null>(null);
   const [sprintAnswers, setSprintAnswers] = useState<Record<string, number>>({});
@@ -161,28 +165,58 @@ export function PYQArenaView() {
     }
   }, [sprintQuestions, sprintTimed, sprintSubmitted, sprintSecondsLeft]);
 
-  const sprintPool = useMemo(() => {
+  // One-time backfill: ensure questions answered in previously submitted full mocks
+  // are counted in pyqPracticeAnswers so they don't keep repeating as unattempted.
+  const backfilledMocksRef = useRef(false);
+  useEffect(() => {
+    if (!hydrated || backfilledMocksRef.current) return;
+    backfilledMocksRef.current = true;
+    const toSync: Array<{ questionId: string; selectedIndex: number; isCorrect: boolean }> = [];
+    for (const attempt of Object.values(state.pyqMockAttempts)) {
+      if (!attempt.submitted) continue;
+      for (const [qId, selectedIndex] of Object.entries(attempt.answers)) {
+        if (state.pyqPracticeAnswers[qId]) continue;
+        const q = PYQ_BY_ID[qId];
+        if (!q) continue;
+        const isDropped = Boolean(q.dropped || q.correctIndex === null);
+        toSync.push({
+          questionId: qId,
+          selectedIndex,
+          isCorrect: !isDropped && selectedIndex === q.correctIndex,
+        });
+      }
+    }
+    if (toSync.length > 0) {
+      bulkSavePyqPracticeAnswers(toSync);
+    }
+  }, [hydrated, state.pyqMockAttempts, state.pyqPracticeAnswers, bulkSavePyqPracticeAnswers]);
+
+  const { sprintPool, sprintSkippedCount } = useMemo(() => {
     let pool = ALL_PYQS.filter((q) => !q.dropped && q.correctIndex !== null);
     if (sprintScope === "high-yield") {
       pool = pool.filter((q) => q.highYield);
     } else if (sprintScope === "unattempted") {
-      const un = pool.filter((q) => !state.pyqPracticeAnswers[q.id]);
-      pool = un;
+      pool = pool.filter((q) => !state.pyqPracticeAnswers[q.id]);
     } else if (sprintScope === "wrong") {
-      const wr = pool.filter((q) => {
+      pool = pool.filter((q) => {
         const a = state.pyqPracticeAnswers[q.id];
         return Boolean(a && !a.isCorrect);
       });
-      pool = wr;
     } else if (sprintScope !== "all") {
       pool = pool.filter((q) => q.unitId === sprintScope);
     }
     if (sprintFormat !== "all") {
-      const byFmt = pool.filter((q) => q.format === sprintFormat);
-      pool = byFmt;
+      pool = pool.filter((q) => q.format === sprintFormat);
     }
-    return pool;
-  }, [sprintScope, sprintFormat, state.pyqPracticeAnswers]);
+    const effectiveSkip =
+      sprintSkipAnswered && sprintScope !== "wrong" && sprintScope !== "unattempted";
+    const { eligible, skippedCount } = excludeAnsweredQuestions(
+      pool,
+      state.pyqPracticeAnswers,
+      effectiveSkip
+    );
+    return { sprintPool: eligible, sprintSkippedCount: skippedCount };
+  }, [sprintScope, sprintFormat, sprintSkipAnswered, state.pyqPracticeAnswers]);
   const sprintSize = Math.min(sprintCount, sprintPool.length);
 
   const startQuickSprint = () => {
@@ -213,7 +247,7 @@ export function PYQArenaView() {
     const practiceId = searchParams.get("practice") as PYQPaperId | null;
     setActiveMockPaperId(null);
     setActiveTab("mocks");
-    clearDrillFilters();
+    clearDrillFilters("unattempted");
     setShowAllDrillAnswers(false);
     const paperParam = searchParams.get("paper") as PYQPaperId | null;
     const unitParam = searchParams.get("unit") as UnitId | null;
@@ -296,7 +330,9 @@ export function PYQArenaView() {
       if (highYieldOnly && !item.highYield) return false;
 
       const practice = state.pyqPracticeAnswers[item.id];
-      if (statusFilter === "unattempted" && practice) return false;
+      if (!shouldShowInDrillList(item.id, statusFilter, state.pyqPracticeAnswers, sessionAnsweredIds)) {
+        return false;
+      }
       if (statusFilter === "wrong" && (!practice || practice.isCorrect)) return false;
       if (
         statusFilter === "bookmarked" &&
@@ -327,6 +363,7 @@ export function PYQArenaView() {
     statusFilter,
     searchQuery,
     state.pyqPracticeAnswers,
+    sessionAnsweredIds,
     state.bookmarkedPyqIds,
   ]);
 
@@ -374,16 +411,17 @@ export function PYQArenaView() {
     return counts;
   }, [state.mistakeNotebook]);
 
-  const clearDrillFilters = () => {
+  const clearDrillFilters = (nextStatus: DrillStatusFilter = "all") => {
     setSearchQuery("");
     setUnitFilter("all");
     setTopicFilter("all");
     setPaperFilter("all");
     setFormatFilter("all");
-    setStatusFilter("all");
+    setStatusFilter(nextStatus);
     setHighYieldOnly(false);
     setClusterIdFilter(null);
     setFocusedPyqId(null);
+    setSessionAnsweredIds(new Set());
     setPage(1);
   };
 
@@ -692,7 +730,7 @@ export function PYQArenaView() {
 
                 <button
                   type="button"
-                  onClick={clearDrillFilters}
+                  onClick={() => clearDrillFilters("all")}
                   className="inline-flex items-center gap-1 rounded-lg px-2.5 py-1 text-xs font-medium text-slate-500 hover:text-indigo-600 dark:text-slate-400"
                 >
                   <Filter className="h-3 w-3" />
@@ -707,14 +745,65 @@ export function PYQArenaView() {
           </div>
 
           </QuestionFilters>
+          {hydrated && (
+            <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-zinc-200/80 bg-zinc-50/80 px-3.5 py-2 text-xs text-slate-600 dark:border-slate-800 dark:bg-slate-900/60 dark:text-slate-300">
+              <span>
+                {statusFilter === "unattempted"
+                  ? `Hiding ${Object.keys(state.pyqPracticeAnswers).filter((id) => !sessionAnsweredIds.has(id) && Boolean(PYQ_BY_ID[id])).length} already answered · ${ALL_PYQS.length - Object.keys(state.pyqPracticeAnswers).filter((id) => Boolean(PYQ_BY_ID[id])).length} unanswered left`
+                  : `Showing ${filteredDrillQuestions.length} questions (${Object.keys(state.pyqPracticeAnswers).filter((id) => Boolean(PYQ_BY_ID[id])).length} answered total)`}
+              </span>
+              <div className="flex flex-wrap items-center gap-2">
+                {statusFilter === "unattempted" && sessionAnsweredIds.size > 0 && (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setSessionAnsweredIds(new Set());
+                      setPage(1);
+                    }}
+                    className="rounded-md bg-teal-600 px-2 py-0.5 font-semibold text-white hover:bg-teal-700"
+                  >
+                    Hide {sessionAnsweredIds.size} answered
+                  </button>
+                )}
+                <button
+                  type="button"
+                  onClick={() => {
+                    setStatusFilter((cur) => (cur === "unattempted" ? "all" : "unattempted"));
+                    setSessionAnsweredIds(new Set());
+                    setPage(1);
+                  }}
+                  className="font-semibold text-indigo-600 hover:underline dark:text-indigo-400"
+                >
+                  {statusFilter === "unattempted" ? "Show answered" : "Hide answered"}
+                </button>
+                {Object.keys(state.pyqPracticeAnswers).length > 0 && (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      if (window.confirm("Reset all practiced answers for CUET PG PYQs so every question shows up as new?")) {
+                        clearBankPracticeAnswers("pyq");
+                        setSessionAnsweredIds(new Set());
+                        setPage(1);
+                      }
+                    }}
+                    className="font-medium text-slate-500 hover:text-rose-600 dark:text-slate-400 dark:hover:text-rose-400"
+                  >
+                    Reset progress
+                  </button>
+                )}
+              </div>
+            </div>
+          )}
           {paginatedQuestions.length === 0 ? (
             <div className="rounded-2xl border border-dashed border-zinc-300 bg-white p-10 text-center dark:border-slate-700 dark:bg-slate-900/50">
               <p className="text-sm font-semibold text-slate-800 dark:text-slate-200">
-                No PYQs match the selected filters.
+                {statusFilter === "unattempted"
+                  ? "You have answered every matching PYQ in this view."
+                  : "No PYQs match the selected filters."}
               </p>
               <button
                 type="button"
-                onClick={clearDrillFilters}
+                onClick={() => clearDrillFilters("all")}
                 className="mt-3 rounded-xl bg-indigo-600 px-4 py-2 text-xs font-semibold text-white hover:bg-indigo-700"
               >
                 Show All {ALL_PYQS.length} PYQs
@@ -734,6 +823,12 @@ export function PYQArenaView() {
                     onSelectOption={(optIdx) => {
                       const isDropped = Boolean(q.dropped || q.correctIndex === null);
                       const isCorrect = !isDropped && optIdx === q.correctIndex;
+                      setSessionAnsweredIds((prev) => {
+                        if (prev.has(q.id)) return prev;
+                        const next = new Set(prev);
+                        next.add(q.id);
+                        return next;
+                      });
                       savePyqPracticeAnswer(q.id, optIdx, isCorrect);
                     }}
                     revealAnswer={isRevealed || showAllDrillAnswers}
@@ -757,6 +852,7 @@ export function PYQArenaView() {
                     value={safePage}
                     onChange={(e) => {
                       setPage(Number(e.target.value));
+                      setSessionAnsweredIds(new Set());
                       window.scrollTo({ top: 0, behavior: "smooth" });
                     }}
                     aria-label="Jump to page"
@@ -776,6 +872,7 @@ export function PYQArenaView() {
                   disabled={safePage <= 1}
                   onClick={() => {
                     setPage((p) => Math.max(1, p - 1));
+                    setSessionAnsweredIds(new Set());
                     window.scrollTo({ top: 0, behavior: "smooth" });
                   }}
                   className="rounded-lg border border-zinc-200 px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-zinc-50 disabled:opacity-40 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
@@ -787,6 +884,7 @@ export function PYQArenaView() {
                   disabled={safePage >= totalPages}
                   onClick={() => {
                     setPage((p) => Math.min(totalPages, p + 1));
+                    setSessionAnsweredIds(new Set());
                     window.scrollTo({ top: 0, behavior: "smooth" });
                   }}
                   className="rounded-lg bg-indigo-600 px-3 py-1.5 text-xs font-semibold text-white hover:bg-indigo-700 disabled:opacity-40"
@@ -861,6 +959,20 @@ export function PYQArenaView() {
                   ))}
                 </select>
 
+                {sprintScope !== "wrong" && sprintScope !== "unattempted" && (
+                  <button
+                    type="button"
+                    onClick={() => setSprintSkipAnswered((v) => !v)}
+                    className={`rounded-xl border px-3 py-2 text-xs font-semibold transition ${
+                      sprintSkipAnswered
+                        ? "border-emerald-300 bg-emerald-50 text-emerald-800 dark:border-emerald-800 dark:bg-emerald-950/50 dark:text-emerald-300"
+                        : "border-zinc-200 bg-white text-slate-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300"
+                    }`}
+                  >
+                    {sprintSkipAnswered ? "Skip answered: ON" : "Skip answered: OFF"}
+                  </button>
+                )}
+
                 <button
                   type="button"
                   onClick={() => setSprintTimed((t) => !t)}
@@ -883,9 +995,29 @@ export function PYQArenaView() {
                   {sprintSubmitted ? "New sprint" : sprintQuestions ? "In progress" : "Start sprint"} · {sprintQuestions && !sprintSubmitted ? sprintQuestions.length : sprintSize} Q
                 </button>
               </fieldset>
-              {(!sprintQuestions || sprintSubmitted) && sprintSize < sprintCount && <p className="mt-3 text-sm text-[var(--copy)]" role="status">
-                {sprintSize ? "Only " + sprintSize + " questions match. The sprint will use every match." : "No matching questions. Try a different subject or filter."}
-              </p>}
+              {(!sprintQuestions || sprintSubmitted) && (sprintSize < sprintCount || sprintSkippedCount > 0) && (
+                <p className="mt-3 text-sm text-[var(--copy)]" role="status">
+                  {sprintSize === 0 && sprintSkippedCount > 0 ? (
+                    <>
+                      All {sprintSkippedCount} matching questions are already answered.{" "}
+                      <button
+                        type="button"
+                        onClick={() => setSprintSkipAnswered(false)}
+                        className="font-semibold text-indigo-600 underline dark:text-indigo-400"
+                      >
+                        Include answered to review
+                      </button>
+                    </>
+                  ) : sprintSize ? (
+                    <>
+                      {sprintSkippedCount > 0 ? `Skipping ${sprintSkippedCount} already-answered. ` : ""}
+                      {sprintSize < sprintCount ? `Only ${sprintSize} fresh questions match; sprint will use every match.` : ""}
+                    </>
+                  ) : (
+                    "No matching questions. Try a different subject or filter."
+                  )}
+                </p>
+              )}
             </div>
 
             {hydrated && state.sprintHistory.length > 0 && (

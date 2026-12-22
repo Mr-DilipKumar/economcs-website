@@ -1,7 +1,7 @@
 "use client";
 
 import { QuestionFilters } from "@/components/layout/QuestionFilters";
-import { sampleQuestions } from "@/lib/sprint";
+import { excludeAnsweredQuestions, sampleQuestions, shouldShowInDrillList } from "@/lib/sprint";
 
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import { useSearchParams } from "next/navigation";
@@ -41,7 +41,7 @@ const PAGE_SIZE = 20;
 
 export function UGCNETView() {
   const searchParams = useSearchParams();
-  const { state, saveUgcPracticeAnswer } = useStudyStore();
+  const { state, saveUgcPracticeAnswer, clearBankPracticeAnswers } = useStudyStore();
 
   const [mode, setMode] = useState<UgcTabMode>("drill");
 
@@ -51,15 +51,17 @@ export function UGCNETView() {
   const [subtopicFilter, setSubtopicFilter] = useState<string>("all");
   const [paperFilter, setPaperFilter] = useState<string>("all");
   const [formatFilter, setFormatFilter] = useState<"all" | UGCNETFormat>("all");
-  const [statusFilter, setStatusFilter] = useState<DrillStatusFilter>("all");
+  const [statusFilter, setStatusFilter] = useState<DrillStatusFilter>("unattempted");
   const [focusedUgcId, setFocusedUgcId] = useState<string | null>(null);
   const [showAllAnswers, setShowAllAnswers] = useState(false);
+  const [sessionAnsweredIds, setSessionAnsweredIds] = useState<Set<string>>(() => new Set());
   const [page, setPage] = useState(1);
 
   // Quick Timed Sprint state
   const [sprintScope, setSprintScope] = useState<"all" | "unattempted" | "wrong" | UnitId>("all");
   const [sprintPaper, setSprintPaper] = useState<string>("all");
   const [sprintCount, setSprintCount] = useState<10 | 20 | 30>(20);
+  const [sprintSkipAnswered, setSprintSkipAnswered] = useState<boolean>(true);
   const [sprintTimed, setSprintTimed] = useState<boolean>(true);
   const [sprintQuestions, setSprintQuestions] = useState<UGCNETQuestion[] | null>(null);
   const [sprintAnswers, setSprintAnswers] = useState<Record<string, number>>({});
@@ -69,7 +71,7 @@ export function UGCNETView() {
 
   // Sync URL query params (?qId=..., ?unit=..., ?paper=...)
   useEffect(() => {
-    clearFilters();
+    clearFilters("unattempted");
     setMode("drill");
     const qIdParam = searchParams.get("qId");
     const unitParam = searchParams.get("unit") as UnitId | null;
@@ -127,27 +129,31 @@ export function UGCNETView() {
     }
   }, [sprintQuestions, sprintTimed, sprintSubmitted, sprintSecondsLeft]);
 
-  const sprintPool = useMemo(() => {
+  const { sprintPool, sprintSkippedCount } = useMemo(() => {
     let pool = [...UGC_NET_PYQS];
     if (sprintPaper !== "all") {
-      const byPaper = pool.filter((q) => q.paperId === sprintPaper);
-      pool = byPaper;
+      pool = pool.filter((q) => q.paperId === sprintPaper);
     }
     if (sprintScope === "unattempted") {
-      const un = pool.filter((q) => !state.ugcPracticeAnswers[q.id]);
-      pool = un;
+      pool = pool.filter((q) => !state.ugcPracticeAnswers[q.id]);
     } else if (sprintScope === "wrong") {
-      const wr = pool.filter((q) => {
+      pool = pool.filter((q) => {
         const a = state.ugcPracticeAnswers[q.id];
         return Boolean(a && !a.isCorrect);
       });
-      pool = wr;
     } else if (sprintScope !== "all") {
       pool = pool.filter((q) => q.unitId === sprintScope);
     }
 
-    return pool;
-  }, [sprintScope, sprintPaper, state.ugcPracticeAnswers]);
+    const effectiveSkip =
+      sprintSkipAnswered && sprintScope !== "wrong" && sprintScope !== "unattempted";
+    const { eligible, skippedCount } = excludeAnsweredQuestions(
+      pool,
+      state.ugcPracticeAnswers,
+      effectiveSkip
+    );
+    return { sprintPool: eligible, sprintSkippedCount: skippedCount };
+  }, [sprintScope, sprintPaper, sprintSkipAnswered, state.ugcPracticeAnswers]);
   const sprintSize = Math.min(sprintCount, sprintPool.length);
 
   const startSprint = () => {
@@ -195,7 +201,9 @@ export function UGCNETView() {
       if (formatFilter !== "all" && item.format !== formatFilter) return false;
 
       const practice = state.ugcPracticeAnswers[item.id];
-      if (statusFilter === "unattempted" && practice) return false;
+      if (!shouldShowInDrillList(item.id, statusFilter, state.ugcPracticeAnswers, sessionAnsweredIds)) {
+        return false;
+      }
       if (statusFilter === "wrong" && (!practice || practice.isCorrect)) return false;
       if (statusFilter === "correct" && (!practice || !practice.isCorrect)) return false;
       if (
@@ -220,6 +228,7 @@ export function UGCNETView() {
     formatFilter,
     statusFilter,
     state.ugcPracticeAnswers,
+    sessionAnsweredIds,
     state.bookmarkedUgcIds,
   ]);
 
@@ -230,14 +239,15 @@ export function UGCNETView() {
     safePage * PAGE_SIZE
   );
 
-  const clearFilters = () => {
+  const clearFilters = (nextStatus: DrillStatusFilter = "all") => {
     setSearchQuery("");
     setUnitFilter("all");
     setSubtopicFilter("all");
     setPaperFilter("all");
     setFormatFilter("all");
-    setStatusFilter("all");
+    setStatusFilter(nextStatus);
     setFocusedUgcId(null);
+    setSessionAnsweredIds(new Set());
     setPage(1);
   };
 
@@ -248,6 +258,7 @@ export function UGCNETView() {
         <p>{UGC_NET_PYQS.length.toLocaleString("en-IN")} questions across {UGC_NET_PAPERS.length} papers · 2019–2026 · COQP10 syllabus</p>
         <div className="bank-stats">
           <span>{overallStats.attempted} practiced</span>
+          <span>{Math.max(0, UGC_NET_PYQS.length - overallStats.attempted)} left</span>
           <span>{overallStats.attempted ? overallStats.accuracyPct + "%" : "—"} accuracy</span>
           <span>{overallStats.bookmarkedCount} saved</span>
         </div>
@@ -432,7 +443,7 @@ export function UGCNETView() {
 
                 <button
                   type="button"
-                  onClick={clearFilters}
+                  onClick={() => clearFilters("all")}
                   className="inline-flex items-center gap-1 rounded-lg px-2.5 py-1 text-xs font-medium text-slate-500 hover:text-teal-600 dark:text-slate-400"
                 >
                   <Filter className="h-3 w-3" />
@@ -447,14 +458,63 @@ export function UGCNETView() {
           </div>
 
           </QuestionFilters>
+          <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-zinc-200/80 bg-zinc-50/80 px-3.5 py-2 text-xs text-slate-600 dark:border-slate-800 dark:bg-slate-900/60 dark:text-slate-300">
+            <span>
+              {statusFilter === "unattempted"
+                ? `Hiding ${Math.max(0, overallStats.attempted - sessionAnsweredIds.size)} already answered · ${Math.max(0, UGC_NET_PYQS.length - overallStats.attempted)} unanswered left`
+                : `Showing ${filteredQuestions.length} questions (${overallStats.attempted} answered total)`}
+            </span>
+            <div className="flex flex-wrap items-center gap-2">
+              {statusFilter === "unattempted" && sessionAnsweredIds.size > 0 && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    setSessionAnsweredIds(new Set());
+                    setPage(1);
+                  }}
+                  className="rounded-md bg-teal-600 px-2 py-0.5 font-semibold text-white hover:bg-teal-700"
+                >
+                  Hide {sessionAnsweredIds.size} answered
+                </button>
+              )}
+              <button
+                type="button"
+                onClick={() => {
+                  setStatusFilter((cur) => (cur === "unattempted" ? "all" : "unattempted"));
+                  setSessionAnsweredIds(new Set());
+                  setPage(1);
+                }}
+                className="font-semibold text-teal-600 hover:underline dark:text-teal-400"
+              >
+                {statusFilter === "unattempted" ? "Show answered" : "Hide answered"}
+              </button>
+              {overallStats.attempted > 0 && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    if (window.confirm("Reset all practiced answers for UGC NET PYQs so every question shows up as new?")) {
+                      clearBankPracticeAnswers("ugc");
+                      setSessionAnsweredIds(new Set());
+                      setPage(1);
+                    }
+                  }}
+                  className="font-medium text-slate-500 hover:text-rose-600 dark:text-slate-400 dark:hover:text-rose-400"
+                >
+                  Reset progress
+                </button>
+              )}
+            </div>
+          </div>
           {paginatedQuestions.length === 0 ? (
             <div className="rounded-2xl border border-dashed border-zinc-300 bg-white p-10 text-center dark:border-slate-700 dark:bg-slate-900/50">
               <p className="text-sm font-semibold text-slate-800 dark:text-slate-200">
-                No UGC NET questions match your selected filters.
+                {statusFilter === "unattempted"
+                  ? "You have answered every matching UGC NET question in this view."
+                  : "No UGC NET questions match your selected filters."}
               </p>
               <button
                 type="button"
-                onClick={clearFilters}
+                onClick={() => clearFilters("all")}
                 className="mt-3 rounded-xl bg-teal-600 px-4 py-2 text-xs font-semibold text-white hover:bg-teal-700"
               >
                 Show All {UGC_NET_PYQS.length} Questions
@@ -473,6 +533,12 @@ export function UGCNETView() {
                     selectedOption={practice ? practice.selectedIndex : null}
                     onSelectOption={(optIdx) => {
                       const isCorrect = optIdx === q.correctIndex;
+                      setSessionAnsweredIds((prev) => {
+                        if (prev.has(q.id)) return prev;
+                        const next = new Set(prev);
+                        next.add(q.id);
+                        return next;
+                      });
                       saveUgcPracticeAnswer(q.id, optIdx, isCorrect);
                     }}
                     revealAnswer={isRevealed || showAllAnswers}
@@ -496,6 +562,7 @@ export function UGCNETView() {
                     value={safePage}
                     onChange={(e) => {
                       setPage(Number(e.target.value));
+                      setSessionAnsweredIds(new Set());
                       window.scrollTo({ top: 0, behavior: "smooth" });
                     }}
                     aria-label="Jump to page"
@@ -515,6 +582,7 @@ export function UGCNETView() {
                   disabled={safePage <= 1}
                   onClick={() => {
                     setPage((p) => Math.max(1, p - 1));
+                    setSessionAnsweredIds(new Set());
                     window.scrollTo({ top: 0, behavior: "smooth" });
                   }}
                   className="rounded-lg border border-zinc-200 px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-zinc-50 disabled:opacity-40 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
@@ -526,6 +594,7 @@ export function UGCNETView() {
                   disabled={safePage >= totalPages}
                   onClick={() => {
                     setPage((p) => Math.min(totalPages, p + 1));
+                    setSessionAnsweredIds(new Set());
                     window.scrollTo({ top: 0, behavior: "smooth" });
                   }}
                   className="rounded-lg border border-zinc-200 px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-zinc-50 disabled:opacity-40 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
@@ -647,10 +716,45 @@ export function UGCNETView() {
                 </div>
               </div>
 
-              {sprintSize < sprintCount && <p className="mt-3 text-sm text-[var(--copy)]" role="status">
-                {sprintSize ? "Only " + sprintSize + " matching questions available. The sprint will use all of them." : "No matching questions. Try a different subject or filter."}
-              </p>}
-              <div className="mt-5 flex justify-end">
+              {(sprintSize < sprintCount || sprintSkippedCount > 0) && (
+                <p className="mt-3 text-sm text-[var(--copy)]" role="status">
+                  {sprintSize === 0 && sprintSkippedCount > 0 ? (
+                    <>
+                      All {sprintSkippedCount} matching questions are already answered.{" "}
+                      <button
+                        type="button"
+                        onClick={() => setSprintSkipAnswered(false)}
+                        className="font-semibold text-teal-600 underline dark:text-teal-400"
+                      >
+                        Include answered to review
+                      </button>
+                    </>
+                  ) : sprintSize ? (
+                    <>
+                      {sprintSkippedCount > 0 ? `Skipping ${sprintSkippedCount} already-answered. ` : ""}
+                      {sprintSize < sprintCount ? `Only ${sprintSize} fresh questions available; sprint will use all of them.` : ""}
+                    </>
+                  ) : (
+                    "No matching questions. Try a different subject or filter."
+                  )}
+                </p>
+              )}
+              <div className="mt-5 flex flex-wrap items-center justify-between gap-3">
+                {sprintScope !== "wrong" && sprintScope !== "unattempted" ? (
+                  <button
+                    type="button"
+                    onClick={() => setSprintSkipAnswered((v) => !v)}
+                    className={`rounded-xl border px-3 py-2 text-xs font-semibold transition ${
+                      sprintSkipAnswered
+                        ? "border-emerald-300 bg-emerald-50 text-emerald-800 dark:border-emerald-800 dark:bg-emerald-950/50 dark:text-emerald-300"
+                        : "border-zinc-200 bg-white text-slate-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300"
+                    }`}
+                  >
+                    {sprintSkipAnswered ? "Skip answered: ON" : "Skip answered: OFF"}
+                  </button>
+                ) : (
+                  <span />
+                )}
                 <button
                   type="button"
                   onClick={startSprint}
@@ -784,11 +888,17 @@ export function UGCNETView() {
                       onSelectOption={
                         sprintSubmitted
                           ? undefined
-                          : (optIdx) =>
+                          : (optIdx) => {
                               setSprintAnswers((prev) => ({
                                 ...prev,
                                 [q.id]: optIdx,
-                              }))
+                              }));
+                              saveUgcPracticeAnswer(
+                                q.id,
+                                optIdx,
+                                optIdx === q.correctIndex
+                              );
+                            }
                       }
                       revealAnswer={sprintSubmitted}
                       allowShowAnswer={sprintSubmitted}
@@ -829,7 +939,7 @@ export function UGCNETView() {
                   <button
                     type="button"
                     onClick={() => {
-                      clearFilters();
+                      clearFilters("unattempted");
                       setPaperFilter(paper.id);
                       setMode("drill");
                     }}
@@ -872,7 +982,7 @@ export function UGCNETView() {
                       <button
                         type="button"
                         onClick={() => {
-                          clearFilters();
+                          clearFilters("unattempted");
                           setUnitFilter(unit.id);
                           setMode("drill");
                         }}
@@ -887,7 +997,7 @@ export function UGCNETView() {
                           key={st.code}
                           type="button"
                           onClick={() => {
-                            clearFilters();
+                            clearFilters("unattempted");
                             setUnitFilter(unit.id);
                             setSubtopicFilter(st.code);
                             setMode("drill");

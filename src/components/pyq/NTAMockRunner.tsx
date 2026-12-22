@@ -96,6 +96,7 @@ export function NTAMockRunner({
     state,
     hydrated,
     savePyqMockAttempt,
+    bulkSavePyqPracticeAnswers,
     resetPyqMockAttempt,
     bulkAddMistakes,
   } = useStudyStore();
@@ -215,12 +216,32 @@ export function NTAMockRunner({
     };
   };
 
+  const syncSubmittedAnswersToPractice = (ansMap: Record<string, number>) => {
+    const entries: Array<{
+      questionId: string;
+      selectedIndex: number;
+      isCorrect: boolean;
+    }> = [];
+    for (const q of questions) {
+      const chosen = ansMap[q.id];
+      if (typeof chosen !== "number") continue;
+      const isDropped = Boolean(q.dropped || q.correctIndex === null);
+      entries.push({
+        questionId: q.id,
+        selectedIndex: chosen,
+        isCorrect: !isDropped && chosen === q.correctIndex,
+      });
+    }
+    bulkSavePyqPracticeAnswers(entries);
+  };
+
   const latestSnapshotRef = useRef({
     answers,
     reviewFlags,
     visitedIds,
     computeScoreMetrics,
     savePyqMockAttempt,
+    syncSubmittedAnswersToPractice,
   });
   latestSnapshotRef.current = {
     answers,
@@ -228,6 +249,7 @@ export function NTAMockRunner({
     visitedIds,
     computeScoreMetrics,
     savePyqMockAttempt,
+    syncSubmittedAnswersToPractice,
   };
 
   // Auto-submit if time runs out
@@ -249,6 +271,7 @@ export function NTAMockRunner({
         wrong: m.wrong,
         unattempted: m.unattempted,
       });
+      snap.syncSubmittedAnswersToPractice(snap.answers);
     }
   }, [elapsedSeconds, totalSecondsBudget, submitted, paperId, questions.length]);
 
@@ -316,6 +339,7 @@ export function NTAMockRunner({
     setSubmitModalOpen(false);
     setSubmitted(true);
     persistProgress(answers, reviewFlags, visitedIds, true);
+    syncSubmittedAnswersToPractice(answers);
   };
 
   const keyActionRef = useRef({
